@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-02T02:18Z",
+ "generated": "2026-12-03T07:10Z",
  "window_days": 60,
  "mathlib": {
-  "commit": "7b706cc67efa2d3f32e6a0a8beee5eb81b9ee7bd",
-  "date": "2026-12-01",
-  "files": 8738,
-  "changes": 1438,
-  "additions": 653,
-  "ai_additions": 82
+  "commit": "065b579eb34c2ff551de6ae0177932a0667ef550",
+  "date": "2026-12-03",
+  "files": 8743,
+  "changes": 1464,
+  "additions": 658,
+  "ai_additions": 84
  },
  "fields": {
   "babylonian": {
@@ -448,9 +448,24 @@
     "Mathlib/Algebra/GroupWithZero"
    ],
    "files": 60,
-   "additions": 15,
-   "ai_additions": 5,
+   "additions": 16,
+   "ai_additions": 6,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Add missing `ULift` instances",
+     "scope": "Algebra",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46729",
+     "ai": true,
+     "sha": "8a43a454cc243b4773370f2d46fd2f4c14a9da22",
+     "files": [
+      "Mathlib/Algebra/Group/ULift.lean",
+      "Mathlib/Algebra/GroupWithZero/ULift.lean",
+      "Mathlib/Algebra/Module/ULift.lean",
+      "Mathlib/Algebra/Ring/ULift.lean",
+      "Mathlib/Algebra/Star/ULift.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "More algebraic instances for `ZeroHom`",
@@ -508,19 +523,6 @@
      "sha": "c3e54abe1031ad2c00d9423afce9afacd1d77263",
      "files": [
       "Mathlib/Algebra/GroupWithZero/WithZero.lean"
-     ]
-    },
-    {
-     "date": "2026-11-26",
-     "title": "Ring is formally real iff it's reduced and sums of squares form a positive cone",
-     "scope": "Algebra/Ring",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44288",
-     "ai": false,
-     "sha": "74fd482a4ec9c452b68ada39f993d3bfcd5401aa",
-     "files": [
-      "Mathlib/Algebra/GroupWithZero/Basic.lean",
-      "Mathlib/Algebra/Ring/IsFormallyReal.lean",
-      "Mathlib/Algebra/Ring/SumsOfSquares.lean"
      ]
     }
    ],
@@ -857,9 +859,25 @@
     "Mathlib/LinearAlgebra/AffineSpace"
    ],
    "files": 25,
-   "additions": 14,
-   "ai_additions": 4,
+   "additions": 15,
+   "ai_additions": 5,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-11-25",
      "title": "Assume `NeZero 2` in `centroid_pair`",
@@ -913,22 +931,6 @@
       "Mathlib/Algebra/Ring/Equiv.lean",
       "Mathlib/Algebra/Star/MonoidHom.lean"
      ]
-    },
-    {
-     "date": "2026-11-13",
-     "title": "Generalize basic lemmas to rectangular matrices",
-     "scope": "Data/Matrix,LinearAlgebra/Matrix",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45927",
-     "ai": true,
-     "sha": "189ce949552fd76f236c44ee52e9fc7154adb2a4",
-     "files": [
-      "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
-      "Mathlib/Analysis/Normed/Lp/PiLp.lean",
-      "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
-      "Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean",
-      "Mathlib/Data/Matrix/Basis.lean",
-      "Mathlib/Data/Matrix/Block.lean"
-     ]
     }
    ],
    "overview": "field-analytic_geometry.json"
@@ -939,9 +941,25 @@
     "Mathlib/AlgebraicGeometry/ProjectiveSpectrum"
    ],
    "files": 15,
-   "additions": 3,
-   "ai_additions": 1,
+   "additions": 4,
+   "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-10-29",
      "title": "Un-revert \"feat: enable Verso if no syntax or doc-gen changes (#45031)\" (#45094)",
@@ -1452,9 +1470,25 @@
     "Mathlib/Analysis/Fourier"
    ],
    "files": 14,
-   "additions": 8,
+   "additions": 9,
    "ai_additions": 0,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Use `IsApply` for `ContinuousMap`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+     "ai": false,
+     "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+      "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+      "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+      "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+      "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+     ]
+    },
     {
      "date": "2026-11-03",
      "title": "The Wiener-Ikehara Tauberian theorem",
@@ -1509,22 +1543,6 @@
      "sha": "3b0a28c9933d9c2374345fb908f1959d176d9cec",
      "files": [
       "Mathlib/Analysis/Fourier/AddCircle.lean"
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "title": "Use `IsApply` for `BoundedContinuousFunction`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45087",
-     "ai": false,
-     "sha": "903930a24c18fe1fcb0cc50caf5f65fd04e4003a",
-     "files": [
-      "Mathlib/Analysis/Fourier/FourierTransform.lean",
-      "Mathlib/Analysis/SpecialFunctions/MulExpNegMulSqIntegral.lean",
-      "Mathlib/MeasureTheory/Integral/BoundedContinuousFunction.lean",
-      "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
-      "Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean",
-      "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean"
      ]
     }
    ],
@@ -1795,10 +1813,38 @@
    "prefixes": [
     "Mathlib/Geometry/Manifold"
    ],
-   "files": 79,
-   "additions": 13,
+   "files": 80,
+   "additions": 15,
    "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Manifold structure induced by a local homeomorphism",
+     "scope": "Geometry/Manifold",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46414",
+     "ai": false,
+     "sha": "4631dfb80b15c0825b5e9a667d055fdcfffd480e",
+     "files": [
+      "Mathlib/Geometry/Manifold/ContMDiffTransitions.lean",
+      "Mathlib/Geometry/Manifold/Instances/Quotient.lean"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Use `IsApply` for `ContinuousMap`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+     "ai": false,
+     "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+      "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+      "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+      "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+      "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+     ]
+    },
     {
      "date": "2026-11-27",
      "title": "Lint against overlong proofs",
@@ -1834,38 +1880,6 @@
      "sha": "4a6cf6063470645b84309d99beec971b4cd9381e",
      "files": [
       "Mathlib/Geometry/Manifold/MFDeriv/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "title": "Use `max`/`min` for `union`/`inter` in `Set`, `Finset`, `ZFSet`, `Class`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42316",
-     "ai": false,
-     "sha": "c1cc962aa0ead632c537be6c1f5b24ebc5540bc1",
-     "files": [
-      "Mathlib/Algebra/BigOperators/Finprod.lean",
-      "Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean",
-      "Mathlib/Algebra/Lie/Basis/Prod.lean",
-      "Mathlib/Algebra/Module/SpanRank.lean",
-      "Mathlib/Algebra/MvPolynomial/Basic.lean",
-      "Mathlib/Algebra/Polynomial/Splits.lean"
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "title": "Un-revert \"feat: enable Verso if no syntax or doc-gen changes (#45031)\" (#45094)",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45466",
-     "ai": false,
-     "sha": "32a422c83a18ddd0f352908187e5f68aad829904",
-     "files": [
-      "Mathlib/Algebra/AffineMonoid/Basic.lean",
-      "Mathlib/Algebra/AffineMonoid/Embedding.lean",
-      "Mathlib/Algebra/AffineMonoid/Irreducible.lean",
-      "Mathlib/Algebra/AffineMonoid/UniqueSums.lean",
-      "Mathlib/Algebra/Algebra/Bilinear.lean",
-      "Mathlib/Algebra/Algebra/Field.lean"
      ]
     }
    ],
@@ -2048,9 +2062,25 @@
     "Mathlib/FieldTheory/AbelRuffini"
    ],
    "files": 188,
-   "additions": 45,
-   "ai_additions": 8,
+   "additions": 46,
+   "ai_additions": 9,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "More algebraic instances for `ZeroHom`",
@@ -2099,22 +2129,6 @@
      "sha": "7a524f0f25c8ff458b96e5bbc3cd1b547d47b3b5",
      "files": [
       "Mathlib/FieldTheory/Galois/IsGaloisGroup.lean"
-     ]
-    },
-    {
-     "date": "2026-11-27",
-     "title": "`forallImpEq`, the dual simproc to `existsAndEq`",
-     "scope": "Tactic",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45896",
-     "ai": true,
-     "sha": "903b0b6f8adcb9254cd914395f1e1c7902548c2b",
-     "files": [
-      "Mathlib/Algebra/BigOperators/Associated.lean",
-      "Mathlib/Algebra/BigOperators/Group/Finset/Piecewise.lean",
-      "Mathlib/Algebra/MonoidAlgebra/Defs.lean",
-      "Mathlib/Algebra/MvPolynomial/Basic.lean",
-      "Mathlib/Algebra/Order/Monoid/Lex.lean",
-      "Mathlib/Analysis/Calculus/TangentCone/Defs.lean"
      ]
     }
    ],
@@ -2211,9 +2225,36 @@
     "Mathlib/Data/Matrix"
    ],
    "files": 408,
-   "additions": 80,
-   "ai_additions": 12,
+   "additions": 82,
+   "ai_additions": 13,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Add more `simp` theorems for `prodMap`",
+     "scope": "LinearAlgebra/Prod",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46800",
+     "ai": false,
+     "sha": "6fea32e6b3c406e14c68430b2a047754e576bda3",
+     "files": [
+      "Mathlib/LinearAlgebra/Prod.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "Add symmetric multilinear maps",
@@ -2250,31 +2291,6 @@
       "Mathlib/LinearAlgebra/LinearIndependent/Defs.lean",
       "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
       "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean"
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "title": "A module of positive rank over an infinite ring is infinite",
-     "scope": "LinearAlgebra/Dimension/Finite",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46630",
-     "ai": true,
-     "sha": "4c4f6d0bb11e8eff993c273e393796d46b9a235e",
-     "files": [
-      "Mathlib/LinearAlgebra/Dimension/Finite.lean",
-      "Mathlib/LinearAlgebra/FreeModule/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "title": "Extension is separable if its degree is less than the positive char",
-     "scope": "FieldTheory",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/43205",
-     "ai": false,
-     "sha": "80e5e6efcc4d0927ef22221f12133fd76824e5cf",
-     "files": [
-      "Mathlib/Algebra/Polynomial/Derivative.lean",
-      "Mathlib/FieldTheory/Separable.lean",
-      "Mathlib/LinearAlgebra/Dimension/Finite.lean"
      ]
     }
    ],
@@ -2559,9 +2575,25 @@
     "Mathlib/RingTheory/Nullstellensatz"
    ],
    "files": 142,
-   "additions": 6,
-   "ai_additions": 0,
+   "additions": 7,
+   "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "Add birational maps",
@@ -2623,19 +2655,6 @@
       "Mathlib/Algebra/Algebra/Bilinear.lean",
       "Mathlib/Algebra/Algebra/Field.lean"
      ]
-    },
-    {
-     "date": "2026-10-22",
-     "title": "Colimit of local ring via local hom",
-     "scope": "Algebra/CommRingCat",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/39075",
-     "ai": false,
-     "sha": "5287c96ab0023a821dda3f293a38be0665bebeb7",
-     "files": [
-      "Mathlib/Algebra/Category/Ring/FilteredColimits.lean",
-      "Mathlib/Algebra/Category/Ring/FilteredColimitsLocal.lean",
-      "Mathlib/AlgebraicGeometry/AffineTransitionLimit.lean"
-     ]
     }
    ],
    "overview": "field-algebraic_geometry.json"
@@ -2646,7 +2665,7 @@
     "Mathlib/Topology/Homotopy"
    ],
    "files": 181,
-   "additions": 18,
+   "additions": 17,
    "ai_additions": 0,
    "recent": [
     {
@@ -2817,6 +2836,22 @@
    "ai_additions": 4,
    "recent": [
     {
+     "date": "2026-12-02",
+     "title": "Use `IsApply` for `ContinuousMap`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+     "ai": false,
+     "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+      "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+      "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+      "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+      "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+     ]
+    },
+    {
      "date": "2026-11-29",
      "title": "Add `intervalIntegrable_smul_iff`",
      "scope": "IntervalIntegral",
@@ -2871,17 +2906,6 @@
       "Mathlib/Algebra/Order/Monoid/Lex.lean",
       "Mathlib/Analysis/Calculus/TangentCone/Defs.lean"
      ]
-    },
-    {
-     "date": "2026-11-25",
-     "title": "With high probability, a measurable function takes its values in a compact subset",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45955",
-     "ai": false,
-     "sha": "1058949c8279fa9fee80481cb96dad4051db0e63",
-     "files": [
-      "Mathlib/MeasureTheory/Function/AlmostCompactRange.lean"
-     ]
     }
    ],
    "overview": "field-measure_theory.json"
@@ -2892,9 +2916,25 @@
     "Mathlib/Analysis/InnerProductSpace"
    ],
    "files": 223,
-   "additions": 44,
+   "additions": 45,
    "ai_additions": 4,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Use `IsApply` for `ContinuousMap`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+     "ai": false,
+     "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+      "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+      "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+      "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+      "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "Add (HilbertBasis|LinearIndependent).finrank_eq_natCard",
@@ -2945,22 +2985,6 @@
      "files": [
       "Mathlib/Analysis/Normed/Group/Pointwise.lean"
      ]
-    },
-    {
-     "date": "2026-11-27",
-     "title": "`forallImpEq`, the dual simproc to `existsAndEq`",
-     "scope": "Tactic",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45896",
-     "ai": true,
-     "sha": "903b0b6f8adcb9254cd914395f1e1c7902548c2b",
-     "files": [
-      "Mathlib/Algebra/BigOperators/Associated.lean",
-      "Mathlib/Algebra/BigOperators/Group/Finset/Piecewise.lean",
-      "Mathlib/Algebra/MonoidAlgebra/Defs.lean",
-      "Mathlib/Algebra/MvPolynomial/Basic.lean",
-      "Mathlib/Algebra/Order/Monoid/Lex.lean",
-      "Mathlib/Analysis/Calculus/TangentCone/Defs.lean"
-     ]
     }
    ],
    "overview": "field-functional_analysis.json"
@@ -2969,10 +2993,64 @@
    "prefixes": [
     "Mathlib/Topology"
    ],
-   "files": 707,
-   "additions": 79,
-   "ai_additions": 8,
+   "files": 709,
+   "additions": 83,
+   "ai_additions": 9,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "The typeclass `LinearMap.IsCompatibleDual`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46594",
+     "ai": false,
+     "sha": "4744c681f8d12595eba2e02006b233a85006e648",
+     "files": [
+      "Mathlib/Topology/Algebra/Module/IsCompatibleDual.lean"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "A completely metrizable subspace of a T6 space is Gδ",
+     "scope": "Topology/GDelta",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/42912",
+     "ai": false,
+     "sha": "7ac3ecc3edd94c87ba72599252bdffbe9b1399ee",
+     "files": [
+      "Mathlib/Topology/GDelta/CompletelyMetrizable.lean"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Use `IsApply` for `ContinuousMap`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+     "ai": false,
+     "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+      "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+      "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+      "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+      "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "Add (HilbertBasis|LinearIndependent).finrank_eq_natCard",
@@ -2983,57 +3061,6 @@
      "files": [
       "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
       "Mathlib/Topology/Algebra/Module/FiniteDimension.lean"
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "title": "Scalar restriction of a continuous bilinear map",
-     "scope": "Topology",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46214",
-     "ai": false,
-     "sha": "edd9f525cb851b70a409c73713dbd91badad5e50",
-     "files": [
-      "Mathlib/Analysis/Calculus/FDeriv/Symmetric.lean",
-      "Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean",
-      "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
-      "Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean",
-      "Mathlib/Analysis/Distribution/TemperateGrowth.lean",
-      "Mathlib/Analysis/Distribution/TestFunction.lean"
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "title": "Make `ContinuousMapZero` extend `ZeroHom`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46804",
-     "ai": false,
-     "sha": "4f80e2036e6694bada56b7e37ae59f414cb48506",
-     "files": [
-      "Mathlib/Topology/ContinuousMap/ContinuousMapZero.lean"
-     ]
-    },
-    {
-     "date": "2026-11-30",
-     "title": "`ClosedIicTopology` on partial order is T0",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45602",
-     "ai": false,
-     "sha": "de90c5acff76716e56f24dde3d8340f7eb895962",
-     "files": [
-      "Mathlib/Topology/Order/LowerUpperTopology.lean",
-      "Mathlib/Topology/Order/OrderClosed.lean",
-      "Mathlib/Topology/Order/ScottTopology.lean"
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "title": "Strict versions of `ge_of_tendsto`",
-     "scope": "MonotoneConvergence",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44005",
-     "ai": false,
-     "sha": "bcd267b617e0ce90c5e135471a32d6fc733a7563",
-     "files": [
-      "Mathlib/Topology/Order/MonotoneConvergence.lean"
      ]
     }
    ],
@@ -3046,9 +3073,40 @@
     "Mathlib/Algebra/Module"
    ],
    "files": 914,
-   "additions": 107,
-   "ai_additions": 25,
+   "additions": 108,
+   "ai_additions": 27,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Add missing `ULift` instances",
+     "scope": "Algebra",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46729",
+     "ai": true,
+     "sha": "8a43a454cc243b4773370f2d46fd2f4c14a9da22",
+     "files": [
+      "Mathlib/Algebra/Group/ULift.lean",
+      "Mathlib/Algebra/GroupWithZero/ULift.lean",
+      "Mathlib/Algebra/Module/ULift.lean",
+      "Mathlib/Algebra/Ring/ULift.lean",
+      "Mathlib/Algebra/Star/ULift.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "More algebraic instances for `ZeroHom`",
@@ -3090,35 +3148,6 @@
       "Mathlib/Algebra/GroupWithZero/Opposite.lean",
       "Mathlib/Algebra/Opposites.lean",
       "Mathlib/Algebra/Order/Group/Opposite.lean"
-     ]
-    },
-    {
-     "date": "2026-11-30",
-     "title": "The legendre symbol for p-adics",
-     "scope": "NumberTheory/Legendre/Basic",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44836",
-     "ai": false,
-     "sha": "ea064f7f72334cc02af2bd7c0e61b8bdb9826e10",
-     "files": [
-      "Mathlib/Algebra/CharP/CharAndCard.lean",
-      "Mathlib/Algebra/Group/Even.lean",
-      "Mathlib/Algebra/Ring/Int/Units.lean",
-      "Mathlib/NumberTheory/MulChar/Basic.lean",
-      "Mathlib/RingTheory/LocalRing/LegendreSymbol.lean"
-     ]
-    },
-    {
-     "date": "2026-11-30",
-     "title": "Diagonalisable Hopf algebras",
-     "scope": "RingTheory",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42283",
-     "ai": false,
-     "sha": "fa4bd1d872c7220b0c80edd4582254608991079d",
-     "files": [
-      "Mathlib/LinearAlgebra/Finsupp/LinearCombination.lean",
-      "Mathlib/LinearAlgebra/LinearIndependent/Defs.lean",
-      "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
-      "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean"
      ]
     }
    ],
@@ -3333,7 +3362,7 @@
     "Mathlib/CategoryTheory"
    ],
    "files": 1141,
-   "additions": 41,
+   "additions": 39,
    "ai_additions": 0,
    "recent": [
     {
@@ -3452,9 +3481,25 @@
     "Mathlib/AlgebraicGeometry"
    ],
    "files": 141,
-   "additions": 6,
-   "ai_additions": 0,
+   "additions": 7,
+   "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "Add birational maps",
@@ -3516,19 +3561,6 @@
       "Mathlib/Algebra/Algebra/Bilinear.lean",
       "Mathlib/Algebra/Algebra/Field.lean"
      ]
-    },
-    {
-     "date": "2026-10-22",
-     "title": "Colimit of local ring via local hom",
-     "scope": "Algebra/CommRingCat",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/39075",
-     "ai": false,
-     "sha": "5287c96ab0023a821dda3f293a38be0665bebeb7",
-     "files": [
-      "Mathlib/Algebra/Category/Ring/FilteredColimits.lean",
-      "Mathlib/Algebra/Category/Ring/FilteredColimitsLocal.lean",
-      "Mathlib/AlgebraicGeometry/AffineTransitionLimit.lean"
-     ]
     }
    ],
    "overview": "field-schemes.json"
@@ -3539,9 +3571,25 @@
     "Mathlib/RingTheory/Invariant"
    ],
    "files": 145,
-   "additions": 7,
-   "ai_additions": 0,
+   "additions": 8,
+   "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "Add birational maps",
@@ -3598,22 +3646,6 @@
       "Mathlib/Algebra/MvPolynomial/Basic.lean",
       "Mathlib/Algebra/Polynomial/Splits.lean"
      ]
-    },
-    {
-     "date": "2026-10-29",
-     "title": "Un-revert \"feat: enable Verso if no syntax or doc-gen changes (#45031)\" (#45094)",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45466",
-     "ai": false,
-     "sha": "32a422c83a18ddd0f352908187e5f68aad829904",
-     "files": [
-      "Mathlib/Algebra/AffineMonoid/Basic.lean",
-      "Mathlib/Algebra/AffineMonoid/Embedding.lean",
-      "Mathlib/Algebra/AffineMonoid/Irreducible.lean",
-      "Mathlib/Algebra/AffineMonoid/UniqueSums.lean",
-      "Mathlib/Algebra/Algebra/Bilinear.lean",
-      "Mathlib/Algebra/Algebra/Field.lean"
-     ]
     }
    ],
    "overview": "field-git.json"
@@ -3624,9 +3656,25 @@
     "Mathlib/RepresentationTheory"
    ],
    "files": 84,
-   "additions": 20,
-   "ai_additions": 2,
+   "additions": 21,
+   "ai_additions": 3,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "The derivative of jacobiTheta₂ in τ",
@@ -3671,22 +3719,6 @@
      "sha": "9388acb514cda5043f81dd672849be5e53cd5409",
      "files": [
       "Mathlib/RepresentationTheory/AlgebraRepresentation/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-11-17",
-     "title": "`exp (x * n) = exp x ^ n`",
-     "scope": "Analysis",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45936",
-     "ai": false,
-     "sha": "57870a3ef03fd19e8bb00cd07e878f8b358c18f4",
-     "files": [
-      "Mathlib/Analysis/Complex/BranchLogRoot.lean",
-      "Mathlib/Analysis/Complex/Exponential.lean",
-      "Mathlib/Analysis/Complex/PhragmenLindelof.lean",
-      "Mathlib/Analysis/Complex/Trigonometric.lean",
-      "Mathlib/Analysis/SpecialFunctions/Complex/CircleMap.lean",
-      "Mathlib/Analysis/SpecialFunctions/Exp.lean"
      ]
     }
    ],
@@ -3775,9 +3807,25 @@
     "Mathlib/Data/Int"
    ],
    "files": 126,
-   "additions": 34,
-   "ai_additions": 4,
+   "additions": 35,
+   "ai_additions": 5,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-11-29",
      "title": "Submatrices and bonds of finite Cartan matrices",
@@ -3827,19 +3875,6 @@
      "files": [
       "Mathlib/LinearAlgebra/Matrix/Nondegenerate.lean",
       "Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean"
-     ]
-    },
-    {
-     "date": "2026-11-25",
-     "title": "Generalize `smul_iff` and add `of_smul`/`smul` lemmas",
-     "scope": "LinearAlgebra/Matrix/Nondegenerate",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46409",
-     "ai": false,
-     "sha": "69e1852ff6e20cfdc5c3505b8c45777cde5230de",
-     "files": [
-      "Mathlib/LinearAlgebra/Matrix/Nondegenerate.lean",
-      "Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean",
-      "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean"
      ]
     }
    ],
@@ -3961,9 +3996,25 @@
     "Mathlib/NumberTheory/Cyclotomic"
    ],
    "files": 68,
-   "additions": 26,
-   "ai_additions": 11,
+   "additions": 27,
+   "ai_additions": 12,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-11-30",
      "title": "API and simpler definitions for the unit valuations",
@@ -4010,20 +4061,6 @@
      "files": [
       "Mathlib/NumberTheory/NumberField/Basic.lean"
      ]
-    },
-    {
-     "date": "2026-11-29",
-     "title": "When is `ζ - 1` a unit",
-     "scope": "RingTheory/Polynomial/Cyclotomic/Eval",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45220",
-     "ai": true,
-     "sha": "cfcf830cb7a754f242e352c754be87ff110e5174",
-     "files": [
-      "Mathlib/Algebra/Algebra/Basic.lean",
-      "Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean",
-      "Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean",
-      "Mathlib/RingTheory/RootsOfUnity/CyclotomicUnits.lean"
-     ]
     }
    ],
    "overview": "field-algebraic_number_theory.json"
@@ -4033,9 +4070,25 @@
     "Mathlib/NumberTheory/Padics"
    ],
    "files": 19,
-   "additions": 4,
+   "additions": 5,
    "ai_additions": 0,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Use `IsApply` for `ContinuousMap`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+     "ai": false,
+     "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+      "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+      "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+      "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+      "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+     ]
+    },
     {
      "date": "2026-10-29",
      "title": "The Amice transform is a ring isomorphism",
@@ -4278,9 +4331,25 @@
     "Mathlib/RepresentationTheory"
    ],
    "files": 45,
-   "additions": 8,
-   "ai_additions": 1,
+   "additions": 9,
+   "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-11-30",
      "title": "Add `CoeFun` instance",
@@ -4329,22 +4398,6 @@
       "Mathlib/GroupTheory/FreeAbelianGroup.lean",
       "Mathlib/GroupTheory/Schreier.lean"
      ]
-    },
-    {
-     "date": "2026-10-29",
-     "title": "Un-revert \"feat: enable Verso if no syntax or doc-gen changes (#45031)\" (#45094)",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45466",
-     "ai": false,
-     "sha": "32a422c83a18ddd0f352908187e5f68aad829904",
-     "files": [
-      "Mathlib/Algebra/AffineMonoid/Basic.lean",
-      "Mathlib/Algebra/AffineMonoid/Embedding.lean",
-      "Mathlib/Algebra/AffineMonoid/Irreducible.lean",
-      "Mathlib/Algebra/AffineMonoid/UniqueSums.lean",
-      "Mathlib/Algebra/Algebra/Bilinear.lean",
-      "Mathlib/Algebra/Algebra/Field.lean"
-     ]
     }
    ],
    "overview": "field-representation_theory.json"
@@ -4355,7 +4408,7 @@
     "Mathlib/CategoryTheory/Abelian"
    ],
    "files": 222,
-   "additions": 14,
+   "additions": 13,
    "ai_additions": 1,
    "recent": [
     {
@@ -4634,10 +4687,38 @@
    "prefixes": [
     "Mathlib/Geometry/Manifold"
    ],
-   "files": 79,
-   "additions": 13,
+   "files": 80,
+   "additions": 15,
    "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Manifold structure induced by a local homeomorphism",
+     "scope": "Geometry/Manifold",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46414",
+     "ai": false,
+     "sha": "4631dfb80b15c0825b5e9a667d055fdcfffd480e",
+     "files": [
+      "Mathlib/Geometry/Manifold/ContMDiffTransitions.lean",
+      "Mathlib/Geometry/Manifold/Instances/Quotient.lean"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Use `IsApply` for `ContinuousMap`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+     "ai": false,
+     "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+      "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+      "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+      "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+      "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+     ]
+    },
     {
      "date": "2026-11-27",
      "title": "Lint against overlong proofs",
@@ -4673,38 +4754,6 @@
      "sha": "4a6cf6063470645b84309d99beec971b4cd9381e",
      "files": [
       "Mathlib/Geometry/Manifold/MFDeriv/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "title": "Use `max`/`min` for `union`/`inter` in `Set`, `Finset`, `ZFSet`, `Class`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42316",
-     "ai": false,
-     "sha": "c1cc962aa0ead632c537be6c1f5b24ebc5540bc1",
-     "files": [
-      "Mathlib/Algebra/BigOperators/Finprod.lean",
-      "Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean",
-      "Mathlib/Algebra/Lie/Basis/Prod.lean",
-      "Mathlib/Algebra/Module/SpanRank.lean",
-      "Mathlib/Algebra/MvPolynomial/Basic.lean",
-      "Mathlib/Algebra/Polynomial/Splits.lean"
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "title": "Un-revert \"feat: enable Verso if no syntax or doc-gen changes (#45031)\" (#45094)",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45466",
-     "ai": false,
-     "sha": "32a422c83a18ddd0f352908187e5f68aad829904",
-     "files": [
-      "Mathlib/Algebra/AffineMonoid/Basic.lean",
-      "Mathlib/Algebra/AffineMonoid/Embedding.lean",
-      "Mathlib/Algebra/AffineMonoid/Irreducible.lean",
-      "Mathlib/Algebra/AffineMonoid/UniqueSums.lean",
-      "Mathlib/Algebra/Algebra/Bilinear.lean",
-      "Mathlib/Algebra/Algebra/Field.lean"
      ]
     }
    ],
@@ -4827,10 +4876,38 @@
    "prefixes": [
     "Mathlib/Geometry/Manifold"
    ],
-   "files": 79,
-   "additions": 13,
+   "files": 80,
+   "additions": 15,
    "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Manifold structure induced by a local homeomorphism",
+     "scope": "Geometry/Manifold",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46414",
+     "ai": false,
+     "sha": "4631dfb80b15c0825b5e9a667d055fdcfffd480e",
+     "files": [
+      "Mathlib/Geometry/Manifold/ContMDiffTransitions.lean",
+      "Mathlib/Geometry/Manifold/Instances/Quotient.lean"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Use `IsApply` for `ContinuousMap`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+     "ai": false,
+     "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+      "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+      "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+      "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+      "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+     ]
+    },
     {
      "date": "2026-11-27",
      "title": "Lint against overlong proofs",
@@ -4866,38 +4943,6 @@
      "sha": "4a6cf6063470645b84309d99beec971b4cd9381e",
      "files": [
       "Mathlib/Geometry/Manifold/MFDeriv/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "title": "Use `max`/`min` for `union`/`inter` in `Set`, `Finset`, `ZFSet`, `Class`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42316",
-     "ai": false,
-     "sha": "c1cc962aa0ead632c537be6c1f5b24ebc5540bc1",
-     "files": [
-      "Mathlib/Algebra/BigOperators/Finprod.lean",
-      "Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean",
-      "Mathlib/Algebra/Lie/Basis/Prod.lean",
-      "Mathlib/Algebra/Module/SpanRank.lean",
-      "Mathlib/Algebra/MvPolynomial/Basic.lean",
-      "Mathlib/Algebra/Polynomial/Splits.lean"
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "title": "Un-revert \"feat: enable Verso if no syntax or doc-gen changes (#45031)\" (#45094)",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45466",
-     "ai": false,
-     "sha": "32a422c83a18ddd0f352908187e5f68aad829904",
-     "files": [
-      "Mathlib/Algebra/AffineMonoid/Basic.lean",
-      "Mathlib/Algebra/AffineMonoid/Embedding.lean",
-      "Mathlib/Algebra/AffineMonoid/Irreducible.lean",
-      "Mathlib/Algebra/AffineMonoid/UniqueSums.lean",
-      "Mathlib/Algebra/Algebra/Bilinear.lean",
-      "Mathlib/Algebra/Algebra/Field.lean"
      ]
     }
    ],
@@ -5135,10 +5180,38 @@
    "prefixes": [
     "Mathlib/Geometry/Manifold"
    ],
-   "files": 79,
-   "additions": 13,
+   "files": 80,
+   "additions": 15,
    "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Manifold structure induced by a local homeomorphism",
+     "scope": "Geometry/Manifold",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46414",
+     "ai": false,
+     "sha": "4631dfb80b15c0825b5e9a667d055fdcfffd480e",
+     "files": [
+      "Mathlib/Geometry/Manifold/ContMDiffTransitions.lean",
+      "Mathlib/Geometry/Manifold/Instances/Quotient.lean"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Use `IsApply` for `ContinuousMap`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+     "ai": false,
+     "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+      "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+      "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+      "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+      "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+     ]
+    },
     {
      "date": "2026-11-27",
      "title": "Lint against overlong proofs",
@@ -5175,38 +5248,6 @@
      "files": [
       "Mathlib/Geometry/Manifold/MFDeriv/Basic.lean"
      ]
-    },
-    {
-     "date": "2026-10-31",
-     "title": "Use `max`/`min` for `union`/`inter` in `Set`, `Finset`, `ZFSet`, `Class`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42316",
-     "ai": false,
-     "sha": "c1cc962aa0ead632c537be6c1f5b24ebc5540bc1",
-     "files": [
-      "Mathlib/Algebra/BigOperators/Finprod.lean",
-      "Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean",
-      "Mathlib/Algebra/Lie/Basis/Prod.lean",
-      "Mathlib/Algebra/Module/SpanRank.lean",
-      "Mathlib/Algebra/MvPolynomial/Basic.lean",
-      "Mathlib/Algebra/Polynomial/Splits.lean"
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "title": "Un-revert \"feat: enable Verso if no syntax or doc-gen changes (#45031)\" (#45094)",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45466",
-     "ai": false,
-     "sha": "32a422c83a18ddd0f352908187e5f68aad829904",
-     "files": [
-      "Mathlib/Algebra/AffineMonoid/Basic.lean",
-      "Mathlib/Algebra/AffineMonoid/Embedding.lean",
-      "Mathlib/Algebra/AffineMonoid/Irreducible.lean",
-      "Mathlib/Algebra/AffineMonoid/UniqueSums.lean",
-      "Mathlib/Algebra/Algebra/Bilinear.lean",
-      "Mathlib/Algebra/Algebra/Field.lean"
-     ]
     }
    ],
    "overview": "field-general_relativity.json"
@@ -5217,9 +5258,37 @@
     "Mathlib/Analysis/CStarAlgebra"
    ],
    "files": 103,
-   "additions": 28,
+   "additions": 30,
    "ai_additions": 4,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Use `IsApply` for `ContinuousMap`",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+     "ai": false,
+     "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+      "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+      "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+      "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+      "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Norm inequalities",
+     "scope": "Analysis/Matrix/Norm",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45196",
+     "ai": false,
+     "sha": "6e8bb2cc53f23464302c4f2251037ccf3799a3a5",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+      "Mathlib/Analysis/Matrix/Normed.lean"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "Add (HilbertBasis|LinearIndependent).finrank_eq_natCard",
@@ -5253,38 +5322,6 @@
      "sha": "dcf401b61fd48e93959103f2e618bdb5c4238631",
      "files": [
       "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean"
-     ]
-    },
-    {
-     "date": "2026-11-27",
-     "title": "`NonnegSpectrumClass ℝ A` from a star order and a continuous functional calculus",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46222",
-     "ai": false,
-     "sha": "196c5943d1af9553dc818e99a03e8e0646b12e32",
-     "files": [
-      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
-      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
-      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
-      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",
-      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean",
-      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean"
-     ]
-    },
-    {
-     "date": "2026-11-27",
-     "title": "`forallImpEq`, the dual simproc to `existsAndEq`",
-     "scope": "Tactic",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45896",
-     "ai": true,
-     "sha": "903b0b6f8adcb9254cd914395f1e1c7902548c2b",
-     "files": [
-      "Mathlib/Algebra/BigOperators/Associated.lean",
-      "Mathlib/Algebra/BigOperators/Group/Finset/Piecewise.lean",
-      "Mathlib/Algebra/MonoidAlgebra/Defs.lean",
-      "Mathlib/Algebra/MvPolynomial/Basic.lean",
-      "Mathlib/Algebra/Order/Monoid/Lex.lean",
-      "Mathlib/Analysis/Calculus/TangentCone/Defs.lean"
      ]
     }
    ],
@@ -5398,9 +5435,25 @@
     "Mathlib/LinearAlgebra/Matrix/DotProduct"
    ],
    "files": 68,
-   "additions": 9,
-   "ai_additions": 0,
+   "additions": 10,
+   "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-02",
+     "title": "Some more `_inj` lemmas",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+     "ai": true,
+     "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+     "files": [
+      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+      "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+      "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+      "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+      "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+     ]
+    },
     {
      "date": "2026-11-18",
      "title": "`s ≠ ∅` simplifies to `s.Nonempty` for `Set` and `Finset`",
@@ -5459,22 +5512,6 @@
       "Mathlib/Algebra/Module/SpanRank.lean",
       "Mathlib/Algebra/MvPolynomial/Basic.lean",
       "Mathlib/Algebra/Polynomial/Splits.lean"
-     ]
-    },
-    {
-     "date": "2026-10-29",
-     "title": "Un-revert \"feat: enable Verso if no syntax or doc-gen changes (#45031)\" (#45094)",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45466",
-     "ai": false,
-     "sha": "32a422c83a18ddd0f352908187e5f68aad829904",
-     "files": [
-      "Mathlib/Algebra/AffineMonoid/Basic.lean",
-      "Mathlib/Algebra/AffineMonoid/Embedding.lean",
-      "Mathlib/Algebra/AffineMonoid/Irreducible.lean",
-      "Mathlib/Algebra/AffineMonoid/UniqueSums.lean",
-      "Mathlib/Algebra/Algebra/Bilinear.lean",
-      "Mathlib/Algebra/Algebra/Field.lean"
      ]
     }
    ],
@@ -6568,6 +6605,160 @@
  },
  "feed": [
   {
+   "date": "2026-12-02",
+   "title": "The typeclass `LinearMap.IsCompatibleDual`",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46594",
+   "ai": false,
+   "sha": "4744c681f8d12595eba2e02006b233a85006e648",
+   "files": [
+    "Mathlib/Topology/Algebra/Module/IsCompatibleDual.lean"
+   ],
+   "fields": [
+    "point_set_topology"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "A completely metrizable subspace of a T6 space is Gδ",
+   "scope": "Topology/GDelta",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/42912",
+   "ai": false,
+   "sha": "7ac3ecc3edd94c87ba72599252bdffbe9b1399ee",
+   "files": [
+    "Mathlib/Topology/GDelta/CompletelyMetrizable.lean"
+   ],
+   "fields": [
+    "point_set_topology"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Manifold structure induced by a local homeomorphism",
+   "scope": "Geometry/Manifold",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46414",
+   "ai": false,
+   "sha": "4631dfb80b15c0825b5e9a667d055fdcfffd480e",
+   "files": [
+    "Mathlib/Geometry/Manifold/ContMDiffTransitions.lean",
+    "Mathlib/Geometry/Manifold/Instances/Quotient.lean"
+   ],
+   "fields": [
+    "differential_geometry",
+    "differential_topology",
+    "poincare_proof",
+    "general_relativity"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Some more `_inj` lemmas",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46379",
+   "ai": true,
+   "sha": "3e035539015f304c40b0211a77a5ccff2c4a1f42",
+   "files": [
+    "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
+    "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
+    "Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+    "Mathlib/Algebra/Group/Submonoid/Saturation.lean",
+    "Mathlib/Algebra/LieRinehartAlgebra/Subalgebra.lean",
+    "Mathlib/Algebra/Module/Submodule/Lattice.lean"
+   ],
+   "fields": [
+    "analytic_geometry",
+    "projective",
+    "group_theory",
+    "linear_algebra",
+    "algebraic_geometry",
+    "point_set_topology",
+    "abstract_algebra",
+    "schemes",
+    "git",
+    "langlands",
+    "nine_chapters",
+    "algebraic_number_theory",
+    "representation_theory",
+    "linear_programming"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Add more `simp` theorems for `prodMap`",
+   "scope": "LinearAlgebra/Prod",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46800",
+   "ai": false,
+   "sha": "6fea32e6b3c406e14c68430b2a047754e576bda3",
+   "files": [
+    "Mathlib/LinearAlgebra/Prod.lean"
+   ],
+   "fields": [
+    "linear_algebra"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Add missing `ULift` instances",
+   "scope": "Algebra",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46729",
+   "ai": true,
+   "sha": "8a43a454cc243b4773370f2d46fd2f4c14a9da22",
+   "files": [
+    "Mathlib/Algebra/Group/ULift.lean",
+    "Mathlib/Algebra/GroupWithZero/ULift.lean",
+    "Mathlib/Algebra/Module/ULift.lean",
+    "Mathlib/Algebra/Ring/ULift.lean",
+    "Mathlib/Algebra/Star/ULift.lean"
+   ],
+   "fields": [
+    "zero",
+    "abstract_algebra"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Use `IsApply` for `ContinuousMap`",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/45093",
+   "ai": false,
+   "sha": "389398e98bfad62d1142569317fb1cdc1535e110",
+   "files": [
+    "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+    "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+    "Mathlib/Analysis/Fourier/PoissonSummation.lean",
+    "Mathlib/Analysis/Matrix/HermitianFunctionalCalculus.lean",
+    "Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean",
+    "Mathlib/Analysis/RCLike/ContinuousMap.lean"
+   ],
+   "fields": [
+    "fourier",
+    "differential_geometry",
+    "measure_theory",
+    "functional_analysis",
+    "point_set_topology",
+    "p_adic",
+    "differential_topology",
+    "poincare_proof",
+    "general_relativity",
+    "quantum_mechanics"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Norm inequalities",
+   "scope": "Analysis/Matrix/Norm",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/45196",
+   "ai": false,
+   "sha": "6e8bb2cc53f23464302c4f2251037ccf3799a3a5",
+   "files": [
+    "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+    "Mathlib/Analysis/Matrix/Normed.lean"
+   ],
+   "fields": [
+    "quantum_mechanics"
+   ]
+  },
+  {
    "date": "2026-12-01",
    "title": "Characterize independence using conditional distributions",
    "scope": "Probability/HasCondDistrib",
@@ -7435,25 +7626,6 @@
   },
   {
    "date": "2026-11-27",
-   "title": "`NonnegSpectrumClass ℝ A` from a star order and a continuous functional calculus",
-   "scope": null,
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46222",
-   "ai": false,
-   "sha": "196c5943d1af9553dc818e99a03e8e0646b12e32",
-   "files": [
-    "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
-    "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
-    "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
-    "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",
-    "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean",
-    "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean"
-   ],
-   "fields": [
-    "quantum_mechanics"
-   ]
-  },
-  {
-   "date": "2026-11-27",
    "title": "`forallImpEq`, the dual simproc to `existsAndEq`",
    "scope": "Tactic",
    "url": "https://github.com/leanprover-community/mathlib4/pull/45896",
@@ -7484,84 +7656,6 @@
     "cryptography",
     "zfc",
     "forcing"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Images of pushouts by functors",
-   "scope": "CategoryTheory/MorphismProperty",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/45529",
-   "ai": false,
-   "sha": "be4176825b15e047f0cec9711f36bfbcb55f3727",
-   "files": [
-    "Mathlib/CategoryTheory/MorphismProperty/Limits.lean",
-    "Mathlib/CategoryTheory/MorphismProperty/TransfiniteComposition.lean"
-   ],
-   "fields": [
-    "category_theory"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Smaller path graphs embed in bigger ones",
-   "scope": "Combinatorics/SimpleGraph/Hasse",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/42966",
-   "ai": false,
-   "sha": "9c879b0f78327b1fb984fd5fc042aef2325e0416",
-   "files": [
-    "Mathlib/Combinatorics/SimpleGraph/Hasse.lean"
-   ],
-   "fields": [
-    "graph_theory",
-    "combinatorics"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Monoidal abelian categories with functorial flat resolutions",
-   "scope": "CategoryTheory/Abelian",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/45413",
-   "ai": false,
-   "sha": "dba0f7f14156a59fd10c45a34f81e63740680029",
-   "files": [
-    "Mathlib/CategoryTheory/Abelian/Flat/Basic.lean",
-    "Mathlib/CategoryTheory/Limits/ExactFunctor.lean",
-    "Mathlib/CategoryTheory/ObjectProperty/Retract.lean"
-   ],
-   "fields": [
-    "category_theory",
-    "homological_algebra"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Drop unneeded typeclass assumptions",
-   "scope": "SpecificLimits/Normed",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46609",
-   "ai": false,
-   "sha": "20694f08b9d28d7a5c6d29c21734b4847847e6d0",
-   "files": [
-    "Mathlib/Analysis/SpecificLimits/Normed.lean"
-   ],
-   "fields": [
-    "rigorous_analysis"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Accessibility of inserters II",
-   "scope": "CategoryTheory/Inserter",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/45978",
-   "ai": false,
-   "sha": "d4b51dd69405cb20aa3911863691c93959225bc7",
-   "files": [
-    "Mathlib/CategoryTheory/Inserter/Accessible.lean",
-    "Mathlib/CategoryTheory/SmallObject/Iteration/Basic.lean",
-    "Mathlib/CategoryTheory/SmallObject/Iteration/ExtendToSucc.lean",
-    "Mathlib/Order/Interval/Set/InitialSeg.lean"
-   ],
-   "fields": [
-    "category_theory"
    ]
   },
   {
@@ -8451,10 +8545,10 @@
    "kind": "benchmark",
    "description": "Google DeepMind's collection of open conjectures (Erdős problems and others) stated in Lean, used as targets for provers.",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "updated": "2026-12-01",
+   "updated": "2026-12-03",
    "latest": {
-    "title": "feat(ErdosProblems/947, 1190): link the Palomar entry for the Mirsky-… (#8565)",
-    "url": "https://github.com/google-deepmind/formal-conjectures/commit/9870f42b191eef34b172f7f9da2e9c5ac23e771a"
+    "title": "feat(Wikipedia/Kaplansky): prove `promislow_group_is_torsionfree` (#8941)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/commit/e07fe6ebb3c6ac6826aebbbd423635d95e03524c"
    },
    "overview": "google-deepmind__formal-conjectures.json",
    "lean_files": 400
@@ -8470,10 +8564,10 @@
    "kind": "human",
    "description": "Formalization of the Gowers–Green–Manners–Tao proof of the polynomial Freiman–Ruzsa conjecture.",
    "url": "https://github.com/teorth/pfr",
-   "updated": "2026-11-28",
+   "updated": "2026-12-02",
    "latest": {
-    "title": "chore: bump mathlib to 903b0b6, fix breaking changes (#330)",
-    "url": "https://github.com/teorth/pfr/commit/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8"
+    "title": "chore: bump mathlib to b5247b0, fix breaking changes (#331)",
+    "url": "https://github.com/teorth/pfr/commit/d22ce56dc815e4bc08c9577b2d77571ee218d46d"
    },
    "overview": "teorth__pfr.json",
    "lean_files": 72
