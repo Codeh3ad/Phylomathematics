@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-11T23:23Z",
+ "generated": "2026-12-12T22:06Z",
  "window_days": 60,
  "mathlib": {
-  "commit": "af91b10639455980660a841248276e69b23846b7",
-  "date": "2026-12-11",
-  "files": 8771,
-  "changes": 1461,
-  "additions": 678,
-  "ai_additions": 83
+  "commit": "5948a652a19604fdd593b9ab4c2c41b7b85d6df4",
+  "date": "2026-12-12",
+  "files": 8775,
+  "changes": 1432,
+  "additions": 662,
+  "ai_additions": 81
  },
  "fields": {
   "babylonian": {
@@ -474,9 +474,25 @@
     "Mathlib/Algebra/GroupWithZero"
    ],
    "files": 60,
-   "additions": 15,
+   "additions": 16,
    "ai_additions": 6,
    "recent": [
+    {
+     "date": "2026-12-12",
+     "title": "Reinterpret functions as elements of `C(X, R)₀` when the domain is discrete",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46669",
+     "ai": false,
+     "sha": "6b0789bdeca4439e9192d3df66ab39fc02d7494d",
+     "files": [
+      "Mathlib/Algebra/Group/Hom/Basic.lean",
+      "Mathlib/Algebra/Group/Hom/Defs.lean",
+      "Mathlib/Algebra/GroupWithZero/Action/Hom.lean",
+      "Mathlib/Algebra/GroupWithZero/Hom.lean",
+      "Mathlib/Algebra/Star/Basic.lean",
+      "Mathlib/Algebra/Star/ZeroHom.lean"
+     ]
+    },
     {
      "date": "2026-12-04",
      "title": "Sum of the powers of the elements of a finite field",
@@ -533,22 +549,6 @@
       "Mathlib/Algebra/Star/ZeroHom.lean",
       "Mathlib/GroupTheory/GroupAction/DomAct/Basic.lean"
      ]
-    },
-    {
-     "date": "2026-11-30",
-     "title": "Add missing MulOpposite and AddOpposite instances",
-     "scope": "Algebra",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46727",
-     "ai": true,
-     "sha": "9d0902af463b74b88d2b46f1d4efe3598f0dfd04",
-     "files": [
-      "Mathlib/Algebra/Group/Action/Opposite.lean",
-      "Mathlib/Algebra/Group/Opposite.lean",
-      "Mathlib/Algebra/GroupWithZero/Action/Opposite.lean",
-      "Mathlib/Algebra/GroupWithZero/Opposite.lean",
-      "Mathlib/Algebra/Opposites.lean",
-      "Mathlib/Algebra/Order/Group/Opposite.lean"
-     ]
     }
    ],
    "overview": "field-zero.json"
@@ -559,7 +559,7 @@
     "Mathlib/Algebra/Polynomial"
    ],
    "files": 65,
-   "additions": 15,
+   "additions": 14,
    "ai_additions": 0,
    "recent": [
     {
@@ -1311,7 +1311,7 @@
     "Mathlib/Combinatorics/Digraph"
    ],
    "files": 80,
-   "additions": 33,
+   "additions": 32,
    "ai_additions": 2,
    "recent": [
     {
@@ -1746,8 +1746,8 @@
     "Mathlib/Analysis/Analytic"
    ],
    "files": 93,
-   "additions": 27,
-   "ai_additions": 4,
+   "additions": 26,
+   "ai_additions": 3,
    "recent": [
     {
      "date": "2026-12-08",
@@ -1826,7 +1826,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 15,
+   "additions": 13,
    "ai_additions": 1,
    "recent": [
     {
@@ -2074,7 +2074,7 @@
     "Mathlib/FieldTheory/AbelRuffini"
    ],
    "files": 189,
-   "additions": 49,
+   "additions": 48,
    "ai_additions": 10,
    "recent": [
     {
@@ -2244,7 +2244,7 @@
     "Mathlib/Data/Matrix"
    ],
    "files": 411,
-   "additions": 90,
+   "additions": 89,
    "ai_additions": 13,
    "recent": [
     {
@@ -2853,7 +2853,7 @@
     "Mathlib/MeasureTheory"
    ],
    "files": 343,
-   "additions": 47,
+   "additions": 45,
    "ai_additions": 4,
    "recent": [
     {
@@ -2928,7 +2928,7 @@
     "Mathlib/Analysis/InnerProductSpace"
    ],
    "files": 223,
-   "additions": 48,
+   "additions": 46,
    "ai_additions": 4,
    "recent": [
     {
@@ -3006,10 +3006,26 @@
    "prefixes": [
     "Mathlib/Topology"
    ],
-   "files": 712,
+   "files": 713,
    "additions": 84,
    "ai_additions": 9,
    "recent": [
+    {
+     "date": "2026-12-12",
+     "title": "Reinterpret functions as elements of `C(X, R)₀` when the domain is discrete",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46669",
+     "ai": false,
+     "sha": "6b0789bdeca4439e9192d3df66ab39fc02d7494d",
+     "files": [
+      "Mathlib/Algebra/Group/Hom/Basic.lean",
+      "Mathlib/Algebra/Group/Hom/Defs.lean",
+      "Mathlib/Algebra/GroupWithZero/Action/Hom.lean",
+      "Mathlib/Algebra/GroupWithZero/Hom.lean",
+      "Mathlib/Algebra/Star/Basic.lean",
+      "Mathlib/Algebra/Star/ZeroHom.lean"
+     ]
+    },
     {
      "date": "2026-12-10",
      "title": "Add the adjunction between K-presheaves and presheaves",
@@ -3058,20 +3074,6 @@
      "files": [
       "Mathlib/Topology/Separation/Basic.lean"
      ]
-    },
-    {
-     "date": "2026-12-08",
-     "title": "Continuous linear maps for matrices",
-     "scope": "Topology",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46675",
-     "ai": false,
-     "sha": "f640a4d99e0b9c6a4e305b20d6b65be60b4f74e9",
-     "files": [
-      "Mathlib/Data/Matrix/Basic.lean",
-      "Mathlib/Data/Matrix/Basis.lean",
-      "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Matrix.lean",
-      "Mathlib/Topology/Instances/Matrix.lean"
-     ]
     }
    ],
    "overview": "field-point_set_topology.json"
@@ -3083,9 +3085,20 @@
     "Mathlib/Algebra/Module"
    ],
    "files": 915,
-   "additions": 107,
+   "additions": 108,
    "ai_additions": 25,
    "recent": [
+    {
+     "date": "2026-12-12",
+     "title": "Multivariate gauss norm API and a lemma to discharge hdom in mul_eq_mul",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/42871",
+     "ai": false,
+     "sha": "5948a652a19604fdd593b9ab4c2c41b7b85d6df4",
+     "files": [
+      "Mathlib/RingTheory/MvPowerSeries/GaussNorm.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "`DistribMulAction` of `G ⧸ H` on fixed points",
@@ -3135,19 +3148,6 @@
      "sha": "bae5e3305f144d54ac10d82db138a2078dd22e2f",
      "files": [
       "Mathlib/RingTheory/Polynomial/Hermite/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "title": "Properties of semireal rings",
-     "scope": "Algebra/Ring",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44600",
-     "ai": false,
-     "sha": "d7713b428bddfb5f64e2cda40b79e718945aa23c",
-     "files": [
-      "Mathlib/Algebra/Ring/IsFormallyReal.lean",
-      "Mathlib/Algebra/Ring/Semireal/Basic.lean",
-      "Mathlib/Algebra/Ring/Semireal/Defs.lean"
      ]
     }
    ],
@@ -3647,7 +3647,7 @@
     "Mathlib/RepresentationTheory"
    ],
    "files": 84,
-   "additions": 23,
+   "additions": 22,
    "ai_additions": 3,
    "recent": [
     {
@@ -3991,8 +3991,8 @@
     "Mathlib/NumberTheory/Cyclotomic"
    ],
    "files": 68,
-   "additions": 30,
-   "ai_additions": 14,
+   "additions": 28,
+   "ai_additions": 13,
    "recent": [
     {
      "date": "2026-12-11",
@@ -4699,7 +4699,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 15,
+   "additions": 13,
    "ai_additions": 1,
    "recent": [
     {
@@ -4888,7 +4888,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 15,
+   "additions": 13,
    "ai_additions": 1,
    "recent": [
     {
@@ -5043,8 +5043,8 @@
     "Mathlib/Analysis/Complex"
    ],
    "files": 112,
-   "additions": 31,
-   "ai_additions": 5,
+   "additions": 30,
+   "ai_additions": 4,
    "recent": [
     {
      "date": "2026-12-08",
@@ -5184,7 +5184,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 15,
+   "additions": 13,
    "ai_additions": 1,
    "recent": [
     {
@@ -5465,7 +5465,7 @@
     "Mathlib/LinearAlgebra/Matrix/DotProduct"
    ],
    "files": 72,
-   "additions": 11,
+   "additions": 10,
    "ai_additions": 1,
    "recent": [
     {
@@ -6054,7 +6054,7 @@
     "Mathlib/Data/Nat/Choose"
    ],
    "files": 204,
-   "additions": 42,
+   "additions": 41,
    "ai_additions": 5,
    "recent": [
     {
@@ -6638,6 +6638,40 @@
   }
  },
  "feed": [
+  {
+   "date": "2026-12-12",
+   "title": "Multivariate gauss norm API and a lemma to discharge hdom in mul_eq_mul",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/42871",
+   "ai": false,
+   "sha": "5948a652a19604fdd593b9ab4c2c41b7b85d6df4",
+   "files": [
+    "Mathlib/RingTheory/MvPowerSeries/GaussNorm.lean"
+   ],
+   "fields": [
+    "abstract_algebra"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Reinterpret functions as elements of `C(X, R)₀` when the domain is discrete",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46669",
+   "ai": false,
+   "sha": "6b0789bdeca4439e9192d3df66ab39fc02d7494d",
+   "files": [
+    "Mathlib/Algebra/Group/Hom/Basic.lean",
+    "Mathlib/Algebra/Group/Hom/Defs.lean",
+    "Mathlib/Algebra/GroupWithZero/Action/Hom.lean",
+    "Mathlib/Algebra/GroupWithZero/Hom.lean",
+    "Mathlib/Algebra/Star/Basic.lean",
+    "Mathlib/Algebra/Star/ZeroHom.lean"
+   ],
+   "fields": [
+    "zero",
+    "point_set_topology"
+   ]
+  },
   {
    "date": "2026-12-11",
    "title": "`DistribMulAction` of `G ⧸ H` on fixed points",
@@ -7606,20 +7640,6 @@
    ],
    "fields": [
     "category_theory"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Scalar multiplication as a CLM on D^n",
-   "scope": null,
-   "url": "https://github.com/leanprover-community/mathlib4/pull/41531",
-   "ai": false,
-   "sha": "090a2906c90237d2ffa1b4c8e3603f0092e4e553",
-   "files": [
-    "Mathlib/Analysis/Distribution/TestFunction.lean"
-   ],
-   "fields": [
-    "pde"
    ]
   },
   {
@@ -8624,40 +8644,6 @@
     "analytic_geometry",
     "linear_algebra"
    ]
-  },
-  {
-   "date": "2026-10-13",
-   "title": "Start from a prime rather than from a factor",
-   "scope": "NumberTheory/NumberField/Ideal/KummerDedekind",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/43966",
-   "ai": true,
-   "sha": "8d0abd1631d0044e9640c951b1b294cfac677c47",
-   "files": [
-    "Mathlib/NumberTheory/NumberField/Cyclotomic/Ideal.lean",
-    "Mathlib/NumberTheory/NumberField/Ideal/KummerDedekind.lean"
-   ],
-   "fields": [
-    "algebraic_number_theory"
-   ]
-  },
-  {
-   "date": "2026-10-13",
-   "title": "Liouville theorem for entire functions with polynomial growth",
-   "scope": null,
-   "url": "https://github.com/leanprover-community/mathlib4/pull/43888",
-   "ai": true,
-   "sha": "af04d418f5cce2f1fc063ad66ac4b9ca4805a187",
-   "files": [
-    "Mathlib/Analysis/Analytic/IsolatedZeros.lean",
-    "Mathlib/Analysis/Calculus/DSlope.lean",
-    "Mathlib/Analysis/Complex/Liouville.lean",
-    "Mathlib/Analysis/Polynomial/Basic.lean",
-    "Mathlib/Logic/Function/Const.lean"
-   ],
-   "fields": [
-    "complex_analysis",
-    "complex_dynamics"
-   ]
   }
  ],
  "projects": [
@@ -8727,10 +8713,10 @@
    "kind": "benchmark",
    "description": "Google DeepMind's collection of open conjectures (Erdős problems and others) stated in Lean, used as targets for provers.",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "latest": {
-    "title": "feat(Wikipedia/RiemannZetaValues): link Lean proof of `infinite_irrational_at_odd` (#8397)",
-    "url": "https://github.com/google-deepmind/formal-conjectures/commit/2fead132e257716d07f4f62b78946682f05eaa25"
+    "title": "feat(WrittenOnTheWallII/GraphConjecture392f): add solved minDegree >= 2 variant with Palomar proof (#10255)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/commit/80b5e122847483703fb0590189ef3d101a9f1f76"
    },
    "overview": "google-deepmind__formal-conjectures.json",
    "lean_files": 400
