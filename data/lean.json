@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-12T22:06Z",
+ "generated": "2026-12-13T21:27Z",
  "window_days": 60,
  "mathlib": {
-  "commit": "5948a652a19604fdd593b9ab4c2c41b7b85d6df4",
-  "date": "2026-12-12",
-  "files": 8775,
-  "changes": 1432,
-  "additions": 662,
-  "ai_additions": 81
+  "commit": "52e777f7c0cc7e62586e936544c7e4b065143858",
+  "date": "2026-12-13",
+  "files": 8778,
+  "changes": 1404,
+  "additions": 648,
+  "ai_additions": 80
  },
  "fields": {
   "babylonian": {
@@ -197,7 +197,7 @@
     "Mathlib/Data/Int/GCD"
    ],
    "files": 57,
-   "additions": 19,
+   "additions": 15,
    "ai_additions": 2,
    "recent": [
     {
@@ -881,8 +881,8 @@
     "Mathlib/LinearAlgebra/AffineSpace"
    ],
    "files": 25,
-   "additions": 15,
-   "ai_additions": 5,
+   "additions": 13,
+   "ai_additions": 4,
    "recent": [
     {
      "date": "2026-12-07",
@@ -1584,7 +1584,7 @@
     "Mathlib/Probability/Distributions"
    ],
    "files": 35,
-   "additions": 11,
+   "additions": 10,
    "ai_additions": 0,
    "recent": [
     {
@@ -1826,7 +1826,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 13,
+   "additions": 12,
    "ai_additions": 1,
    "recent": [
     {
@@ -2155,7 +2155,7 @@
     "Mathlib/NumberTheory/Chebyshev"
    ],
    "files": 33,
-   "additions": 14,
+   "additions": 13,
    "ai_additions": 2,
    "recent": [
     {
@@ -2244,8 +2244,8 @@
     "Mathlib/Data/Matrix"
    ],
    "files": 411,
-   "additions": 89,
-   "ai_additions": 13,
+   "additions": 86,
+   "ai_additions": 12,
    "recent": [
     {
      "date": "2026-12-11",
@@ -2689,9 +2689,25 @@
     "Mathlib/Topology/Homotopy"
    ],
    "files": 181,
-   "additions": 13,
+   "additions": 11,
    "ai_additions": 0,
    "recent": [
+    {
+     "date": "2026-12-13",
+     "title": "A `CompletePartialOrder` is a `ChainCompletePartialOrder`",
+     "scope": "Order/BourbakiWitt",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46807",
+     "ai": false,
+     "sha": "1748a5294ba31904ea733d2a355efc95074b5fa3",
+     "files": [
+      "Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean",
+      "Mathlib/Order/BourbakiWitt.lean",
+      "Mathlib/Order/ChainCompletePartialOrder.lean",
+      "Mathlib/Order/CompletePartialOrder.lean",
+      "Mathlib/Order/FixedPoints.lean",
+      "Mathlib/Order/FixedPoints/Kleene.lean"
+     ]
+    },
     {
      "date": "2026-11-29",
      "title": "The model structure on Under categories",
@@ -2750,21 +2766,6 @@
       "Mathlib/Algebra/MvPolynomial/Degrees.lean",
       "Mathlib/Algebra/MvPolynomial/Equiv.lean",
       "Mathlib/Algebra/Notation/Support.lean"
-     ]
-    },
-    {
-     "date": "2026-11-18",
-     "title": "The fundamental groupoid of a Kan complex",
-     "scope": "AlgebraicTopology/SimplicialSet",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42488",
-     "ai": false,
-     "sha": "285667a9eefb81177d7fce8d1991dae7a2d3be88",
-     "files": [
-      "Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean",
-      "Mathlib/AlgebraicTopology/SimplicialSet/CompStructTruncated.lean",
-      "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
-      "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean",
-      "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean"
      ]
     }
    ],
@@ -3007,7 +3008,7 @@
     "Mathlib/Topology"
    ],
    "files": 713,
-   "additions": 84,
+   "additions": 81,
    "ai_additions": 9,
    "recent": [
     {
@@ -3089,6 +3090,22 @@
    "ai_additions": 25,
    "recent": [
     {
+     "date": "2026-12-13",
+     "title": "Functoriality of Tate cohomology",
+     "scope": "RepresentationTheory",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47028",
+     "ai": false,
+     "sha": "fd1bbbf6d0b2f3c36a7ac0f7e0f94124ca4265b5",
+     "files": [
+      "Mathlib/Algebra/Group/Equiv/Defs.lean",
+      "Mathlib/Algebra/Group/Hom/Defs.lean",
+      "Mathlib/Algebra/Module/Submodule/Map.lean",
+      "Mathlib/RepresentationTheory/Homological/TateCohomology/Basic.lean",
+      "Mathlib/RepresentationTheory/Homological/TateCohomology/Functoriality.lean",
+      "Mathlib/RepresentationTheory/Intertwining.lean"
+     ]
+    },
+    {
      "date": "2026-12-12",
      "title": "Multivariate gauss norm API and a lemma to discharge hdom in mul_eq_mul",
      "scope": null,
@@ -3137,17 +3154,6 @@
      "files": [
       "Mathlib/Algebra/Module/Submodule/Pointwise.lean",
       "Mathlib/RingTheory/FractionalIdeal/Operations.lean"
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "title": "Derivative of Hermite polynomial",
-     "scope": "Hermite",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47101",
-     "ai": false,
-     "sha": "bae5e3305f144d54ac10d82db138a2078dd22e2f",
-     "files": [
-      "Mathlib/RingTheory/Polynomial/Hermite/Basic.lean"
      ]
     }
    ],
@@ -3204,7 +3210,7 @@
     "Mathlib/Probability"
    ],
    "files": 140,
-   "additions": 21,
+   "additions": 20,
    "ai_additions": 0,
    "recent": [
     {
@@ -3646,10 +3652,26 @@
     "Mathlib/NumberTheory/ModularForms",
     "Mathlib/RepresentationTheory"
    ],
-   "files": 84,
-   "additions": 22,
+   "files": 85,
+   "additions": 23,
    "ai_additions": 3,
    "recent": [
+    {
+     "date": "2026-12-13",
+     "title": "Functoriality of Tate cohomology",
+     "scope": "RepresentationTheory",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47028",
+     "ai": false,
+     "sha": "fd1bbbf6d0b2f3c36a7ac0f7e0f94124ca4265b5",
+     "files": [
+      "Mathlib/Algebra/Group/Equiv/Defs.lean",
+      "Mathlib/Algebra/Group/Hom/Defs.lean",
+      "Mathlib/Algebra/Module/Submodule/Map.lean",
+      "Mathlib/RepresentationTheory/Homological/TateCohomology/Basic.lean",
+      "Mathlib/RepresentationTheory/Homological/TateCohomology/Functoriality.lean",
+      "Mathlib/RepresentationTheory/Intertwining.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "Use `IsApply` for `Finsupp`",
@@ -3707,17 +3729,6 @@
      "sha": "ef9241494e99ef085de3234d02e45fd63e345f48",
      "files": [
       "Mathlib/NumberTheory/ModularForms/JacobiTheta/TwoVariable.lean"
-     ]
-    },
-    {
-     "date": "2026-11-30",
-     "title": "Add `CoeFun` instance",
-     "scope": "RepresentationTheory/Coinduced",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/43948",
-     "ai": false,
-     "sha": "e02c34eb567d6f0a74a5786acb7f7e49d422fe92",
-     "files": [
-      "Mathlib/RepresentationTheory/Coinduced.lean"
      ]
     }
    ],
@@ -3806,7 +3817,7 @@
     "Mathlib/Data/Int"
    ],
    "files": 128,
-   "additions": 35,
+   "additions": 34,
    "ai_additions": 5,
    "recent": [
     {
@@ -4344,10 +4355,26 @@
    "prefixes": [
     "Mathlib/RepresentationTheory"
    ],
-   "files": 45,
-   "additions": 11,
+   "files": 46,
+   "additions": 12,
    "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-13",
+     "title": "Functoriality of Tate cohomology",
+     "scope": "RepresentationTheory",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47028",
+     "ai": false,
+     "sha": "fd1bbbf6d0b2f3c36a7ac0f7e0f94124ca4265b5",
+     "files": [
+      "Mathlib/Algebra/Group/Equiv/Defs.lean",
+      "Mathlib/Algebra/Group/Hom/Defs.lean",
+      "Mathlib/Algebra/Module/Submodule/Map.lean",
+      "Mathlib/RepresentationTheory/Homological/TateCohomology/Basic.lean",
+      "Mathlib/RepresentationTheory/Homological/TateCohomology/Functoriality.lean",
+      "Mathlib/RepresentationTheory/Intertwining.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "Use `IsApply` for `Finsupp`",
@@ -4405,17 +4432,6 @@
      "sha": "e02c34eb567d6f0a74a5786acb7f7e49d422fe92",
      "files": [
       "Mathlib/RepresentationTheory/Coinduced.lean"
-     ]
-    },
-    {
-     "date": "2026-11-27",
-     "title": "Add Burnside's theorem for matrix algebras",
-     "scope": "RepresentationTheory",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/43894",
-     "ai": false,
-     "sha": "9388acb514cda5043f81dd672849be5e53cd5409",
-     "files": [
-      "Mathlib/RepresentationTheory/AlgebraRepresentation/Basic.lean"
      ]
     }
    ],
@@ -4699,7 +4715,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 13,
+   "additions": 12,
    "ai_additions": 1,
    "recent": [
     {
@@ -4888,7 +4904,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 13,
+   "additions": 12,
    "ai_additions": 1,
    "recent": [
     {
@@ -5184,7 +5200,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 13,
+   "additions": 12,
    "ai_additions": 1,
    "recent": [
     {
@@ -5261,7 +5277,7 @@
     "Mathlib/Analysis/CStarAlgebra"
    ],
    "files": 104,
-   "additions": 38,
+   "additions": 37,
    "ai_additions": 4,
    "recent": [
     {
@@ -5636,7 +5652,7 @@
     "Mathlib/Probability"
    ],
    "files": 152,
-   "additions": 22,
+   "additions": 21,
    "ai_additions": 0,
    "recent": [
     {
@@ -5915,7 +5931,7 @@
     "Mathlib/Probability/Distributions/Gaussian"
    ],
    "files": 22,
-   "additions": 6,
+   "additions": 5,
    "ai_additions": 0,
    "recent": [
     {
@@ -6638,6 +6654,46 @@
   }
  },
  "feed": [
+  {
+   "date": "2026-12-13",
+   "title": "Functoriality of Tate cohomology",
+   "scope": "RepresentationTheory",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47028",
+   "ai": false,
+   "sha": "fd1bbbf6d0b2f3c36a7ac0f7e0f94124ca4265b5",
+   "files": [
+    "Mathlib/Algebra/Group/Equiv/Defs.lean",
+    "Mathlib/Algebra/Group/Hom/Defs.lean",
+    "Mathlib/Algebra/Module/Submodule/Map.lean",
+    "Mathlib/RepresentationTheory/Homological/TateCohomology/Basic.lean",
+    "Mathlib/RepresentationTheory/Homological/TateCohomology/Functoriality.lean",
+    "Mathlib/RepresentationTheory/Intertwining.lean"
+   ],
+   "fields": [
+    "abstract_algebra",
+    "langlands",
+    "representation_theory"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "title": "A `CompletePartialOrder` is a `ChainCompletePartialOrder`",
+   "scope": "Order/BourbakiWitt",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46807",
+   "ai": false,
+   "sha": "1748a5294ba31904ea733d2a355efc95074b5fa3",
+   "files": [
+    "Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean",
+    "Mathlib/Order/BourbakiWitt.lean",
+    "Mathlib/Order/ChainCompletePartialOrder.lean",
+    "Mathlib/Order/CompletePartialOrder.lean",
+    "Mathlib/Order/FixedPoints.lean",
+    "Mathlib/Order/FixedPoints/Kleene.lean"
+   ],
+   "fields": [
+    "algebraic_topology"
+   ]
+  },
   {
    "date": "2026-12-12",
    "title": "Multivariate gauss norm API and a lemma to discharge hdom in mul_eq_mul",
@@ -7621,25 +7677,6 @@
    "fields": [
     "group_theory",
     "algebraic_number_theory"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "The `cat_nf` simp set and its term elaborator",
-   "scope": "Tactic/CategoryTheory",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46336",
-   "ai": false,
-   "sha": "ae9538cb24aa415ed78423e1b0893dcdc4a52c80",
-   "files": [
-    "Mathlib/CategoryTheory/Category/Basic.lean",
-    "Mathlib/CategoryTheory/Functor/Basic.lean",
-    "Mathlib/CategoryTheory/Functor/Category.lean",
-    "Mathlib/CategoryTheory/Functor/Const.lean",
-    "Mathlib/Tactic.lean",
-    "Mathlib/Tactic/CategoryTheory/CatNF.lean"
-   ],
-   "fields": [
-    "category_theory"
    ]
   },
   {
@@ -8628,22 +8665,6 @@
    "fields": [
     "rigorous_analysis"
    ]
-  },
-  {
-   "date": "2026-10-13",
-   "title": "Define the range of an `AffineMap`",
-   "scope": "LinearAlgebra/AffineSubspace",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/44042",
-   "ai": true,
-   "sha": "ff5815e8fe1ecf6880c38ea997fb56395951822b",
-   "files": [
-    "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
-    "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Range.lean"
-   ],
-   "fields": [
-    "analytic_geometry",
-    "linear_algebra"
-   ]
   }
  ],
  "projects": [
@@ -8658,10 +8679,10 @@
    "kind": "human",
    "description": "Kevin Buzzard's project to formalize a proof of Fermat's Last Theorem in Lean.",
    "url": "https://github.com/ImperialCollegeLondon/FLT",
-   "updated": "2026-12-11",
+   "updated": "2026-12-13",
    "latest": {
-    "title": "chore: bump mathlib to 9d581df (v4.36.0-rc2), fix breaking changes (#1218)",
-    "url": "https://github.com/ImperialCollegeLondon/FLT/commit/af239faa138b6486dffc930f6db42eac044fc955"
+    "title": "chore: bump mathlib to fc4f59e (v4.36.0), fix breaking changes (#1221)",
+    "url": "https://github.com/ImperialCollegeLondon/FLT/commit/d8c19373a2800e8c658e5a8aa59d87f565ef30c7"
    },
    "overview": "ImperialCollegeLondon__FLT.json",
    "lean_files": 270
@@ -8713,10 +8734,10 @@
    "kind": "benchmark",
    "description": "Google DeepMind's collection of open conjectures (Erdős problems and others) stated in Lean, used as targets for provers.",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "latest": {
-    "title": "feat(WrittenOnTheWallII/GraphConjecture392f): add solved minDegree >= 2 variant with Palomar proof (#10255)",
-    "url": "https://github.com/google-deepmind/formal-conjectures/commit/80b5e122847483703fb0590189ef3d101a9f1f76"
+    "title": "feat(WrittenOnTheWallII): add conjectures 182 (open) and 184 (refuted) (#9791)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/commit/dafc97c41c5b3807281840878d096534769e7876"
    },
    "overview": "google-deepmind__formal-conjectures.json",
    "lean_files": 400
@@ -8751,10 +8772,10 @@
    "kind": "automated",
    "description": "Crowdsourced map of implications between magma laws, settled with a mix of human proofs and automated provers, all checked in Lean.",
    "url": "https://github.com/teorth/equational_theories",
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "latest": {
-    "title": "acknowledge Simons (#1548)",
-    "url": "https://github.com/teorth/equational_theories/commit/5701d2b31c520afb7a94e6baabaa8b892ec24c01"
+    "title": "Add collaboration statistics for R-1.15 (#1550)",
+    "url": "https://github.com/teorth/equational_theories/commit/6f6814bdea928079dafad061ee84ca65c7746791"
    },
    "overview": "teorth__equational_theories.json",
    "lean_files": 398
