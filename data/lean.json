@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-13T21:27Z",
+ "generated": "2026-12-15T01:32Z",
  "window_days": 60,
  "mathlib": {
-  "commit": "52e777f7c0cc7e62586e936544c7e4b065143858",
-  "date": "2026-12-13",
-  "files": 8778,
-  "changes": 1404,
-  "additions": 648,
-  "ai_additions": 80
+  "commit": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+  "date": "2026-12-15",
+  "files": 8781,
+  "changes": 1424,
+  "additions": 651,
+  "ai_additions": 82
  },
  "fields": {
   "babylonian": {
@@ -559,7 +559,7 @@
     "Mathlib/Algebra/Polynomial"
    ],
    "files": 65,
-   "additions": 14,
+   "additions": 13,
    "ai_additions": 0,
    "recent": [
     {
@@ -700,9 +700,20 @@
     "Mathlib/Algebra/MvPolynomial"
    ],
    "files": 24,
-   "additions": 9,
+   "additions": 10,
    "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-14",
+     "title": "Subset versions of `vars_monomial` and `vars_X`",
+     "scope": "Algebra/MvPolynomial/Variables",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47353",
+     "ai": false,
+     "sha": "dee8aebd1fb112149d288e7514efd6949189b4e1",
+     "files": [
+      "Mathlib/Algebra/MvPolynomial/Variables.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "Use `IsApply` for `Finsupp`",
@@ -763,22 +774,6 @@
       "Mathlib/Algebra/MvPolynomial/Degrees.lean",
       "Mathlib/Algebra/MvPolynomial/Equiv.lean",
       "Mathlib/Algebra/Notation/Support.lean"
-     ]
-    },
-    {
-     "date": "2026-11-10",
-     "title": "Use `IsApply` for `OneHom`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45472",
-     "ai": false,
-     "sha": "1d83db4da400590ea79d27f68afb15fedf623f5d",
-     "files": [
-      "Mathlib/Algebra/Group/Hom/Basic.lean",
-      "Mathlib/Algebra/Group/Hom/Defs.lean",
-      "Mathlib/Algebra/Group/Hom/Instances.lean",
-      "Mathlib/Algebra/MvPolynomial/Degrees.lean",
-      "Mathlib/Data/Nat/Factorization/Basic.lean",
-      "Mathlib/Data/Nat/Factorization/Defs.lean"
      ]
     }
    ],
@@ -1311,7 +1306,7 @@
     "Mathlib/Combinatorics/Digraph"
    ],
    "files": 80,
-   "additions": 32,
+   "additions": 31,
    "ai_additions": 2,
    "recent": [
     {
@@ -1669,8 +1664,8 @@
     "Mathlib/Order/Filter"
    ],
    "files": 65,
-   "additions": 14,
-   "ai_additions": 3,
+   "additions": 13,
+   "ai_additions": 2,
    "recent": [
     {
      "date": "2026-12-03",
@@ -2244,9 +2239,20 @@
     "Mathlib/Data/Matrix"
    ],
    "files": 411,
-   "additions": 86,
-   "ai_additions": 12,
+   "additions": 87,
+   "ai_additions": 13,
    "recent": [
+    {
+     "date": "2026-12-14",
+     "title": "`E₆`, `E₇`, and `E₈` are positive definite",
+     "scope": "LinearAlgebra/Matrix/Cartan/Basic",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47355",
+     "ai": true,
+     "sha": "298ed6db189483e26a1dc3f6c7d0f1d4d94d01d4",
+     "files": [
+      "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "Use `IsApply` for `Finsupp`",
@@ -2295,17 +2301,6 @@
      "sha": "bf990010db934c47ecea487236864b3f90200839",
      "files": [
       "Mathlib/LinearAlgebra/TensorProduct/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "title": "Implement Dynkin types of Cartan matrices",
-     "scope": "LinearAlgebra/Matrix/Cartan/DynkinType",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47010",
-     "ai": false,
-     "sha": "4ff82958b7858075a295783dd7afde928a214438",
-     "files": [
-      "Mathlib/LinearAlgebra/Matrix/Cartan/DynkinType.lean"
      ]
     }
    ],
@@ -2776,7 +2771,7 @@
     "Mathlib/Dynamics"
    ],
    "files": 38,
-   "additions": 10,
+   "additions": 9,
    "ai_additions": 1,
    "recent": [
     {
@@ -2858,6 +2853,17 @@
    "ai_additions": 4,
    "recent": [
     {
+     "date": "2026-12-14",
+     "title": "Add `trim_mono`, `trim_sum`, `trim_smul`",
+     "scope": "MeasureTheory",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47312",
+     "ai": false,
+     "sha": "b1d3a32fb0a8ad3d2327a7cf3e05351c0c9cbf97",
+     "files": [
+      "Mathlib/MeasureTheory/Measure/Trim.lean"
+     ]
+    },
+    {
      "date": "2026-12-10",
      "title": "The integrals of a vector-valued bounded continuous function converge along a converging family of probability measures",
      "scope": null,
@@ -2903,22 +2909,6 @@
       "Mathlib/Probability/Kernel/Composition/MeasureCompProd.lean",
       "Mathlib/Probability/Kernel/MeasurableLIntegral.lean"
      ]
-    },
-    {
-     "date": "2026-12-07",
-     "title": "Generalize Dirac measure lemmas",
-     "scope": "MeasureTheory",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46444",
-     "ai": false,
-     "sha": "a4896d2add547638755918606a6b3fae967db706",
-     "files": [
-      "Mathlib/MeasureTheory/Constructions/Dieudonne.lean",
-      "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
-      "Mathlib/MeasureTheory/Measure/Dirac/Basic.lean",
-      "Mathlib/MeasureTheory/Measure/Dirac/Def.lean",
-      "Mathlib/MeasureTheory/Measure/Typeclasses/ZeroOne.lean",
-      "Mathlib/Probability/Distributions/Bernoulli.lean"
-     ]
     }
    ],
    "overview": "field-measure_theory.json"
@@ -2929,9 +2919,20 @@
     "Mathlib/Analysis/InnerProductSpace"
    ],
    "files": 223,
-   "additions": 46,
+   "additions": 47,
    "ai_additions": 4,
    "recent": [
+    {
+     "date": "2026-12-13",
+     "title": "Properties of predicates over balanced sets",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46926",
+     "ai": false,
+     "sha": "374df6e4a15e28768304a0cf56aaaca6d66e4e0f",
+     "files": [
+      "Mathlib/Analysis/Normed/Module/RCLike/Basic.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "Use `IsApply` for `Finsupp`",
@@ -2983,22 +2984,6 @@
      "files": [
       "Mathlib/Analysis/InnerProductSpace/Reproducing.lean"
      ]
-    },
-    {
-     "date": "2026-12-07",
-     "title": "Add det and charpoly of an endomorphism preserving complementary submodules and simplify proofs",
-     "scope": "LinearAlgebra",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45312",
-     "ai": false,
-     "sha": "c96f28b44a7cc81e14137d3e33e0ae37f3daf070",
-     "files": [
-      "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
-      "Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean",
-      "Mathlib/LinearAlgebra/Charpoly/ToMatrix.lean",
-      "Mathlib/LinearAlgebra/Determinant.lean",
-      "Mathlib/LinearAlgebra/Eigenspace/Zero.lean",
-      "Mathlib/LinearAlgebra/Projection.lean"
-     ]
     }
    ],
    "overview": "field-functional_analysis.json"
@@ -3008,9 +2993,25 @@
     "Mathlib/Topology"
    ],
    "files": 713,
-   "additions": 81,
-   "ai_additions": 9,
+   "additions": 77,
+   "ai_additions": 10,
    "recent": [
+    {
+     "date": "2026-12-15",
+     "title": "Compactness of unitary and matrix unitary groups",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47255",
+     "ai": true,
+     "sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/Basic.lean",
+      "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+      "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+      "Mathlib/Analysis/Matrix/Normed.lean",
+      "Mathlib/Topology/Algebra/Group/Matrix.lean",
+      "Mathlib/Topology/Instances/Matrix.lean"
+     ]
+    },
     {
      "date": "2026-12-12",
      "title": "Reinterpret functions as elements of `C(X, R)₀` when the domain is discrete",
@@ -3064,17 +3065,6 @@
       "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
       "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Restrict.lean"
      ]
-    },
-    {
-     "date": "2026-12-08",
-     "title": "If `s` is closed, so is `insert x s`",
-     "scope": "Topology/Separation",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47005",
-     "ai": false,
-     "sha": "e72e27cc8eec0fd45c0d78764b06178c55374d7c",
-     "files": [
-      "Mathlib/Topology/Separation/Basic.lean"
-     ]
     }
    ],
    "overview": "field-point_set_topology.json"
@@ -3086,9 +3076,20 @@
     "Mathlib/Algebra/Module"
    ],
    "files": 915,
-   "additions": 108,
+   "additions": 109,
    "ai_additions": 25,
    "recent": [
+    {
+     "date": "2026-12-13",
+     "title": "Add Hensel lemma for non-monic polynomials",
+     "scope": "RingTheory/Henselian",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/43082",
+     "ai": false,
+     "sha": "6d5aaf99127b74a3262508df89c95917b8d8da86",
+     "files": [
+      "Mathlib/RingTheory/Henselian.lean"
+     ]
+    },
     {
      "date": "2026-12-13",
      "title": "Functoriality of Tate cohomology",
@@ -3142,18 +3143,6 @@
       "Mathlib/Algebra/FreeAbelianGroup/Finsupp.lean",
       "Mathlib/Algebra/Group/Finsupp.lean",
       "Mathlib/Algebra/Group/FunLike.lean"
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "title": "`IsScalarTower` instance for pointwise actions on submodules",
-     "scope": "Algebra/Module/Submodule/Pointwise",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47070",
-     "ai": true,
-     "sha": "48f5779f0c61dc046c4ee2132be9ceec2302cabb",
-     "files": [
-      "Mathlib/Algebra/Module/Submodule/Pointwise.lean",
-      "Mathlib/RingTheory/FractionalIdeal/Operations.lean"
      ]
     }
    ],
@@ -3817,9 +3806,20 @@
     "Mathlib/Data/Int"
    ],
    "files": 128,
-   "additions": 34,
-   "ai_additions": 5,
+   "additions": 35,
+   "ai_additions": 6,
    "recent": [
+    {
+     "date": "2026-12-14",
+     "title": "`E₆`, `E₇`, and `E₈` are positive definite",
+     "scope": "LinearAlgebra/Matrix/Cartan/Basic",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47355",
+     "ai": true,
+     "sha": "298ed6db189483e26a1dc3f6c7d0f1d4d94d01d4",
+     "files": [
+      "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "Use `IsApply` for `Finsupp`",
@@ -3872,17 +3872,6 @@
       "Mathlib/LinearAlgebra/Matrix/Symmetrizable.lean",
       "Mathlib/LinearAlgebra/Matrix/ZMatrix.lean",
       "Mathlib/Logic/Function/Const.lean"
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "title": "Diagonal embedding into the general linear group",
-     "scope": "LinearAlgebra/Matrix",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46886",
-     "ai": false,
-     "sha": "ff68c4cbbe15d1708539306d31558d4be9d63f23",
-     "files": [
-      "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean"
      ]
     }
    ],
@@ -4270,7 +4259,7 @@
     "Mathlib/Geometry/Manifold/Algebra"
    ],
    "files": 66,
-   "additions": 12,
+   "additions": 11,
    "ai_additions": 0,
    "recent": [
     {
@@ -5059,7 +5048,7 @@
     "Mathlib/Analysis/Complex"
    ],
    "files": 112,
-   "additions": 30,
+   "additions": 29,
    "ai_additions": 4,
    "recent": [
     {
@@ -5277,9 +5266,50 @@
     "Mathlib/Analysis/CStarAlgebra"
    ],
    "files": 104,
-   "additions": 37,
-   "ai_additions": 4,
+   "additions": 40,
+   "ai_additions": 5,
    "recent": [
+    {
+     "date": "2026-12-15",
+     "title": "Compactness of unitary and matrix unitary groups",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47255",
+     "ai": true,
+     "sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/Basic.lean",
+      "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+      "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+      "Mathlib/Analysis/Matrix/Normed.lean",
+      "Mathlib/Topology/Algebra/Group/Matrix.lean",
+      "Mathlib/Topology/Instances/Matrix.lean"
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "title": "Extreme points of the closed unit ball description",
+     "scope": "Analysis/CStarAlgebra/Extreme",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47249",
+     "ai": false,
+     "sha": "d61feb76bb9a4990d4d8d068356951fb2b62c9ac",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/Extreme.lean",
+      "Mathlib/Analysis/Convex/Extreme.lean"
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "title": "Continuous star homomorphisms between C⋆-rings are contractive",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46689",
+     "ai": false,
+     "sha": "66adddefd4f646fde1faa4c9e6c613189397ae05",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/Basic.lean",
+      "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+      "Mathlib/Analysis/CStarAlgebra/Unitization.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "Use `IsApply` for `Finsupp`",
@@ -5305,40 +5335,6 @@
      "sha": "a38bcf5f02dfddeb6dc0251573c9bde647b21262",
      "files": [
       "Mathlib/Analysis/CStarAlgebra/Extreme.lean"
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "title": "Star-orthogonality and the continuous functional calculus",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45489",
-     "ai": false,
-     "sha": "c61cf71fac680970b165e18363185f4153f8ee0b",
-     "files": [
-      "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Orthogonal.lean"
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "title": "Characterise the adjoint domain",
-     "scope": "Analysis/InnerProductSpace/LinearPMap",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45828",
-     "ai": false,
-     "sha": "3671502a9eba78b4b015dc4f919ee4d794489fdb",
-     "files": [
-      "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
-      "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Restrict.lean"
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "title": "Add hasSum_outerKernel_apply",
-     "scope": "Analysis/InnerProductSpace/Reproducing",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46887",
-     "ai": false,
-     "sha": "d036f12a43776d4d60e9c36d4fb3ccb44585b184",
-     "files": [
-      "Mathlib/Analysis/InnerProductSpace/Reproducing.lean"
      ]
     }
    ],
@@ -5481,9 +5477,21 @@
     "Mathlib/LinearAlgebra/Matrix/DotProduct"
    ],
    "files": 72,
-   "additions": 10,
+   "additions": 11,
    "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-14",
+     "title": "Extreme points of the closed unit ball description",
+     "scope": "Analysis/CStarAlgebra/Extreme",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47249",
+     "ai": false,
+     "sha": "d61feb76bb9a4990d4d8d068356951fb2b62c9ac",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/Extreme.lean",
+      "Mathlib/Analysis/Convex/Extreme.lean"
+     ]
+    },
     {
      "date": "2026-12-03",
      "title": "Jensen-Type Inequality for Circle Averages",
@@ -5546,19 +5554,6 @@
       "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
       "Mathlib/Topology/Path.lean"
      ]
-    },
-    {
-     "date": "2026-11-09",
-     "title": "The equality case of the triangle inequality",
-     "scope": "Analysis/Complex",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/39915",
-     "ai": false,
-     "sha": "612433bda1d7724fe092c8c978c89d321aaa784c",
-     "files": [
-      "Mathlib/Analysis/Convex/TriangleEquality.lean",
-      "Mathlib/Analysis/Normed/Module/Normalize.lean",
-      "Mathlib/LinearAlgebra/Ray.lean"
-     ]
     }
    ],
    "overview": "field-linear_programming.json"
@@ -5569,7 +5564,7 @@
     "Mathlib/Algebra/Lie"
    ],
    "files": 75,
-   "additions": 14,
+   "additions": 13,
    "ai_additions": 0,
    "recent": [
     {
@@ -6070,7 +6065,7 @@
     "Mathlib/Data/Nat/Choose"
    ],
    "files": 204,
-   "additions": 41,
+   "additions": 40,
    "ai_additions": 5,
    "recent": [
     {
@@ -6654,6 +6649,129 @@
   }
  },
  "feed": [
+  {
+   "date": "2026-12-15",
+   "title": "Compactness of unitary and matrix unitary groups",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47255",
+   "ai": true,
+   "sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+   "files": [
+    "Mathlib/Analysis/CStarAlgebra/Basic.lean",
+    "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+    "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+    "Mathlib/Analysis/Matrix/Normed.lean",
+    "Mathlib/Topology/Algebra/Group/Matrix.lean",
+    "Mathlib/Topology/Instances/Matrix.lean"
+   ],
+   "fields": [
+    "point_set_topology",
+    "quantum_mechanics"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Extreme points of the closed unit ball description",
+   "scope": "Analysis/CStarAlgebra/Extreme",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47249",
+   "ai": false,
+   "sha": "d61feb76bb9a4990d4d8d068356951fb2b62c9ac",
+   "files": [
+    "Mathlib/Analysis/CStarAlgebra/Extreme.lean",
+    "Mathlib/Analysis/Convex/Extreme.lean"
+   ],
+   "fields": [
+    "quantum_mechanics",
+    "linear_programming"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "`E₆`, `E₇`, and `E₈` are positive definite",
+   "scope": "LinearAlgebra/Matrix/Cartan/Basic",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47355",
+   "ai": true,
+   "sha": "298ed6db189483e26a1dc3f6c7d0f1d4d94d01d4",
+   "files": [
+    "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean"
+   ],
+   "fields": [
+    "linear_algebra",
+    "nine_chapters"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Subset versions of `vars_monomial` and `vars_X`",
+   "scope": "Algebra/MvPolynomial/Variables",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47353",
+   "ai": false,
+   "sha": "dee8aebd1fb112149d288e7514efd6949189b4e1",
+   "files": [
+    "Mathlib/Algebra/MvPolynomial/Variables.lean"
+   ],
+   "fields": [
+    "symbolic_algebra"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Add `trim_mono`, `trim_sum`, `trim_smul`",
+   "scope": "MeasureTheory",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47312",
+   "ai": false,
+   "sha": "b1d3a32fb0a8ad3d2327a7cf3e05351c0c9cbf97",
+   "files": [
+    "Mathlib/MeasureTheory/Measure/Trim.lean"
+   ],
+   "fields": [
+    "measure_theory"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Continuous star homomorphisms between C⋆-rings are contractive",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46689",
+   "ai": false,
+   "sha": "66adddefd4f646fde1faa4c9e6c613189397ae05",
+   "files": [
+    "Mathlib/Analysis/CStarAlgebra/Basic.lean",
+    "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+    "Mathlib/Analysis/CStarAlgebra/Unitization.lean"
+   ],
+   "fields": [
+    "quantum_mechanics"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Properties of predicates over balanced sets",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46926",
+   "ai": false,
+   "sha": "374df6e4a15e28768304a0cf56aaaca6d66e4e0f",
+   "files": [
+    "Mathlib/Analysis/Normed/Module/RCLike/Basic.lean"
+   ],
+   "fields": [
+    "functional_analysis"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Add Hensel lemma for non-monic polynomials",
+   "scope": "RingTheory/Henselian",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/43082",
+   "ai": false,
+   "sha": "6d5aaf99127b74a3262508df89c95917b8d8da86",
+   "files": [
+    "Mathlib/RingTheory/Henselian.lean"
+   ],
+   "fields": [
+    "abstract_algebra"
+   ]
+  },
   {
    "date": "2026-12-13",
    "title": "Functoriality of Tate cohomology",
@@ -7537,130 +7655,6 @@
     "group_theory",
     "abstract_algebra",
     "algebraic_number_theory"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "title": "In a C⋆-algebra, `‖algebraMap ℝ A r + a‖ = r + ‖a‖` for `0 ≤ a` and `0 ≤ r`",
-   "scope": null,
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46914",
-   "ai": false,
-   "sha": "c2eaf807294d861704d89fbb9b72dba704741f0a",
-   "files": [
-    "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean"
-   ],
-   "fields": [
-    "quantum_mechanics"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Bonds leaving a path in a finite Cartan matrix",
-   "scope": "LinearAlgebra/Matrix/Cartan/Bonds",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/45796",
-   "ai": false,
-   "sha": "ce08ba1dc0f18d98ff8265099a7605d79918ab7f",
-   "files": [
-    "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
-    "Mathlib/LinearAlgebra/Matrix/Cartan/Bonds.lean",
-    "Mathlib/LinearAlgebra/Matrix/Symmetrizable.lean",
-    "Mathlib/LinearAlgebra/Matrix/ZMatrix.lean",
-    "Mathlib/Logic/Function/Const.lean"
-   ],
-   "fields": [
-    "linear_algebra",
-    "nine_chapters"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "title": "The real and imaginary parts are continuous",
-   "scope": null,
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46929",
-   "ai": false,
-   "sha": "eb5d52fde298870844f65dee6b8807cb9d7c4c99",
-   "files": [
-    "Mathlib/Analysis/Complex/Basic.lean"
-   ],
-   "fields": [
-    "complex_analysis",
-    "complex_dynamics"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Count solutions of `y^2 = f(x)` via the quadratic character",
-   "scope": "NumberTheory/LegendreSymbol",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46629",
-   "ai": false,
-   "sha": "abef8115f3e5c5317dd18bad77accbbdff31eb49",
-   "files": [
-    "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean"
-   ],
-   "fields": [
-    "modern_number_theory"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Partial isometries on star rings",
-   "scope": "Algebra/Star",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46945",
-   "ai": false,
-   "sha": "e364a07edff960440099b50acbc2015d1c24f693",
-   "files": [
-    "Mathlib/Algebra/Star/Module.lean",
-    "Mathlib/Algebra/Star/PartialIsometry.lean",
-    "Mathlib/Algebra/Star/StarProjection.lean",
-    "Mathlib/Algebra/Star/Unitary.lean",
-    "Mathlib/Analysis/CStarAlgebra/Basic.lean",
-    "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Projection.lean"
-   ],
-   "fields": [
-    "quantum_mechanics"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Density functions from laws",
-   "scope": "Probability/HasLaw",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46885",
-   "ai": false,
-   "sha": "682fe9a0f00b4303aee431a069f6b9b3299511ec",
-   "files": [
-    "Mathlib/Probability/HasLaw.lean"
-   ],
-   "fields": [
-    "axiomatic_probability",
-    "learning_theory"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Add theorem `coprod_prod`",
-   "scope": "LinearAlgebra/Prod",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46578",
-   "ai": false,
-   "sha": "f7c961f0f9d707a693f6a51d6fcbb714e6c80369",
-   "files": [
-    "Mathlib/LinearAlgebra/Prod.lean"
-   ],
-   "fields": [
-    "linear_algebra"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Generalize isometryEquivWeightedSumSquares",
-   "scope": "QuadraticForm/IsometryEquiv",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46852",
-   "ai": false,
-   "sha": "caa61fb292eddc300edfb122810becfba5881509",
-   "files": [
-    "Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean"
-   ],
-   "fields": [
-    "linear_algebra"
    ]
   },
   {
@@ -8650,21 +8644,6 @@
     "linear_algebra",
     "abstract_algebra"
    ]
-  },
-  {
-   "date": "2026-10-14",
-   "title": "Misc filter limit lemmas",
-   "scope": "Order/Filter",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/44847",
-   "ai": true,
-   "sha": "e2d19419b0cded0511f4130186fc9c8a32e04eb8",
-   "files": [
-    "Mathlib/Order/Filter/AtTopBot/Ring.lean",
-    "Mathlib/Order/Filter/Pointwise.lean"
-   ],
-   "fields": [
-    "rigorous_analysis"
-   ]
   }
  ],
  "projects": [
@@ -8734,10 +8713,10 @@
    "kind": "benchmark",
    "description": "Google DeepMind's collection of open conjectures (Erdős problems and others) stated in Lean, used as targets for provers.",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "latest": {
-    "title": "feat(WrittenOnTheWallII): add conjectures 182 (open) and 184 (refuted) (#9791)",
-    "url": "https://github.com/google-deepmind/formal-conjectures/commit/dafc97c41c5b3807281840878d096534769e7876"
+    "title": "feat(Kourovka/21_89): add Problem 21.89 (#7889)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/commit/d7374a80e898669310656782dac731c1739a4665"
    },
    "overview": "google-deepmind__formal-conjectures.json",
    "lean_files": 400
