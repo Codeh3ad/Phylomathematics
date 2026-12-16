@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-16T02:16Z",
+ "generated": "2026-12-16T17:10Z",
  "window_days": 60,
  "mathlib": {
-  "commit": "b876785bd4745d27de3a29d558ca1ef296100e5e",
+  "commit": "30995d2de8a8f7fcb6811441242d31b02a5edd3a",
   "date": "2026-12-16",
-  "files": 8787,
-  "changes": 1455,
-  "additions": 666,
-  "ai_additions": 82
+  "files": 8789,
+  "changes": 1425,
+  "additions": 649,
+  "ai_additions": 81
  },
  "fields": {
   "babylonian": {
@@ -184,7 +184,7 @@
     "Mathlib/Data/Int/GCD"
    ],
    "files": 57,
-   "additions": 15,
+   "additions": 14,
    "ai_additions": 2,
    "recent": [
     {
@@ -715,9 +715,21 @@
     "Mathlib/Algebra/MvPolynomial"
    ],
    "files": 24,
-   "additions": 11,
+   "additions": 12,
    "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-16",
+     "title": "Generalize theorems",
+     "scope": "Algebra/MvPolynomial/Monad",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47147",
+     "ai": false,
+     "sha": "a011ee2f73c52d8f7cc4f952921ce4bd836956b9",
+     "files": [
+      "Mathlib/Algebra/MvPolynomial/Expand.lean",
+      "Mathlib/Algebra/MvPolynomial/Monad.lean"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "More versions of `x - y` divides `p(x) - p(y)`",
@@ -771,20 +783,6 @@
       "Mathlib/Algebra/MvPolynomial/Basic.lean",
       "Mathlib/Algebra/Order/Monoid/Lex.lean",
       "Mathlib/Analysis/Calculus/TangentCone/Defs.lean"
-     ]
-    },
-    {
-     "date": "2026-11-18",
-     "title": "Relation between `inertiaIdempotent` and `extendScalars`",
-     "scope": "RingTheory/Unramified/Finite",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46137",
-     "ai": false,
-     "sha": "9b72eb878d087e9ef7edd2001d9bfcf545510cab",
-     "files": [
-      "Mathlib/Algebra/Algebra/Bilinear.lean",
-      "Mathlib/Algebra/MvPolynomial/Degrees.lean",
-      "Mathlib/RingTheory/TensorProduct/Maps.lean",
-      "Mathlib/RingTheory/Unramified/Finite.lean"
      ]
     }
    ],
@@ -1330,7 +1328,7 @@
     "Mathlib/Combinatorics/Digraph"
    ],
    "files": 80,
-   "additions": 33,
+   "additions": 31,
    "ai_additions": 2,
    "recent": [
     {
@@ -1763,10 +1761,24 @@
     "Mathlib/Analysis/Complex",
     "Mathlib/Analysis/Analytic"
    ],
-   "files": 93,
+   "files": 94,
    "additions": 28,
-   "ai_additions": 3,
+   "ai_additions": 4,
    "recent": [
+    {
+     "date": "2026-12-16",
+     "title": "Deficiencies of meromorphic functions",
+     "scope": "Analysis/Complex/ValueDistribution",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46608",
+     "ai": true,
+     "sha": "585615ed006f19d39082db4651a32742936b940a",
+     "files": [
+      "Mathlib/Analysis/Complex/ValueDistribution/CharacteristicFunction.lean",
+      "Mathlib/Analysis/Complex/ValueDistribution/Deficiency/Basic.lean",
+      "Mathlib/Analysis/Complex/ValueDistribution/FirstMainTheorem.lean",
+      "Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Truncated.lean"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "Make `nontriviality` work with `AnalyticAt` etc",
@@ -1819,17 +1831,6 @@
       "Mathlib/Tactic.lean",
       "Mathlib/Tactic/Inclusion/Extension/IntervalDyadicReal/Pi.lean"
      ]
-    },
-    {
-     "date": "2026-12-05",
-     "title": "The real and imaginary parts are continuous",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46929",
-     "ai": false,
-     "sha": "eb5d52fde298870844f65dee6b8807cb9d7c4c99",
-     "files": [
-      "Mathlib/Analysis/Complex/Basic.lean"
-     ]
     }
    ],
    "overview": "field-complex_analysis.json"
@@ -1839,7 +1840,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 12,
+   "additions": 11,
    "ai_additions": 1,
    "recent": [
     {
@@ -2087,9 +2088,20 @@
     "Mathlib/FieldTheory/AbelRuffini"
    ],
    "files": 189,
-   "additions": 47,
+   "additions": 45,
    "ai_additions": 10,
    "recent": [
+    {
+     "date": "2026-12-16",
+     "title": "Relate stabilizers and fixed points of subgroups",
+     "scope": "GroupTheory/GroupAction/FixedPoints",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47300",
+     "ai": false,
+     "sha": "653a4da2b9c9e013d9a8be5069c589b78d24abd7",
+     "files": [
+      "Mathlib/GroupTheory/GroupAction/FixedPoints.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "`DistribMulAction` of `G ⧸ H` on fixed points",
@@ -2143,18 +2155,6 @@
       "Mathlib/GroupTheory/Finiteness.lean",
       "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
       "Mathlib/RingTheory/Finiteness/Defs.lean"
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "title": "Roots of unity of a number field with a real place",
-     "scope": "NumberTheory/NumberField/Units/Basic",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46633",
-     "ai": true,
-     "sha": "197493e075264f39f11bec5f70aae82c562ca12e",
-     "files": [
-      "Mathlib/GroupTheory/Torsion.lean",
-      "Mathlib/NumberTheory/NumberField/Units/Basic.lean"
      ]
     }
    ],
@@ -2257,7 +2257,7 @@
     "Mathlib/Data/Matrix"
    ],
    "files": 413,
-   "additions": 88,
+   "additions": 86,
    "ai_additions": 12,
    "recent": [
     {
@@ -2481,7 +2481,7 @@
     "Mathlib/Geometry/Manifold/VectorBundle"
    ],
    "files": 17,
-   "additions": 3,
+   "additions": 2,
    "ai_additions": 0,
    "recent": [
     {
@@ -2511,18 +2511,6 @@
       "Mathlib/Algebra/Lie/Basis/Basic.lean",
       "Mathlib/Algebra/Lie/Subalgebra.lean"
      ]
-    },
-    {
-     "date": "2026-10-17",
-     "title": "The bundle of continuous alternating maps is `C^n`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/43234",
-     "ai": false,
-     "sha": "8dbe5f04552f35483ff0beae2f0ad025caa0f148",
-     "files": [
-      "Mathlib/Geometry/Manifold/VectorBundle/ContinuousAlternatingMap.lean",
-      "Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean"
-     ]
     }
    ],
    "overview": "field-riemannian_geometry.json"
@@ -2533,7 +2521,7 @@
     "Mathlib/SetTheory/Ordinal"
    ],
    "files": 47,
-   "additions": 21,
+   "additions": 19,
    "ai_additions": 0,
    "recent": [
     {
@@ -2961,6 +2949,21 @@
    "ai_additions": 4,
    "recent": [
     {
+     "date": "2026-12-16",
+     "title": "Prove Ostrowski's theorem for number fields, archimedean case",
+     "scope": "NumberTheory/NumberField/Ostrowski",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45671",
+     "ai": false,
+     "sha": "105e7efc89c0fd1de67f2ae026c15760dab66282",
+     "files": [
+      "Mathlib/Algebra/Order/AbsoluteValue/Basic.lean",
+      "Mathlib/Analysis/Normed/Field/Ultra.lean",
+      "Mathlib/Analysis/Polynomial/CauchyBound.lean",
+      "Mathlib/NumberTheory/NumberField/Ostrowski.lean",
+      "Mathlib/NumberTheory/Ostrowski.lean"
+     ]
+    },
+    {
      "date": "2026-12-15",
      "title": "Make `nontriviality` work with `AnalyticAt` etc",
      "scope": null,
@@ -3016,21 +3019,6 @@
       "Mathlib/Analysis/Normed/Module/WithConv.lean",
       "Mathlib/Topology/Algebra/WithConv.lean"
      ]
-    },
-    {
-     "date": "2026-12-15",
-     "title": "Tfae for idempotent elements",
-     "scope": "Algebra/Star/PartialIsometry",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46959",
-     "ai": false,
-     "sha": "b7ae723d23ad2567d677090306ca3f2b358d21ae",
-     "files": [
-      "Mathlib/Algebra/Order/Star/PartialIsometry.lean",
-      "Mathlib/Algebra/Star/PartialIsometry.lean",
-      "Mathlib/Algebra/Star/StarProjection.lean",
-      "Mathlib/Analysis/CStarAlgebra/Projection.lean",
-      "Mathlib/Analysis/InnerProductSpace/Adjoint.lean"
-     ]
     }
    ],
    "overview": "field-functional_analysis.json"
@@ -3043,6 +3031,22 @@
    "additions": 84,
    "ai_additions": 10,
    "recent": [
+    {
+     "date": "2026-12-16",
+     "title": "`dense_iff_topologicalClosure_eq_top` for subobjects",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47097",
+     "ai": false,
+     "sha": "e0a6860d9e924cd2b95af1acd3b42e6d1d51c8b8",
+     "files": [
+      "Mathlib/Topology/Algebra/Algebra.lean",
+      "Mathlib/Topology/Algebra/Field.lean",
+      "Mathlib/Topology/Algebra/Group/Subgroup.lean",
+      "Mathlib/Topology/Algebra/IntermediateField.lean",
+      "Mathlib/Topology/Algebra/Monoid.lean",
+      "Mathlib/Topology/Algebra/NonUnitalAlgebra.lean"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "Make `nontriviality` work with `AnalyticAt` etc",
@@ -3100,18 +3104,6 @@
       "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
       "Mathlib/MeasureTheory/Integral/BoundedContinuousFunction.lean"
      ]
-    },
-    {
-     "date": "2026-12-15",
-     "title": "Simp lemmas for `smulSet`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47260",
-     "ai": false,
-     "sha": "f8d1d76ed29862708e6d8cff91d5ac6dfe2ca8f2",
-     "files": [
-      "Mathlib/Algebra/Group/Pointwise/Set/Scalar.lean",
-      "Mathlib/Topology/Algebra/ProperAction/Basic.lean"
-     ]
     }
    ],
    "overview": "field-point_set_topology.json"
@@ -3123,7 +3115,7 @@
     "Mathlib/Algebra/Module"
    ],
    "files": 915,
-   "additions": 108,
+   "additions": 105,
    "ai_additions": 24,
    "recent": [
     {
@@ -3689,7 +3681,7 @@
     "Mathlib/RepresentationTheory"
    ],
    "files": 85,
-   "additions": 24,
+   "additions": 23,
    "ai_additions": 3,
    "recent": [
     {
@@ -3858,9 +3850,23 @@
     "Mathlib/Data/Int"
    ],
    "files": 130,
-   "additions": 35,
+   "additions": 36,
    "ai_additions": 6,
    "recent": [
+    {
+     "date": "2026-12-16",
+     "title": "`CharP` exists for `AddMonoidWithOne`",
+     "scope": "Algebra/CharP",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47354",
+     "ai": false,
+     "sha": "8c2d28332cf6b2b1ce7a29ffcd89f5c878195765",
+     "files": [
+      "Mathlib/Algebra/Algebra/Rat.lean",
+      "Mathlib/Algebra/CharP/Defs.lean",
+      "Mathlib/Data/Int/Cast/Basic.lean",
+      "Mathlib/Data/Nat/Cast/Defs.lean"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "Leaf steps for A, F₄, G₂",
@@ -3910,18 +3916,6 @@
      "sha": "4ff82958b7858075a295783dd7afde928a214438",
      "files": [
       "Mathlib/LinearAlgebra/Matrix/Cartan/DynkinType.lean"
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "title": "Attaching a leaf to a matrix",
-     "scope": "LinearAlgebra/Matrix/Cartan/Basic",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45797",
-     "ai": false,
-     "sha": "f5b7d335d253ead4ba240b0748f9eb3c2f4855a3",
-     "files": [
-      "Mathlib/GroupTheory/Perm/Fin.lean",
-      "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean"
      ]
     }
    ],
@@ -4028,9 +4022,24 @@
     "Mathlib/NumberTheory/Cyclotomic"
    ],
    "files": 68,
-   "additions": 29,
+   "additions": 30,
    "ai_additions": 13,
    "recent": [
+    {
+     "date": "2026-12-16",
+     "title": "Prove Ostrowski's theorem for number fields, archimedean case",
+     "scope": "NumberTheory/NumberField/Ostrowski",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45671",
+     "ai": false,
+     "sha": "105e7efc89c0fd1de67f2ae026c15760dab66282",
+     "files": [
+      "Mathlib/Algebra/Order/AbsoluteValue/Basic.lean",
+      "Mathlib/Analysis/Normed/Field/Ultra.lean",
+      "Mathlib/Analysis/Polynomial/CauchyBound.lean",
+      "Mathlib/NumberTheory/NumberField/Ostrowski.lean",
+      "Mathlib/NumberTheory/Ostrowski.lean"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "Generalize IsNonarchimedean.apply_le_one_of_isIntegral",
@@ -4089,18 +4098,6 @@
       "Mathlib/GroupTheory/Finiteness.lean",
       "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
       "Mathlib/RingTheory/Finiteness/Defs.lean"
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "title": "Roots of unity of a number field with a real place",
-     "scope": "NumberTheory/NumberField/Units/Basic",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46633",
-     "ai": true,
-     "sha": "197493e075264f39f11bec5f70aae82c562ca12e",
-     "files": [
-      "Mathlib/GroupTheory/Torsion.lean",
-      "Mathlib/NumberTheory/NumberField/Units/Basic.lean"
      ]
     }
    ],
@@ -4379,7 +4376,7 @@
     "Mathlib/RepresentationTheory"
    ],
    "files": 46,
-   "additions": 12,
+   "additions": 11,
    "ai_additions": 2,
    "recent": [
     {
@@ -4541,7 +4538,7 @@
     "Mathlib/Geometry/Manifold/VectorBundle"
    ],
    "files": 39,
-   "additions": 11,
+   "additions": 10,
    "ai_additions": 0,
    "recent": [
     {
@@ -4738,7 +4735,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 12,
+   "additions": 11,
    "ai_additions": 1,
    "recent": [
     {
@@ -4927,7 +4924,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 12,
+   "additions": 11,
    "ai_additions": 1,
    "recent": [
     {
@@ -5004,9 +5001,20 @@
     "Mathlib/Analysis/Calculus/FDeriv"
    ],
    "files": 41,
-   "additions": 11,
+   "additions": 12,
    "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-16",
+     "title": "Multiplying by g the distribution induced by f equals the distribution induced by gf",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/41768",
+     "ai": false,
+     "sha": "4742dc3d10c8ac0e728931dccf37e4724a30bb04",
+     "files": [
+      "Mathlib/Analysis/Distribution/Distribution.lean"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "Scalar multiplication as a CLM on classical distributions",
@@ -5056,19 +5064,6 @@
       "Mathlib/Analysis/Distribution/TemperateGrowth.lean",
       "Mathlib/Analysis/Distribution/TestFunction.lean"
      ]
-    },
-    {
-     "date": "2026-11-18",
-     "title": "Derivative of Bessel function of the first kind",
-     "scope": "Analysis/SpecialFunctions",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42825",
-     "ai": false,
-     "sha": "93964b762e048a39229162e42ff12f7db126f62f",
-     "files": [
-      "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
-      "Mathlib/Analysis/SpecialFunctions/Bessel.lean",
-      "Mathlib/Analysis/SpecialFunctions/RegularizedHypergeometric.lean"
-     ]
     }
    ],
    "overview": "field-pde.json"
@@ -5078,10 +5073,24 @@
     "Mathlib/Dynamics",
     "Mathlib/Analysis/Complex"
    ],
-   "files": 112,
+   "files": 113,
    "additions": 30,
-   "ai_additions": 4,
+   "ai_additions": 5,
    "recent": [
+    {
+     "date": "2026-12-16",
+     "title": "Deficiencies of meromorphic functions",
+     "scope": "Analysis/Complex/ValueDistribution",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46608",
+     "ai": true,
+     "sha": "585615ed006f19d39082db4651a32742936b940a",
+     "files": [
+      "Mathlib/Analysis/Complex/ValueDistribution/CharacteristicFunction.lean",
+      "Mathlib/Analysis/Complex/ValueDistribution/Deficiency/Basic.lean",
+      "Mathlib/Analysis/Complex/ValueDistribution/FirstMainTheorem.lean",
+      "Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Truncated.lean"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "Add a control of integrals in the main lemma leading to Krylov-Bogolyubov",
@@ -5134,17 +5143,6 @@
      "files": [
       "Mathlib/Algebra/Group/End.lean",
       "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean"
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "title": "The real and imaginary parts are continuous",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46929",
-     "ai": false,
-     "sha": "eb5d52fde298870844f65dee6b8807cb9d7c4c99",
-     "files": [
-      "Mathlib/Analysis/Complex/Basic.lean"
      ]
     }
    ],
@@ -5220,7 +5218,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 12,
+   "additions": 11,
    "ai_additions": 1,
    "recent": [
     {
@@ -5599,7 +5597,7 @@
     "Mathlib/Algebra/Lie"
    ],
    "files": 75,
-   "additions": 13,
+   "additions": 12,
    "ai_additions": 0,
    "recent": [
     {
@@ -6100,7 +6098,7 @@
     "Mathlib/Data/Nat/Choose"
    ],
    "files": 204,
-   "additions": 42,
+   "additions": 40,
    "ai_additions": 5,
    "recent": [
     {
@@ -6684,6 +6682,122 @@
   }
  },
  "feed": [
+  {
+   "date": "2026-12-16",
+   "title": "Generalize theorems",
+   "scope": "Algebra/MvPolynomial/Monad",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47147",
+   "ai": false,
+   "sha": "a011ee2f73c52d8f7cc4f952921ce4bd836956b9",
+   "files": [
+    "Mathlib/Algebra/MvPolynomial/Expand.lean",
+    "Mathlib/Algebra/MvPolynomial/Monad.lean"
+   ],
+   "fields": [
+    "symbolic_algebra"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Prove Ostrowski's theorem for number fields, archimedean case",
+   "scope": "NumberTheory/NumberField/Ostrowski",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/45671",
+   "ai": false,
+   "sha": "105e7efc89c0fd1de67f2ae026c15760dab66282",
+   "files": [
+    "Mathlib/Algebra/Order/AbsoluteValue/Basic.lean",
+    "Mathlib/Analysis/Normed/Field/Ultra.lean",
+    "Mathlib/Analysis/Polynomial/CauchyBound.lean",
+    "Mathlib/NumberTheory/NumberField/Ostrowski.lean",
+    "Mathlib/NumberTheory/Ostrowski.lean"
+   ],
+   "fields": [
+    "functional_analysis",
+    "algebraic_number_theory"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Multiplying by g the distribution induced by f equals the distribution induced by gf",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/41768",
+   "ai": false,
+   "sha": "4742dc3d10c8ac0e728931dccf37e4724a30bb04",
+   "files": [
+    "Mathlib/Analysis/Distribution/Distribution.lean"
+   ],
+   "fields": [
+    "pde"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "`dense_iff_topologicalClosure_eq_top` for subobjects",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47097",
+   "ai": false,
+   "sha": "e0a6860d9e924cd2b95af1acd3b42e6d1d51c8b8",
+   "files": [
+    "Mathlib/Topology/Algebra/Algebra.lean",
+    "Mathlib/Topology/Algebra/Field.lean",
+    "Mathlib/Topology/Algebra/Group/Subgroup.lean",
+    "Mathlib/Topology/Algebra/IntermediateField.lean",
+    "Mathlib/Topology/Algebra/Monoid.lean",
+    "Mathlib/Topology/Algebra/NonUnitalAlgebra.lean"
+   ],
+   "fields": [
+    "point_set_topology"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Relate stabilizers and fixed points of subgroups",
+   "scope": "GroupTheory/GroupAction/FixedPoints",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47300",
+   "ai": false,
+   "sha": "653a4da2b9c9e013d9a8be5069c589b78d24abd7",
+   "files": [
+    "Mathlib/GroupTheory/GroupAction/FixedPoints.lean"
+   ],
+   "fields": [
+    "group_theory"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Deficiencies of meromorphic functions",
+   "scope": "Analysis/Complex/ValueDistribution",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46608",
+   "ai": true,
+   "sha": "585615ed006f19d39082db4651a32742936b940a",
+   "files": [
+    "Mathlib/Analysis/Complex/ValueDistribution/CharacteristicFunction.lean",
+    "Mathlib/Analysis/Complex/ValueDistribution/Deficiency/Basic.lean",
+    "Mathlib/Analysis/Complex/ValueDistribution/FirstMainTheorem.lean",
+    "Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Truncated.lean"
+   ],
+   "fields": [
+    "complex_analysis",
+    "complex_dynamics"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "`CharP` exists for `AddMonoidWithOne`",
+   "scope": "Algebra/CharP",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47354",
+   "ai": false,
+   "sha": "8c2d28332cf6b2b1ce7a29ffcd89f5c878195765",
+   "files": [
+    "Mathlib/Algebra/Algebra/Rat.lean",
+    "Mathlib/Algebra/CharP/Defs.lean",
+    "Mathlib/Data/Int/Cast/Basic.lean",
+    "Mathlib/Data/Nat/Cast/Defs.lean"
+   ],
+   "fields": [
+    "nine_chapters"
+   ]
+  },
   {
    "date": "2026-12-15",
    "title": "Make `nontriviality` work with `AnalyticAt` etc",
@@ -7566,116 +7680,6 @@
    "fields": [
     "functional_analysis",
     "quantum_mechanics"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Continuous linear maps for matrices",
-   "scope": "Topology",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46675",
-   "ai": false,
-   "sha": "f640a4d99e0b9c6a4e305b20d6b65be60b4f74e9",
-   "files": [
-    "Mathlib/Data/Matrix/Basic.lean",
-    "Mathlib/Data/Matrix/Basis.lean",
-    "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Matrix.lean",
-    "Mathlib/Topology/Instances/Matrix.lean"
-   ],
-   "fields": [
-    "linear_algebra",
-    "point_set_topology"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Connect regular cardinal orders to regular cardinals",
-   "scope": null,
-   "url": "https://github.com/leanprover-community/mathlib4/pull/44858",
-   "ai": false,
-   "sha": "cd39379156db83f9215b3fd647bd22f177d0421a",
-   "files": [
-    "Mathlib/SetTheory/Cardinal/Regular.lean"
-   ],
-   "fields": [
-    "set_theory"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Define the discrete partial order",
-   "scope": "Order",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46818",
-   "ai": false,
-   "sha": "7faa4385adc1ec34d50ddbe04ad4043a331d0eb4",
-   "files": [
-    "Mathlib/Algebra/Order/Module/Basic.lean",
-    "Mathlib/Algebra/Order/Monoid/Basic.lean",
-    "Mathlib/Order/Defs/PartialOrder.lean",
-    "Mathlib/Order/DiscreteOrder.lean",
-    "Mathlib/Topology/Order/OrderClosed.lean"
-   ],
-   "fields": [
-    "point_set_topology"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Derivative of Hermite polynomial",
-   "scope": "Hermite",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47101",
-   "ai": false,
-   "sha": "bae5e3305f144d54ac10d82db138a2078dd22e2f",
-   "files": [
-    "Mathlib/RingTheory/Polynomial/Hermite/Basic.lean"
-   ],
-   "fields": [
-    "abstract_algebra"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Add `inhmgELpNorm_exponent_top`",
-   "scope": "MeasureTheory",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47087",
-   "ai": false,
-   "sha": "e38b2cb36d91cce60ffc8d106c01c11a1fdc2e52",
-   "files": [
-    "Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean"
-   ],
-   "fields": [
-    "measure_theory"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Properties of semireal rings",
-   "scope": "Algebra/Ring",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/44600",
-   "ai": false,
-   "sha": "d7713b428bddfb5f64e2cda40b79e718945aa23c",
-   "files": [
-    "Mathlib/Algebra/Ring/IsFormallyReal.lean",
-    "Mathlib/Algebra/Ring/Semireal/Basic.lean",
-    "Mathlib/Algebra/Ring/Semireal/Defs.lean"
-   ],
-   "fields": [
-    "abstract_algebra"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Add definition of resolvent and resolvent identities",
-   "scope": "LinearAlgebra/LinearPMap",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/29624",
-   "ai": false,
-   "sha": "97af6a236b1e1bf744bd84140250313592ecc669",
-   "files": [
-    "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
-    "Mathlib/LinearAlgebra/LinearPMap.lean",
-    "Mathlib/LinearAlgebra/Resolvent.lean"
-   ],
-   "fields": [
-    "linear_algebra"
    ]
   },
   {
@@ -8695,13 +8699,13 @@
    "kind": "human",
    "description": "Kevin Buzzard's project to formalize a proof of Fermat's Last Theorem in Lean.",
    "url": "https://github.com/ImperialCollegeLondon/FLT",
-   "updated": "2026-12-13",
+   "updated": "2026-12-16",
    "latest": {
-    "title": "chore: bump mathlib to fc4f59e (v4.36.0), fix breaking changes (#1221)",
-    "url": "https://github.com/ImperialCollegeLondon/FLT/commit/d8c19373a2800e8c658e5a8aa59d87f565ef30c7"
+    "title": "refactor: take LiesOver algebra structures on completions as hypotheses (#1222)",
+    "url": "https://github.com/ImperialCollegeLondon/FLT/commit/c507a322670425d83dfe50d92647a4a3a6e35812"
    },
    "overview": "ImperialCollegeLondon__FLT.json",
-   "lean_files": 270
+   "lean_files": 269
   },
   {
    "name": "Strong Prime Number Theorem (Gauss)",
@@ -8750,10 +8754,10 @@
    "kind": "benchmark",
    "description": "Google DeepMind's collection of open conjectures (Erdős problems and others) stated in Lean, used as targets for provers.",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "latest": {
-    "title": "Add the van Dam–Haemers conjecture on adjacency spectra (#8075)",
-    "url": "https://github.com/google-deepmind/formal-conjectures/commit/3bc39c3ca064f803f3c959ece04039846e6b3b33"
+    "title": "feat(ErdosProblems/1085): link Palomar formal proof PALOMAR-2026-12-16-000013 (upper_d2) (#10664)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/commit/e7cc25ef7907e85531f9d50f775cf9f341359c46"
    },
    "overview": "google-deepmind__formal-conjectures.json",
    "lean_files": 400
