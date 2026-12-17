@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-16T17:10Z",
+ "generated": "2026-12-17T12:58Z",
  "window_days": 60,
  "mathlib": {
-  "commit": "30995d2de8a8f7fcb6811441242d31b02a5edd3a",
-  "date": "2026-12-16",
-  "files": 8789,
+  "commit": "adedb88d08fb348e158980ab1364d7d09c90d5ae",
+  "date": "2026-12-17",
+  "files": 8793,
   "changes": 1425,
-  "additions": 649,
-  "ai_additions": 81
+  "additions": 645,
+  "ai_additions": 84
  },
  "fields": {
   "babylonian": {
@@ -184,7 +184,7 @@
     "Mathlib/Data/Int/GCD"
    ],
    "files": 57,
-   "additions": 14,
+   "additions": 13,
    "ai_additions": 2,
    "recent": [
     {
@@ -578,7 +578,7 @@
     "Mathlib/Algebra/Polynomial"
    ],
    "files": 65,
-   "additions": 14,
+   "additions": 13,
    "ai_additions": 0,
    "recent": [
     {
@@ -666,9 +666,23 @@
     "Mathlib/RingTheory/Polynomial/Cyclotomic"
    ],
    "files": 6,
-   "additions": 2,
-   "ai_additions": 1,
+   "additions": 3,
+   "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-17",
+     "title": "Generalize IsPrimitiveRoot.isIntegral and minpoly_dvd_cyclotomic",
+     "scope": "RingTheory/RootsOfUnity",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47310",
+     "ai": true,
+     "sha": "125ee4318129ae029f5e054c0f21b5fd6f34492b",
+     "files": [
+      "Mathlib/NumberTheory/Cyclotomic/Basic.lean",
+      "Mathlib/NumberTheory/Cyclotomic/CyclotomicCharacter.lean",
+      "Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean",
+      "Mathlib/RingTheory/RootsOfUnity/Minpoly.lean"
+     ]
+    },
     {
      "date": "2026-11-29",
      "title": "When is `ζ - 1` a unit",
@@ -715,7 +729,7 @@
     "Mathlib/Algebra/MvPolynomial"
    ],
    "files": 24,
-   "additions": 12,
+   "additions": 11,
    "ai_additions": 1,
    "recent": [
     {
@@ -1129,7 +1143,7 @@
     "Mathlib/Analysis/Calculus/Taylor"
    ],
    "files": 21,
-   "additions": 3,
+   "additions": 2,
    "ai_additions": 0,
    "recent": [
     {
@@ -1163,22 +1177,6 @@
       "Mathlib/Algebra/Algebra/Bilinear.lean",
       "Mathlib/Algebra/Algebra/Field.lean"
      ]
-    },
-    {
-     "date": "2026-10-17",
-     "title": "Lint against `∀ᵉ`/`∃ᵉ`",
-     "scope": "Linter/Style",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44544",
-     "ai": false,
-     "sha": "bac53ecd3a5a67e98776aee174207957ebcd3f0f",
-     "files": [
-      "Mathlib/Algebra/Group/Irreducible/Indecomposable.lean",
-      "Mathlib/Algebra/Group/Subgroup/Defs.lean",
-      "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
-      "Mathlib/Algebra/Lie/Abelian.lean",
-      "Mathlib/Algebra/Lie/Basis/Basic.lean",
-      "Mathlib/Algebra/Lie/Subalgebra.lean"
-     ]
     }
    ],
    "overview": "field-fluxions.json"
@@ -1190,7 +1188,7 @@
     "Mathlib/Analysis/SumIntegralComparisons"
    ],
    "files": 33,
-   "additions": 5,
+   "additions": 4,
    "ai_additions": 1,
    "recent": [
     {
@@ -1247,22 +1245,6 @@
       "Mathlib/Algebra/AffineMonoid/UniqueSums.lean",
       "Mathlib/Algebra/Algebra/Bilinear.lean",
       "Mathlib/Algebra/Algebra/Field.lean"
-     ]
-    },
-    {
-     "date": "2026-10-17",
-     "title": "Lint against `∀ᵉ`/`∃ᵉ`",
-     "scope": "Linter/Style",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44544",
-     "ai": false,
-     "sha": "bac53ecd3a5a67e98776aee174207957ebcd3f0f",
-     "files": [
-      "Mathlib/Algebra/Group/Irreducible/Indecomposable.lean",
-      "Mathlib/Algebra/Group/Subgroup/Defs.lean",
-      "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
-      "Mathlib/Algebra/Lie/Abelian.lean",
-      "Mathlib/Algebra/Lie/Basis/Basic.lean",
-      "Mathlib/Algebra/Lie/Subalgebra.lean"
      ]
     }
    ],
@@ -1328,7 +1310,7 @@
     "Mathlib/Combinatorics/Digraph"
    ],
    "files": 80,
-   "additions": 31,
+   "additions": 29,
    "ai_additions": 2,
    "recent": [
     {
@@ -1685,10 +1667,22 @@
     "Mathlib/Analysis/SpecificLimits",
     "Mathlib/Order/Filter"
    ],
-   "files": 65,
+   "files": 66,
    "additions": 14,
-   "ai_additions": 2,
+   "ai_additions": 3,
    "recent": [
+    {
+     "date": "2026-12-17",
+     "title": "The field of meromorphic functions on a preconnected set",
+     "scope": "Analysis/Meromorphic",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46392",
+     "ai": true,
+     "sha": "9176bef121653118930701f72bee5cce434654ee",
+     "files": [
+      "Mathlib/Analysis/Meromorphic/FunctionField.lean",
+      "Mathlib/Order/Filter/Germ/Algebra.lean"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "Separation of continuous functions on a compact set",
@@ -1741,17 +1735,6 @@
       "Mathlib/Algebra/Order/Monoid/Lex.lean",
       "Mathlib/Analysis/Calculus/TangentCone/Defs.lean"
      ]
-    },
-    {
-     "date": "2026-11-27",
-     "title": "Drop unneeded typeclass assumptions",
-     "scope": "SpecificLimits/Normed",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46609",
-     "ai": false,
-     "sha": "20694f08b9d28d7a5c6d29c21734b4847847e6d0",
-     "files": [
-      "Mathlib/Analysis/SpecificLimits/Normed.lean"
-     ]
     }
    ],
    "overview": "field-rigorous_analysis.json"
@@ -1762,7 +1745,7 @@
     "Mathlib/Analysis/Analytic"
    ],
    "files": 94,
-   "additions": 28,
+   "additions": 27,
    "ai_additions": 4,
    "recent": [
     {
@@ -1840,7 +1823,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 11,
+   "additions": 10,
    "ai_additions": 1,
    "recent": [
     {
@@ -2088,8 +2071,8 @@
     "Mathlib/FieldTheory/AbelRuffini"
    ],
    "files": 189,
-   "additions": 45,
-   "ai_additions": 10,
+   "additions": 42,
+   "ai_additions": 9,
    "recent": [
     {
      "date": "2026-12-16",
@@ -2261,6 +2244,17 @@
    "ai_additions": 12,
    "recent": [
     {
+     "date": "2026-12-17",
+     "title": "Drop `Module.Free` assumption from `Module.Finite.matrix`",
+     "scope": "LinearAlgebra/FreeModule/Finite/Basic",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47478",
+     "ai": false,
+     "sha": "e445949d5c23893fa1ab48721da6202729860246",
+     "files": [
+      "Mathlib/LinearAlgebra/FreeModule/Finite/Basic.lean"
+     ]
+    },
+    {
      "date": "2026-12-15",
      "title": "Make `nontriviality` work with `AnalyticAt` etc",
      "scope": null,
@@ -2314,22 +2308,6 @@
      "sha": "298ed6db189483e26a1dc3f6c7d0f1d4d94d01d4",
      "files": [
       "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "title": "Use `IsApply` for `Finsupp`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45329",
-     "ai": false,
-     "sha": "7024ba790be0c17d7f505c55cc0b421ebe549bc7",
-     "files": [
-      "Mathlib/Algebra/Algebra/Subalgebra/Centralizer.lean",
-      "Mathlib/Algebra/BigOperators/Finsupp/Basic.lean",
-      "Mathlib/Algebra/Category/ModuleCat/Adjunctions.lean",
-      "Mathlib/Algebra/FreeAbelianGroup/Finsupp.lean",
-      "Mathlib/Algebra/Group/Finsupp.lean",
-      "Mathlib/Algebra/Group/FunLike.lean"
      ]
     }
    ],
@@ -2481,7 +2459,7 @@
     "Mathlib/Geometry/Manifold/VectorBundle"
    ],
    "files": 17,
-   "additions": 2,
+   "additions": 1,
    "ai_additions": 0,
    "recent": [
     {
@@ -2494,22 +2472,6 @@
      "files": [
       "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
       "Mathlib/Geometry/Manifold/VectorBundle/MDifferentiable.lean"
-     ]
-    },
-    {
-     "date": "2026-10-17",
-     "title": "Lint against `∀ᵉ`/`∃ᵉ`",
-     "scope": "Linter/Style",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44544",
-     "ai": false,
-     "sha": "bac53ecd3a5a67e98776aee174207957ebcd3f0f",
-     "files": [
-      "Mathlib/Algebra/Group/Irreducible/Indecomposable.lean",
-      "Mathlib/Algebra/Group/Subgroup/Defs.lean",
-      "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
-      "Mathlib/Algebra/Lie/Abelian.lean",
-      "Mathlib/Algebra/Lie/Basis/Basic.lean",
-      "Mathlib/Algebra/Lie/Subalgebra.lean"
      ]
     }
    ],
@@ -2871,7 +2833,7 @@
     "Mathlib/MeasureTheory"
    ],
    "files": 343,
-   "additions": 47,
+   "additions": 46,
    "ai_additions": 5,
    "recent": [
     {
@@ -3032,6 +2994,19 @@
    "ai_additions": 10,
    "recent": [
     {
+     "date": "2026-12-17",
+     "title": "Valuative topology of Z_p",
+     "scope": "ValuativeTopology",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/43285",
+     "ai": false,
+     "sha": "adedb88d08fb348e158980ab1364d7d09c90d5ae",
+     "files": [
+      "Mathlib/NumberTheory/Padics/PadicNumbers.lean",
+      "Mathlib/NumberTheory/Padics/ValuativeRel.lean",
+      "Mathlib/Topology/Algebra/ValuativeRel/ValuativeTopology.lean"
+     ]
+    },
+    {
      "date": "2026-12-16",
      "title": "`dense_iff_topologicalClosure_eq_top` for subobjects",
      "scope": null,
@@ -3088,22 +3063,6 @@
      "files": [
       "Mathlib/Topology/InductiveDimension/Functions.lean"
      ]
-    },
-    {
-     "date": "2026-12-15",
-     "title": "Add a control of integrals in the main lemma leading to Krylov-Bogolyubov",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45957",
-     "ai": false,
-     "sha": "83c2b3e597bd7c84a7594697717a97d8e29cc4e8",
-     "files": [
-      "Mathlib/Analysis/InnerProductSpace/MeanErgodic.lean",
-      "Mathlib/Dynamics/BirkhoffSum/Average.lean",
-      "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
-      "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
-      "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
-      "Mathlib/MeasureTheory/Integral/BoundedContinuousFunction.lean"
-     ]
     }
    ],
    "overview": "field-point_set_topology.json"
@@ -3115,9 +3074,36 @@
     "Mathlib/Algebra/Module"
    ],
    "files": 915,
-   "additions": 105,
-   "ai_additions": 24,
+   "additions": 103,
+   "ai_additions": 25,
    "recent": [
+    {
+     "date": "2026-12-17",
+     "title": "Generalize IsPrimitiveRoot.isIntegral and minpoly_dvd_cyclotomic",
+     "scope": "RingTheory/RootsOfUnity",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47310",
+     "ai": true,
+     "sha": "125ee4318129ae029f5e054c0f21b5fd6f34492b",
+     "files": [
+      "Mathlib/NumberTheory/Cyclotomic/Basic.lean",
+      "Mathlib/NumberTheory/Cyclotomic/CyclotomicCharacter.lean",
+      "Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean",
+      "Mathlib/RingTheory/RootsOfUnity/Minpoly.lean"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "title": "The fraction ring of `R` is algebraic over `R`",
+     "scope": "RingTheory/Algebraic",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47449",
+     "ai": true,
+     "sha": "f8b5d3f1457e61aff8633a9d62badb63398ec45a",
+     "files": [
+      "Mathlib/RingTheory/Algebraic/Basic.lean",
+      "Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean",
+      "Mathlib/RingTheory/LocalRing/ResidueField/Instances.lean"
+     ]
+    },
     {
      "date": "2026-12-13",
      "title": "Add Hensel lemma for non-monic polynomials",
@@ -3155,34 +3141,6 @@
      "files": [
       "Mathlib/RingTheory/MvPowerSeries/GaussNorm.lean"
      ]
-    },
-    {
-     "date": "2026-12-11",
-     "title": "`DistribMulAction` of `G ⧸ H` on fixed points",
-     "scope": "GroupTheory/GroupAction/OfQuotient",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47239",
-     "ai": false,
-     "sha": "871701f332a5026610d2548b3c615e97cc427c7e",
-     "files": [
-      "Mathlib/GroupTheory/GroupAction/OfQuotient.lean",
-      "Mathlib/RingTheory/Invariant/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "title": "Use `IsApply` for `Finsupp`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45329",
-     "ai": false,
-     "sha": "7024ba790be0c17d7f505c55cc0b421ebe549bc7",
-     "files": [
-      "Mathlib/Algebra/Algebra/Subalgebra/Centralizer.lean",
-      "Mathlib/Algebra/BigOperators/Finsupp/Basic.lean",
-      "Mathlib/Algebra/Category/ModuleCat/Adjunctions.lean",
-      "Mathlib/Algebra/FreeAbelianGroup/Finsupp.lean",
-      "Mathlib/Algebra/Group/Finsupp.lean",
-      "Mathlib/Algebra/Group/FunLike.lean"
-     ]
     }
    ],
    "overview": "field-abstract_algebra.json"
@@ -3200,7 +3158,7 @@
     "Mathlib/Computability/Partrec"
    ],
    "files": 3,
-   "additions": 2,
+   "additions": 1,
    "ai_additions": 0,
    "recent": [
     {
@@ -3212,22 +3170,6 @@
      "sha": "e05bd5a82e42d6289c9955eb3ee326e504985ac6",
      "files": [
       "Mathlib/Computability/Primrec/List.lean"
-     ]
-    },
-    {
-     "date": "2026-10-17",
-     "title": "Lint against `∀ᵉ`/`∃ᵉ`",
-     "scope": "Linter/Style",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44544",
-     "ai": false,
-     "sha": "bac53ecd3a5a67e98776aee174207957ebcd3f0f",
-     "files": [
-      "Mathlib/Algebra/Group/Irreducible/Indecomposable.lean",
-      "Mathlib/Algebra/Group/Subgroup/Defs.lean",
-      "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
-      "Mathlib/Algebra/Lie/Abelian.lean",
-      "Mathlib/Algebra/Lie/Basis/Basic.lean",
-      "Mathlib/Algebra/Lie/Subalgebra.lean"
      ]
     }
    ],
@@ -3316,26 +3258,9 @@
     "Mathlib/Computability/PartrecCode"
    ],
    "files": 2,
-   "additions": 1,
+   "additions": 0,
    "ai_additions": 0,
-   "recent": [
-    {
-     "date": "2026-10-17",
-     "title": "Lint against `∀ᵉ`/`∃ᵉ`",
-     "scope": "Linter/Style",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44544",
-     "ai": false,
-     "sha": "bac53ecd3a5a67e98776aee174207957ebcd3f0f",
-     "files": [
-      "Mathlib/Algebra/Group/Irreducible/Indecomposable.lean",
-      "Mathlib/Algebra/Group/Subgroup/Defs.lean",
-      "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
-      "Mathlib/Algebra/Lie/Abelian.lean",
-      "Mathlib/Algebra/Lie/Basis/Basic.lean",
-      "Mathlib/Algebra/Lie/Subalgebra.lean"
-     ]
-    }
-   ],
+   "recent": [],
    "overview": "field-lambda_calculus.json"
   },
   "turing_machines": {
@@ -3388,8 +3313,19 @@
    ],
    "files": 1141,
    "additions": 34,
-   "ai_additions": 0,
+   "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-17",
+     "title": "Generic `⇓` notation for `FooCat.ofHom`",
+     "scope": "CategoryTheory/Concrete",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/46813",
+     "ai": true,
+     "sha": "75745393ec2d2f5e2e4226c6d3443998a2cf7cc4",
+     "files": [
+      "Mathlib/CategoryTheory/ConcreteCategory/Notation.lean"
+     ]
+    },
     {
      "date": "2026-12-04",
      "title": "The `cat_nf` simp set and its term elaborator",
@@ -3439,22 +3375,6 @@
      "files": [
       "Mathlib/CategoryTheory/Inserter/Accessible.lean",
       "Mathlib/CategoryTheory/SmallObject/Iteration/FunctorOfCocone.lean"
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "title": "Finally small full subcategories",
-     "scope": "CategoryTheory",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45872",
-     "ai": false,
-     "sha": "8560572655558c55eacfe6dc5096f7e22fd8d865",
-     "files": [
-      "Mathlib/CategoryTheory/EssentialImage.lean",
-      "Mathlib/CategoryTheory/Filtered/Final.lean",
-      "Mathlib/CategoryTheory/Limits/Final.lean",
-      "Mathlib/CategoryTheory/Limits/FinallySmall.lean",
-      "Mathlib/CategoryTheory/ObjectProperty/Basic.lean",
-      "Mathlib/CategoryTheory/ObjectProperty/ClosedUnderIsomorphisms.lean"
      ]
     }
    ],
@@ -3681,7 +3601,7 @@
     "Mathlib/RepresentationTheory"
    ],
    "files": 85,
-   "additions": 23,
+   "additions": 22,
    "ai_additions": 3,
    "recent": [
     {
@@ -3772,7 +3692,7 @@
     "Mathlib/Computability"
    ],
    "files": 29,
-   "additions": 4,
+   "additions": 3,
    "ai_additions": 0,
    "recent": [
     {
@@ -3816,22 +3736,6 @@
       "Mathlib/Algebra/Module/SpanRank.lean",
       "Mathlib/Algebra/MvPolynomial/Basic.lean",
       "Mathlib/Algebra/Polynomial/Splits.lean"
-     ]
-    },
-    {
-     "date": "2026-10-17",
-     "title": "Lint against `∀ᵉ`/`∃ᵉ`",
-     "scope": "Linter/Style",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44544",
-     "ai": false,
-     "sha": "bac53ecd3a5a67e98776aee174207957ebcd3f0f",
-     "files": [
-      "Mathlib/Algebra/Group/Irreducible/Indecomposable.lean",
-      "Mathlib/Algebra/Group/Subgroup/Defs.lean",
-      "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
-      "Mathlib/Algebra/Lie/Abelian.lean",
-      "Mathlib/Algebra/Lie/Basis/Basic.lean",
-      "Mathlib/Algebra/Lie/Subalgebra.lean"
      ]
     }
    ],
@@ -4023,8 +3927,35 @@
    ],
    "files": 68,
    "additions": 30,
-   "ai_additions": 13,
+   "ai_additions": 15,
    "recent": [
+    {
+     "date": "2026-12-17",
+     "title": "Generalize IsPrimitiveRoot.isIntegral and minpoly_dvd_cyclotomic",
+     "scope": "RingTheory/RootsOfUnity",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47310",
+     "ai": true,
+     "sha": "125ee4318129ae029f5e054c0f21b5fd6f34492b",
+     "files": [
+      "Mathlib/NumberTheory/Cyclotomic/Basic.lean",
+      "Mathlib/NumberTheory/Cyclotomic/CyclotomicCharacter.lean",
+      "Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean",
+      "Mathlib/RingTheory/RootsOfUnity/Minpoly.lean"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "title": "The fraction ring of `R` is algebraic over `R`",
+     "scope": "RingTheory/Algebraic",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47449",
+     "ai": true,
+     "sha": "f8b5d3f1457e61aff8633a9d62badb63398ec45a",
+     "files": [
+      "Mathlib/RingTheory/Algebraic/Basic.lean",
+      "Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean",
+      "Mathlib/RingTheory/LocalRing/ResidueField/Instances.lean"
+     ]
+    },
     {
      "date": "2026-12-16",
      "title": "Prove Ostrowski's theorem for number fields, archimedean case",
@@ -4068,37 +3999,6 @@
       "Mathlib/Algebra/Group/Finsupp.lean",
       "Mathlib/Algebra/Group/FunLike.lean"
      ]
-    },
-    {
-     "date": "2026-12-07",
-     "title": "Add new `mem_range'` lemmas for bundled morphisms, and move the `@[simp]` attribute to these",
-     "scope": "Algebra",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46688",
-     "ai": false,
-     "sha": "1c660ea81837916199a6b69e6c1bbe0c3f94ac86",
-     "files": [
-      "Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean",
-      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
-      "Mathlib/Algebra/Field/Subfield/Basic.lean",
-      "Mathlib/Algebra/Group/Subgroup/Ker.lean",
-      "Mathlib/Algebra/Group/Submonoid/Operations.lean",
-      "Mathlib/Algebra/Group/Subsemigroup/Operations.lean"
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "title": "Extensions of finitely generated groups are finitely generated",
-     "scope": "GroupTheory/Finiteness",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46830",
-     "ai": true,
-     "sha": "b9f574942dafd657c030219c419bcc08f20663b6",
-     "files": [
-      "Mathlib/Data/Finset/Image.lean",
-      "Mathlib/GroupTheory/FiniteAbelian/Basic.lean",
-      "Mathlib/GroupTheory/Finiteness.lean",
-      "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
-      "Mathlib/RingTheory/Finiteness/Defs.lean"
-     ]
     }
    ],
    "overview": "field-algebraic_number_theory.json"
@@ -4108,9 +4008,22 @@
     "Mathlib/NumberTheory/Padics"
    ],
    "files": 19,
-   "additions": 4,
+   "additions": 5,
    "ai_additions": 0,
    "recent": [
+    {
+     "date": "2026-12-17",
+     "title": "Valuative topology of Z_p",
+     "scope": "ValuativeTopology",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/43285",
+     "ai": false,
+     "sha": "adedb88d08fb348e158980ab1364d7d09c90d5ae",
+     "files": [
+      "Mathlib/NumberTheory/Padics/PadicNumbers.lean",
+      "Mathlib/NumberTheory/Padics/ValuativeRel.lean",
+      "Mathlib/Topology/Algebra/ValuativeRel/ValuativeTopology.lean"
+     ]
+    },
     {
      "date": "2026-12-02",
      "title": "Use `IsApply` for `ContinuousMap`",
@@ -4290,7 +4203,7 @@
     "Mathlib/Geometry/Manifold/Algebra"
    ],
    "files": 66,
-   "additions": 11,
+   "additions": 10,
    "ai_additions": 0,
    "recent": [
     {
@@ -4463,7 +4376,7 @@
     "Mathlib/CategoryTheory/Abelian"
    ],
    "files": 222,
-   "additions": 12,
+   "additions": 11,
    "ai_additions": 1,
    "recent": [
     {
@@ -4538,7 +4451,7 @@
     "Mathlib/Geometry/Manifold/VectorBundle"
    ],
    "files": 39,
-   "additions": 10,
+   "additions": 9,
    "ai_additions": 0,
    "recent": [
     {
@@ -4735,7 +4648,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 11,
+   "additions": 10,
    "ai_additions": 1,
    "recent": [
     {
@@ -4924,7 +4837,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 11,
+   "additions": 10,
    "ai_additions": 1,
    "recent": [
     {
@@ -5005,6 +4918,18 @@
    "ai_additions": 1,
    "recent": [
     {
+     "date": "2026-12-17",
+     "title": "Dsupport lemmas for smul on classical distributions",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/42535",
+     "ai": false,
+     "sha": "254bfe73dab3c83e0f73dedcbbcf1f03e77ea9fa",
+     "files": [
+      "Mathlib/Analysis/Distribution/Support.lean",
+      "Mathlib/Analysis/Distribution/TestFunction.lean"
+     ]
+    },
+    {
      "date": "2026-12-16",
      "title": "Multiplying by g the distribution induced by f equals the distribution induced by gf",
      "scope": null,
@@ -5046,22 +4971,6 @@
      "ai": false,
      "sha": "090a2906c90237d2ffa1b4c8e3603f0092e4e553",
      "files": [
-      "Mathlib/Analysis/Distribution/TestFunction.lean"
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "title": "Scalar restriction of a continuous bilinear map",
-     "scope": "Topology",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46214",
-     "ai": false,
-     "sha": "edd9f525cb851b70a409c73713dbd91badad5e50",
-     "files": [
-      "Mathlib/Analysis/Calculus/FDeriv/Symmetric.lean",
-      "Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean",
-      "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
-      "Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean",
-      "Mathlib/Analysis/Distribution/TemperateGrowth.lean",
       "Mathlib/Analysis/Distribution/TestFunction.lean"
      ]
     }
@@ -5218,7 +5127,7 @@
     "Mathlib/Geometry/Manifold"
    ],
    "files": 80,
-   "additions": 11,
+   "additions": 10,
    "ai_additions": 1,
    "recent": [
     {
@@ -5510,7 +5419,7 @@
     "Mathlib/LinearAlgebra/Matrix/DotProduct"
    ],
    "files": 72,
-   "additions": 11,
+   "additions": 10,
    "ai_additions": 1,
    "recent": [
     {
@@ -5597,7 +5506,7 @@
     "Mathlib/Algebra/Lie"
    ],
    "files": 75,
-   "additions": 12,
+   "additions": 11,
    "ai_additions": 0,
    "recent": [
     {
@@ -6098,7 +6007,7 @@
     "Mathlib/Data/Nat/Choose"
    ],
    "files": 204,
-   "additions": 40,
+   "additions": 38,
    "ai_additions": 5,
    "recent": [
     {
@@ -6682,6 +6591,117 @@
   }
  },
  "feed": [
+  {
+   "date": "2026-12-17",
+   "title": "Valuative topology of Z_p",
+   "scope": "ValuativeTopology",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/43285",
+   "ai": false,
+   "sha": "adedb88d08fb348e158980ab1364d7d09c90d5ae",
+   "files": [
+    "Mathlib/NumberTheory/Padics/PadicNumbers.lean",
+    "Mathlib/NumberTheory/Padics/ValuativeRel.lean",
+    "Mathlib/Topology/Algebra/ValuativeRel/ValuativeTopology.lean"
+   ],
+   "fields": [
+    "point_set_topology",
+    "p_adic"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Dsupport lemmas for smul on classical distributions",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/42535",
+   "ai": false,
+   "sha": "254bfe73dab3c83e0f73dedcbbcf1f03e77ea9fa",
+   "files": [
+    "Mathlib/Analysis/Distribution/Support.lean",
+    "Mathlib/Analysis/Distribution/TestFunction.lean"
+   ],
+   "fields": [
+    "pde"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Drop `Module.Free` assumption from `Module.Finite.matrix`",
+   "scope": "LinearAlgebra/FreeModule/Finite/Basic",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47478",
+   "ai": false,
+   "sha": "e445949d5c23893fa1ab48721da6202729860246",
+   "files": [
+    "Mathlib/LinearAlgebra/FreeModule/Finite/Basic.lean"
+   ],
+   "fields": [
+    "linear_algebra"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The field of meromorphic functions on a preconnected set",
+   "scope": "Analysis/Meromorphic",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46392",
+   "ai": true,
+   "sha": "9176bef121653118930701f72bee5cce434654ee",
+   "files": [
+    "Mathlib/Analysis/Meromorphic/FunctionField.lean",
+    "Mathlib/Order/Filter/Germ/Algebra.lean"
+   ],
+   "fields": [
+    "rigorous_analysis"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Generic `⇓` notation for `FooCat.ofHom`",
+   "scope": "CategoryTheory/Concrete",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/46813",
+   "ai": true,
+   "sha": "75745393ec2d2f5e2e4226c6d3443998a2cf7cc4",
+   "files": [
+    "Mathlib/CategoryTheory/ConcreteCategory/Notation.lean"
+   ],
+   "fields": [
+    "category_theory"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Generalize IsPrimitiveRoot.isIntegral and minpoly_dvd_cyclotomic",
+   "scope": "RingTheory/RootsOfUnity",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47310",
+   "ai": true,
+   "sha": "125ee4318129ae029f5e054c0f21b5fd6f34492b",
+   "files": [
+    "Mathlib/NumberTheory/Cyclotomic/Basic.lean",
+    "Mathlib/NumberTheory/Cyclotomic/CyclotomicCharacter.lean",
+    "Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean",
+    "Mathlib/RingTheory/RootsOfUnity/Minpoly.lean"
+   ],
+   "fields": [
+    "cubic",
+    "abstract_algebra",
+    "algebraic_number_theory"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The fraction ring of `R` is algebraic over `R`",
+   "scope": "RingTheory/Algebraic",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47449",
+   "ai": true,
+   "sha": "f8b5d3f1457e61aff8633a9d62badb63398ec45a",
+   "files": [
+    "Mathlib/RingTheory/Algebraic/Basic.lean",
+    "Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean",
+    "Mathlib/RingTheory/LocalRing/ResidueField/Instances.lean"
+   ],
+   "fields": [
+    "abstract_algebra",
+    "algebraic_number_theory"
+   ]
+  },
   {
    "date": "2026-12-16",
    "title": "Generalize theorems",
@@ -7574,112 +7594,6 @@
    "fields": [
     "functional_analysis",
     "point_set_topology"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "The integrals of a vector-valued bounded continuous function converge along a converging family of finite measures",
-   "scope": null,
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46483",
-   "ai": false,
-   "sha": "58222e8614fcdb3cc8bb124d3be262fd9ea9ccb2",
-   "files": [
-    "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean"
-   ],
-   "fields": [
-    "measure_theory"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Add restriction `x ≠ y` to hypergraph vertex and edge adjacency",
-   "scope": "Combinatorics/Hypergraph",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/42226",
-   "ai": false,
-   "sha": "27a6aff670e77a2c25517fba205e5e84392fea79",
-   "files": [
-    "Mathlib/Combinatorics/Hypergraph/Basic.lean"
-   ],
-   "fields": [
-    "combinatorics"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "`Nat.two_mul_choose_two`",
-   "scope": null,
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47121",
-   "ai": false,
-   "sha": "f66ebd6f4f7254764991729e41ce99ba041944bc",
-   "files": [
-    "Mathlib/Data/Nat/Choose/Basic.lean"
-   ],
-   "fields": [
-    "indian_combinatorics",
-    "combinatorics"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Characterise the adjoint domain",
-   "scope": "Analysis/InnerProductSpace/LinearPMap",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/45828",
-   "ai": false,
-   "sha": "3671502a9eba78b4b015dc4f919ee4d794489fdb",
-   "files": [
-    "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
-    "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Restrict.lean"
-   ],
-   "fields": [
-    "functional_analysis",
-    "point_set_topology",
-    "quantum_mechanics"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "More identities and inequalities on `coth`",
-   "scope": "Trigonometric",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47095",
-   "ai": false,
-   "sha": "57cac5d034add8ba3468a3ebb092429132080366",
-   "files": [
-    "Mathlib/Analysis/Complex/Trigonometric.lean",
-    "Mathlib/Analysis/SpecialFunctions/Trigonometric/DerivHyp.lean"
-   ],
-   "fields": [
-    "trigonometry",
-    "complex_analysis",
-    "complex_dynamics"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "If `s` is closed, so is `insert x s`",
-   "scope": "Topology/Separation",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47005",
-   "ai": false,
-   "sha": "e72e27cc8eec0fd45c0d78764b06178c55374d7c",
-   "files": [
-    "Mathlib/Topology/Separation/Basic.lean"
-   ],
-   "fields": [
-    "point_set_topology"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Add hasSum_outerKernel_apply",
-   "scope": "Analysis/InnerProductSpace/Reproducing",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46887",
-   "ai": false,
-   "sha": "d036f12a43776d4d60e9c36d4fb3ccb44585b184",
-   "files": [
-    "Mathlib/Analysis/InnerProductSpace/Reproducing.lean"
-   ],
-   "fields": [
-    "functional_analysis",
-    "quantum_mechanics"
    ]
   },
   {
@@ -8668,23 +8582,6 @@
    "fields": [
     "langlands"
    ]
-  },
-  {
-   "date": "2026-10-18",
-   "title": "Add HasUniqueRoots instance",
-   "scope": "RingTheory/FractionalIdeal",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/40636",
-   "ai": true,
-   "sha": "f0320d93047f9b6b58e63d5e5cd8af3b585661ee",
-   "files": [
-    "Mathlib/GroupTheory/MonoidLocalization/Basic.lean",
-    "Mathlib/RingTheory/FractionalIdeal/Operations.lean",
-    "Mathlib/RingTheory/Ideal/IsPrincipal.lean"
-   ],
-   "fields": [
-    "group_theory",
-    "abstract_algebra"
-   ]
   }
  ],
  "projects": [
@@ -8754,10 +8651,10 @@
    "kind": "benchmark",
    "description": "Google DeepMind's collection of open conjectures (Erdős problems and others) stated in Lean, used as targets for provers.",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "latest": {
-    "title": "feat(ErdosProblems/1085): link Palomar formal proof PALOMAR-2026-12-16-000013 (upper_d2) (#10664)",
-    "url": "https://github.com/google-deepmind/formal-conjectures/commit/e7cc25ef7907e85531f9d50f775cf9f341359c46"
+    "title": "feat(Kourovka/16_33): add Problem 16.33 (#10699)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/commit/cd5d26b46778dbeb2ad60c63f965dcf478ab7135"
    },
    "overview": "google-deepmind__formal-conjectures.json",
    "lean_files": 400
