@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T11:59Z",
+ "generated": "2026-12-20T12:08Z",
  "window_days": 60,
  "mathlib": {
-  "commit": "38b052b30f923f32ed8dc036e833f3ae0dc6a526",
-  "date": "2026-12-19",
-  "files": 8801,
-  "changes": 1459,
-  "additions": 663,
+  "commit": "6399571e4b113b940d98cb355d26a333b5bddaa8",
+  "date": "2026-12-20",
+  "files": 8802,
+  "changes": 1447,
+  "additions": 655,
   "ai_additions": 87
  },
  "fields": {
@@ -168,7 +168,7 @@
     "Mathlib/Data/Int/GCD"
    ],
    "files": 57,
-   "additions": 13,
+   "additions": 12,
    "ai_additions": 2,
    "recent": [
     {
@@ -859,7 +859,7 @@
     "Mathlib/LinearAlgebra/AffineSpace"
    ],
    "files": 25,
-   "additions": 12,
+   "additions": 11,
    "ai_additions": 4,
    "recent": [
     {
@@ -998,7 +998,7 @@
     "Mathlib/Probability/StrongLaw"
    ],
    "files": 5,
-   "additions": 4,
+   "additions": 3,
    "ai_additions": 0,
    "recent": [
     {
@@ -1044,22 +1044,6 @@
       "Mathlib/MeasureTheory/Constructions/BorelSpace/Real.lean",
       "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
       "Mathlib/MeasureTheory/Covering/Differentiation.lean"
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "title": "Use `IsApply` for `SimpleFunc`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45077",
-     "ai": false,
-     "sha": "c31114ff810d2ce158c0f822f0cdad76771a5a6a",
-     "files": [
-      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
-      "Mathlib/Analysis/SpecialFunctions/MulExpNegMulSqIntegral.lean",
-      "Mathlib/Geometry/Euclidean/Volume/Measure.lean",
-      "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
-      "Mathlib/MeasureTheory/Function/SimpleFunc.lean",
-      "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean"
      ]
     }
    ],
@@ -1206,7 +1190,7 @@
     "Mathlib/Combinatorics/Digraph"
    ],
    "files": 80,
-   "additions": 28,
+   "additions": 27,
    "ai_additions": 2,
    "recent": [
     {
@@ -1390,7 +1374,7 @@
     "Mathlib/Analysis/Fourier"
    ],
    "files": 14,
-   "additions": 8,
+   "additions": 6,
    "ai_additions": 0,
    "recent": [
     {
@@ -1964,9 +1948,24 @@
     "Mathlib/FieldTheory/AbelRuffini"
    ],
    "files": 189,
-   "additions": 42,
+   "additions": 43,
    "ai_additions": 10,
    "recent": [
+    {
+     "date": "2026-12-20",
+     "title": "Reject commands scoped with in section",
+     "scope": "linter",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45024",
+     "ai": false,
+     "sha": "75c726c3fbb211dd59d78d593baf32f19186d5ca",
+     "files": [
+      "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/BicartesianSq.lean",
+      "Mathlib/Data/TypeVec.lean",
+      "Mathlib/GroupTheory/FreeAbelianGroup.lean",
+      "Mathlib/Init.lean",
+      "Mathlib/Tactic/Linter/Style.lean"
+     ]
+    },
     {
      "date": "2026-12-18",
      "title": "Don't try matching tactic blocks",
@@ -2016,18 +2015,6 @@
       "Mathlib/Algebra/FreeAbelianGroup/Finsupp.lean",
       "Mathlib/Algebra/Group/Finsupp.lean",
       "Mathlib/Algebra/Group/FunLike.lean"
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "title": "Attaching a leaf to a matrix",
-     "scope": "LinearAlgebra/Matrix/Cartan/Basic",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45797",
-     "ai": false,
-     "sha": "f5b7d335d253ead4ba240b0748f9eb3c2f4855a3",
-     "files": [
-      "Mathlib/GroupTheory/Perm/Fin.lean",
-      "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean"
      ]
     }
    ],
@@ -2129,10 +2116,21 @@
     "Mathlib/LinearAlgebra",
     "Mathlib/Data/Matrix"
    ],
-   "files": 414,
-   "additions": 90,
+   "files": 415,
+   "additions": 89,
    "ai_additions": 12,
    "recent": [
+    {
+     "date": "2026-12-19",
+     "title": "Add BlockTriangularFrom API",
+     "scope": "LinearAlgebra/Matrix",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47282",
+     "ai": false,
+     "sha": "a326d83cf2a71c9effb36100b4c206c22e7946d3",
+     "files": [
+      "Mathlib/LinearAlgebra/Matrix/BlockTriangularFrom.lean"
+     ]
+    },
     {
      "date": "2026-12-18",
      "title": "Add `MulLeftMono` implies `IsDedekindFinite` instance",
@@ -2180,22 +2178,6 @@
      "sha": "2d69416cf545c4316dd70076dbe04d021cc7f409",
      "files": [
       "Mathlib/LinearAlgebra/Matrix/Cartan/Classification.lean"
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "title": "Prove Stickelberger's theorem",
-     "scope": "NumberTheory/NumberField/Discriminant",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46181",
-     "ai": false,
-     "sha": "44a4580a256bc3fa4de994506b85037874670316",
-     "files": [
-      "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
-      "Mathlib/NumberTheory/NumberField/Basic.lean",
-      "Mathlib/NumberTheory/NumberField/Cyclotomic/PID.lean",
-      "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
-      "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
-      "Mathlib/RingTheory/Polynomial/RationalRoot.lean"
      ]
     }
    ],
@@ -2469,9 +2451,20 @@
     "Mathlib/RingTheory/Nullstellensatz"
    ],
    "files": 142,
-   "additions": 7,
+   "additions": 8,
    "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-19",
+     "title": "Add `Scheme.Opens.isoOfLE_inv_ι_preimage`",
+     "scope": "AlgebraicGeometry/Restrict",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47149",
+     "ai": false,
+     "sha": "5318d0d18f53ecc81b2eb95f2ee316198d1e29e5",
+     "files": [
+      "Mathlib/AlgebraicGeometry/Restrict.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "Use `IsApply` for `Finsupp`",
@@ -2532,22 +2525,6 @@
       "Mathlib/AlgebraicGeometry/OrderOfVanishing/Basic.lean",
       "Mathlib/AlgebraicGeometry/OrderOfVanishing/DVR.lean",
       "Mathlib/AlgebraicGeometry/Restrict.lean"
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "title": "Use `max`/`min` for `union`/`inter` in `Set`, `Finset`, `ZFSet`, `Class`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42316",
-     "ai": false,
-     "sha": "c1cc962aa0ead632c537be6c1f5b24ebc5540bc1",
-     "files": [
-      "Mathlib/Algebra/BigOperators/Finprod.lean",
-      "Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean",
-      "Mathlib/Algebra/Lie/Basis/Prod.lean",
-      "Mathlib/Algebra/Module/SpanRank.lean",
-      "Mathlib/Algebra/MvPolynomial/Basic.lean",
-      "Mathlib/Algebra/Polynomial/Splits.lean"
      ]
     }
    ],
@@ -2724,7 +2701,7 @@
     "Mathlib/MeasureTheory"
    ],
    "files": 343,
-   "additions": 43,
+   "additions": 41,
    "ai_additions": 5,
    "recent": [
     {
@@ -2873,7 +2850,7 @@
     "Mathlib/Topology"
    ],
    "files": 714,
-   "additions": 87,
+   "additions": 84,
    "ai_additions": 10,
    "recent": [
     {
@@ -3064,7 +3041,7 @@
     "Mathlib/Probability"
    ],
    "files": 140,
-   "additions": 19,
+   "additions": 18,
    "ai_additions": 1,
    "recent": [
     {
@@ -3196,9 +3173,24 @@
     "Mathlib/CategoryTheory"
    ],
    "files": 1141,
-   "additions": 33,
+   "additions": 32,
    "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-20",
+     "title": "Reject commands scoped with in section",
+     "scope": "linter",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45024",
+     "ai": false,
+     "sha": "75c726c3fbb211dd59d78d593baf32f19186d5ca",
+     "files": [
+      "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/BicartesianSq.lean",
+      "Mathlib/Data/TypeVec.lean",
+      "Mathlib/GroupTheory/FreeAbelianGroup.lean",
+      "Mathlib/Init.lean",
+      "Mathlib/Tactic/Linter/Style.lean"
+     ]
+    },
     {
      "date": "2026-12-17",
      "title": "Generic `⇓` notation for `FooCat.ofHom`",
@@ -3248,18 +3240,6 @@
      "files": [
       "Mathlib/CategoryTheory/Inserter/Accessible.lean"
      ]
-    },
-    {
-     "date": "2026-11-30",
-     "title": "Accessibility of inserters III",
-     "scope": "CategoryTheory/Inserter",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45979",
-     "ai": false,
-     "sha": "ff918d476f29855638b719a4bdfd85083f89f667",
-     "files": [
-      "Mathlib/CategoryTheory/Inserter/Accessible.lean",
-      "Mathlib/CategoryTheory/SmallObject/Iteration/FunctorOfCocone.lean"
-     ]
     }
    ],
    "overview": "field-category_theory.json"
@@ -3297,9 +3277,20 @@
     "Mathlib/AlgebraicGeometry"
    ],
    "files": 141,
-   "additions": 7,
+   "additions": 8,
    "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-19",
+     "title": "Add `Scheme.Opens.isoOfLE_inv_ι_preimage`",
+     "scope": "AlgebraicGeometry/Restrict",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47149",
+     "ai": false,
+     "sha": "5318d0d18f53ecc81b2eb95f2ee316198d1e29e5",
+     "files": [
+      "Mathlib/AlgebraicGeometry/Restrict.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "Use `IsApply` for `Finsupp`",
@@ -3361,22 +3352,6 @@
       "Mathlib/AlgebraicGeometry/OrderOfVanishing/DVR.lean",
       "Mathlib/AlgebraicGeometry/Restrict.lean"
      ]
-    },
-    {
-     "date": "2026-10-31",
-     "title": "Use `max`/`min` for `union`/`inter` in `Set`, `Finset`, `ZFSet`, `Class`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42316",
-     "ai": false,
-     "sha": "c1cc962aa0ead632c537be6c1f5b24ebc5540bc1",
-     "files": [
-      "Mathlib/Algebra/BigOperators/Finprod.lean",
-      "Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean",
-      "Mathlib/Algebra/Lie/Basis/Prod.lean",
-      "Mathlib/Algebra/Module/SpanRank.lean",
-      "Mathlib/Algebra/MvPolynomial/Basic.lean",
-      "Mathlib/Algebra/Polynomial/Splits.lean"
-     ]
     }
    ],
    "overview": "field-schemes.json"
@@ -3387,9 +3362,20 @@
     "Mathlib/RingTheory/Invariant"
    ],
    "files": 145,
-   "additions": 9,
+   "additions": 10,
    "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-19",
+     "title": "Add `Scheme.Opens.isoOfLE_inv_ι_preimage`",
+     "scope": "AlgebraicGeometry/Restrict",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47149",
+     "ai": false,
+     "sha": "5318d0d18f53ecc81b2eb95f2ee316198d1e29e5",
+     "files": [
+      "Mathlib/AlgebraicGeometry/Restrict.lean"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "`DistribMulAction` of `G ⧸ H` on fixed points",
@@ -3447,17 +3433,6 @@
       "Mathlib/AlgebraicGeometry/Birational/Composition.lean",
       "Mathlib/AlgebraicGeometry/Birational/RationalMap.lean",
       "Mathlib/AlgebraicGeometry/Restrict.lean"
-     ]
-    },
-    {
-     "date": "2026-11-18",
-     "title": "Criterion for `b ∈ (I.under A).map (algebraMap A B)`",
-     "scope": "RingTheory/Invariant/Basic",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46138",
-     "ai": false,
-     "sha": "9252bdf2e2d1f439044caafbc5d344df60f83ddc",
-     "files": [
-      "Mathlib/RingTheory/Invariant/Basic.lean"
      ]
     }
    ],
@@ -3621,10 +3596,21 @@
     "Mathlib/LinearAlgebra/Matrix",
     "Mathlib/Data/Int"
    ],
-   "files": 130,
+   "files": 131,
    "additions": 38,
    "ai_additions": 6,
    "recent": [
+    {
+     "date": "2026-12-19",
+     "title": "Add BlockTriangularFrom API",
+     "scope": "LinearAlgebra/Matrix",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47282",
+     "ai": false,
+     "sha": "a326d83cf2a71c9effb36100b4c206c22e7946d3",
+     "files": [
+      "Mathlib/LinearAlgebra/Matrix/BlockTriangularFrom.lean"
+     ]
+    },
     {
      "date": "2026-12-18",
      "title": "Weaken `CommRing` to `Semiring` in `mul_left_injective_of_inv`",
@@ -3675,19 +3661,6 @@
       "Mathlib/Algebra/CharP/Defs.lean",
       "Mathlib/Data/Int/Cast/Basic.lean",
       "Mathlib/Data/Nat/Cast/Defs.lean"
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "title": "Leaf steps for A, F₄, G₂",
-     "scope": "LinearAlgebra/Matrix/Cartan/Classification",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45798",
-     "ai": false,
-     "sha": "07ff1cc63f6ef7221b852dc654af86788cff87b5",
-     "files": [
-      "Mathlib/LinearAlgebra/Matrix/Cartan/AddLeaf.lean",
-      "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
-      "Mathlib/LinearAlgebra/Matrix/Cartan/Classification.lean"
      ]
     }
    ],
@@ -3794,7 +3767,7 @@
     "Mathlib/NumberTheory/Cyclotomic"
    ],
    "files": 68,
-   "additions": 32,
+   "additions": 31,
    "ai_additions": 16,
    "recent": [
     {
@@ -4227,7 +4200,7 @@
     "Mathlib/CategoryTheory/Abelian"
    ],
    "files": 222,
-   "additions": 10,
+   "additions": 9,
    "ai_additions": 1,
    "recent": [
     {
@@ -5182,7 +5155,7 @@
     "Mathlib/Probability/StrongLaw"
    ],
    "files": 1,
-   "additions": 2,
+   "additions": 1,
    "ai_additions": 0,
    "recent": [
     {
@@ -5196,22 +5169,6 @@
       "Mathlib/Probability/CentralLimitTheorem.lean",
       "Mathlib/Probability/Moments/Variance.lean",
       "Mathlib/Probability/StrongLaw.lean"
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "title": "Use `IsApply` for `SimpleFunc`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45077",
-     "ai": false,
-     "sha": "c31114ff810d2ce158c0f822f0cdad76771a5a6a",
-     "files": [
-      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
-      "Mathlib/Analysis/SpecialFunctions/MulExpNegMulSqIntegral.lean",
-      "Mathlib/Geometry/Euclidean/Volume/Measure.lean",
-      "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
-      "Mathlib/MeasureTheory/Function/SimpleFunc.lean",
-      "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean"
      ]
     }
    ],
@@ -5394,7 +5351,7 @@
     "Mathlib/Probability"
    ],
    "files": 152,
-   "additions": 20,
+   "additions": 19,
    "ai_additions": 1,
    "recent": [
     {
@@ -5494,7 +5451,7 @@
     "Mathlib/Probability/Kernel"
    ],
    "files": 46,
-   "additions": 6,
+   "additions": 5,
    "ai_additions": 1,
    "recent": [
     {
@@ -5579,7 +5536,7 @@
     "Mathlib/Probability/Kernel"
    ],
    "files": 45,
-   "additions": 5,
+   "additions": 4,
    "ai_additions": 0,
    "recent": [
     {
@@ -5642,22 +5599,6 @@
       "Mathlib/MeasureTheory/Constructions/BorelSpace/Real.lean",
       "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
       "Mathlib/MeasureTheory/Covering/Differentiation.lean"
-     ]
-    },
-    {
-     "date": "2026-10-21",
-     "title": "Use `IsApply` for `SimpleFunc`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45077",
-     "ai": false,
-     "sha": "c31114ff810d2ce158c0f822f0cdad76771a5a6a",
-     "files": [
-      "Mathlib/Analysis/Fourier/PoissonSummation.lean",
-      "Mathlib/Analysis/SpecialFunctions/MulExpNegMulSqIntegral.lean",
-      "Mathlib/Geometry/Euclidean/Volume/Measure.lean",
-      "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
-      "Mathlib/MeasureTheory/Function/SimpleFunc.lean",
-      "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean"
      ]
     }
    ],
@@ -5792,7 +5733,7 @@
     "Mathlib/Data/Nat/Choose"
    ],
    "files": 204,
-   "additions": 37,
+   "additions": 36,
    "ai_additions": 5,
    "recent": [
     {
@@ -6328,6 +6269,56 @@
   }
  },
  "feed": [
+  {
+   "date": "2026-12-20",
+   "title": "Reject commands scoped with in section",
+   "scope": "linter",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/45024",
+   "ai": false,
+   "sha": "75c726c3fbb211dd59d78d593baf32f19186d5ca",
+   "files": [
+    "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/BicartesianSq.lean",
+    "Mathlib/Data/TypeVec.lean",
+    "Mathlib/GroupTheory/FreeAbelianGroup.lean",
+    "Mathlib/Init.lean",
+    "Mathlib/Tactic/Linter/Style.lean"
+   ],
+   "fields": [
+    "group_theory",
+    "category_theory"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Add `Scheme.Opens.isoOfLE_inv_ι_preimage`",
+   "scope": "AlgebraicGeometry/Restrict",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47149",
+   "ai": false,
+   "sha": "5318d0d18f53ecc81b2eb95f2ee316198d1e29e5",
+   "files": [
+    "Mathlib/AlgebraicGeometry/Restrict.lean"
+   ],
+   "fields": [
+    "algebraic_geometry",
+    "schemes",
+    "git"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Add BlockTriangularFrom API",
+   "scope": "LinearAlgebra/Matrix",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47282",
+   "ai": false,
+   "sha": "a326d83cf2a71c9effb36100b4c206c22e7946d3",
+   "files": [
+    "Mathlib/LinearAlgebra/Matrix/BlockTriangularFrom.lean"
+   ],
+   "fields": [
+    "linear_algebra",
+    "nine_chapters"
+   ]
+  },
   {
    "date": "2026-12-19",
    "title": "Continuous `𝕜`-linear maps are a symmetric star ring",
@@ -7290,34 +7281,6 @@
    "fields": [
     "linear_algebra",
     "nine_chapters"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Subset versions of `vars_monomial` and `vars_X`",
-   "scope": "Algebra/MvPolynomial/Variables",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47353",
-   "ai": false,
-   "sha": "dee8aebd1fb112149d288e7514efd6949189b4e1",
-   "files": [
-    "Mathlib/Algebra/MvPolynomial/Variables.lean"
-   ],
-   "fields": [
-    "symbolic_algebra"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Add `trim_mono`, `trim_sum`, `trim_smul`",
-   "scope": "MeasureTheory",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47312",
-   "ai": false,
-   "sha": "b1d3a32fb0a8ad3d2327a7cf3e05351c0c9cbf97",
-   "files": [
-    "Mathlib/MeasureTheory/Measure/Trim.lean"
-   ],
-   "fields": [
-    "measure_theory"
    ]
   },
   {
@@ -8375,10 +8338,10 @@
    "kind": "benchmark",
    "description": "Google DeepMind's collection of open conjectures (Erdős problems and others) stated in Lean, used as targets for provers.",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "latest": {
-    "title": "feat(ErdosProblems/301): add Erdős Problem 301 (#7918)",
-    "url": "https://github.com/google-deepmind/formal-conjectures/commit/ea085ee0475d03a3d69f2dd007a0fb1fcb1ce60a"
+    "title": "refactor(ErdosProblems/508): extract optimization constant 27a (#7625)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/commit/ecc6eb8fff91580c0a16ad135adae1d1323b2c35"
    },
    "overview": "google-deepmind__formal-conjectures.json",
    "lean_files": 400
