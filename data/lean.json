@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T12:08Z",
+ "generated": "2026-12-21T15:09Z",
  "window_days": 60,
  "mathlib": {
-  "commit": "6399571e4b113b940d98cb355d26a333b5bddaa8",
-  "date": "2026-12-20",
-  "files": 8802,
-  "changes": 1447,
-  "additions": 655,
+  "commit": "c10f854c9b9a25b59f38fb7c358cfac0b3ef2d39",
+  "date": "2026-12-21",
+  "files": 8807,
+  "changes": 1441,
+  "additions": 649,
   "ai_additions": 87
  },
  "fields": {
@@ -1190,9 +1190,21 @@
     "Mathlib/Combinatorics/Digraph"
    ],
    "files": 80,
-   "additions": 27,
+   "additions": 28,
    "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-21",
+     "title": "Classification of finite Cartan matrices",
+     "scope": "LinearAlgebra/Matrix/Cartan",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45800",
+     "ai": false,
+     "sha": "b77e4ef1570993e0b0c8bc181b609e31269377a4",
+     "files": [
+      "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+      "Mathlib/LinearAlgebra/Matrix/Cartan/Classification.lean"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "`map` lemmas about support/top/bot",
@@ -1240,17 +1252,6 @@
       "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
       "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
       "Mathlib/Data/Nat/Choose/Multinomial.lean"
-     ]
-    },
-    {
-     "date": "2026-11-27",
-     "title": "Smaller path graphs embed in bigger ones",
-     "scope": "Combinatorics/SimpleGraph/Hasse",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42966",
-     "ai": false,
-     "sha": "9c879b0f78327b1fb984fd5fc042aef2325e0416",
-     "files": [
-      "Mathlib/Combinatorics/SimpleGraph/Hasse.lean"
      ]
     }
    ],
@@ -2117,9 +2118,21 @@
     "Mathlib/Data/Matrix"
    ],
    "files": 415,
-   "additions": 89,
+   "additions": 90,
    "ai_additions": 12,
    "recent": [
+    {
+     "date": "2026-12-21",
+     "title": "Classification of finite Cartan matrices",
+     "scope": "LinearAlgebra/Matrix/Cartan",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45800",
+     "ai": false,
+     "sha": "b77e4ef1570993e0b0c8bc181b609e31269377a4",
+     "files": [
+      "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+      "Mathlib/LinearAlgebra/Matrix/Cartan/Classification.lean"
+     ]
+    },
     {
      "date": "2026-12-19",
      "title": "Add BlockTriangularFrom API",
@@ -2167,17 +2180,6 @@
      "sha": "3e40c8d6c761a62ad3428a769c5a2e35c2d05d6e",
      "files": [
       "Mathlib/LinearAlgebra/SymmetricAlgebra/Grading.lean"
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "title": "Leaf steps for B, C, D",
-     "scope": "LinearAlgebra/Matrix/Cartan/Classification",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45799",
-     "ai": false,
-     "sha": "2d69416cf545c4316dd70076dbe04d021cc7f409",
-     "files": [
-      "Mathlib/LinearAlgebra/Matrix/Cartan/Classification.lean"
      ]
     }
    ],
@@ -2451,7 +2453,7 @@
     "Mathlib/RingTheory/Nullstellensatz"
    ],
    "files": 142,
-   "additions": 8,
+   "additions": 7,
    "ai_additions": 1,
    "recent": [
     {
@@ -2701,7 +2703,7 @@
     "Mathlib/MeasureTheory"
    ],
    "files": 343,
-   "additions": 41,
+   "additions": 40,
    "ai_additions": 5,
    "recent": [
     {
@@ -2774,8 +2776,8 @@
     "Mathlib/Analysis/Normed",
     "Mathlib/Analysis/InnerProductSpace"
    ],
-   "files": 224,
-   "additions": 56,
+   "files": 229,
+   "additions": 54,
    "ai_additions": 4,
    "recent": [
     {
@@ -2927,7 +2929,7 @@
     "Mathlib/Algebra/Module"
    ],
    "files": 915,
-   "additions": 101,
+   "additions": 99,
    "ai_additions": 25,
    "recent": [
     {
@@ -3277,7 +3279,7 @@
     "Mathlib/AlgebraicGeometry"
    ],
    "files": 141,
-   "additions": 8,
+   "additions": 7,
    "ai_additions": 1,
    "recent": [
     {
@@ -3362,7 +3364,7 @@
     "Mathlib/RingTheory/Invariant"
    ],
    "files": 145,
-   "additions": 10,
+   "additions": 9,
    "ai_additions": 1,
    "recent": [
     {
@@ -3597,9 +3599,21 @@
     "Mathlib/Data/Int"
    ],
    "files": 131,
-   "additions": 38,
+   "additions": 39,
    "ai_additions": 6,
    "recent": [
+    {
+     "date": "2026-12-21",
+     "title": "Classification of finite Cartan matrices",
+     "scope": "LinearAlgebra/Matrix/Cartan",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45800",
+     "ai": false,
+     "sha": "b77e4ef1570993e0b0c8bc181b609e31269377a4",
+     "files": [
+      "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+      "Mathlib/LinearAlgebra/Matrix/Cartan/Classification.lean"
+     ]
+    },
     {
      "date": "2026-12-19",
      "title": "Add BlockTriangularFrom API",
@@ -3647,20 +3661,6 @@
       "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
       "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
       "Mathlib/RingTheory/Polynomial/RationalRoot.lean"
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "title": "`CharP` exists for `AddMonoidWithOne`",
-     "scope": "Algebra/CharP",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47354",
-     "ai": false,
-     "sha": "8c2d28332cf6b2b1ce7a29ffcd89f5c878195765",
-     "files": [
-      "Mathlib/Algebra/Algebra/Rat.lean",
-      "Mathlib/Algebra/CharP/Defs.lean",
-      "Mathlib/Data/Int/Cast/Basic.lean",
-      "Mathlib/Data/Nat/Cast/Defs.lean"
      ]
     }
    ],
@@ -3767,7 +3767,7 @@
     "Mathlib/NumberTheory/Cyclotomic"
    ],
    "files": 68,
-   "additions": 31,
+   "additions": 30,
    "ai_additions": 16,
    "recent": [
     {
@@ -4998,7 +4998,7 @@
     "Mathlib/Analysis/CStarAlgebra"
    ],
    "files": 104,
-   "additions": 42,
+   "additions": 41,
    "ai_additions": 5,
    "recent": [
     {
@@ -5733,9 +5733,21 @@
     "Mathlib/Data/Nat/Choose"
    ],
    "files": 204,
-   "additions": 36,
+   "additions": 37,
    "ai_additions": 5,
    "recent": [
+    {
+     "date": "2026-12-21",
+     "title": "Classification of finite Cartan matrices",
+     "scope": "LinearAlgebra/Matrix/Cartan",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45800",
+     "ai": false,
+     "sha": "b77e4ef1570993e0b0c8bc181b609e31269377a4",
+     "files": [
+      "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+      "Mathlib/LinearAlgebra/Matrix/Cartan/Classification.lean"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "`map` lemmas about support/top/bot",
@@ -5783,17 +5795,6 @@
      "sha": "27a6aff670e77a2c25517fba205e5e84392fea79",
      "files": [
       "Mathlib/Combinatorics/Hypergraph/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "title": "`Nat.two_mul_choose_two`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47121",
-     "ai": false,
-     "sha": "f66ebd6f4f7254764991729e41ce99ba041944bc",
-     "files": [
-      "Mathlib/Data/Nat/Choose/Basic.lean"
      ]
     }
    ],
@@ -6269,6 +6270,24 @@
   }
  },
  "feed": [
+  {
+   "date": "2026-12-21",
+   "title": "Classification of finite Cartan matrices",
+   "scope": "LinearAlgebra/Matrix/Cartan",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/45800",
+   "ai": false,
+   "sha": "b77e4ef1570993e0b0c8bc181b609e31269377a4",
+   "files": [
+    "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+    "Mathlib/LinearAlgebra/Matrix/Cartan/Classification.lean"
+   ],
+   "fields": [
+    "graph_theory",
+    "linear_algebra",
+    "nine_chapters",
+    "combinatorics"
+   ]
+  },
   {
    "date": "2026-12-20",
    "title": "Reject commands scoped with in section",
@@ -7250,22 +7269,6 @@
    "fields": [
     "point_set_topology",
     "quantum_mechanics"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Extreme points of the closed unit ball description",
-   "scope": "Analysis/CStarAlgebra/Extreme",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47249",
-   "ai": false,
-   "sha": "d61feb76bb9a4990d4d8d068356951fb2b62c9ac",
-   "files": [
-    "Mathlib/Analysis/CStarAlgebra/Extreme.lean",
-    "Mathlib/Analysis/Convex/Extreme.lean"
-   ],
-   "fields": [
-    "quantum_mechanics",
-    "linear_programming"
    ]
   },
   {
@@ -8283,10 +8286,10 @@
    "kind": "human",
    "description": "Kevin Buzzard's project to formalize a proof of Fermat's Last Theorem in Lean.",
    "url": "https://github.com/ImperialCollegeLondon/FLT",
-   "updated": "2026-12-16",
+   "updated": "2026-12-21",
    "latest": {
-    "title": "refactor: take LiesOver algebra structures on completions as hypotheses (#1222)",
-    "url": "https://github.com/ImperialCollegeLondon/FLT/commit/c507a322670425d83dfe50d92647a4a3a6e35812"
+    "title": "chore: bump mathlib to 31ce06e (v4.37.0-rc1), fix breaking changes (#1223)",
+    "url": "https://github.com/ImperialCollegeLondon/FLT/commit/86225c8a025d5407116db2fa120845c56600b885"
    },
    "overview": "ImperialCollegeLondon__FLT.json",
    "lean_files": 269
@@ -8338,10 +8341,10 @@
    "kind": "benchmark",
    "description": "Google DeepMind's collection of open conjectures (Erdős problems and others) stated in Lean, used as targets for provers.",
    "url": "https://github.com/google-deepmind/formal-conjectures",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "latest": {
-    "title": "refactor(ErdosProblems/508): extract optimization constant 27a (#7625)",
-    "url": "https://github.com/google-deepmind/formal-conjectures/commit/ecc6eb8fff91580c0a16ad135adae1d1323b2c35"
+    "title": "test(ErdosProblems/1199): distinguish diagonal and distinct sums (#10968)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/commit/0dbb250724a991143dc49864d8b88a216251a463"
    },
    "overview": "google-deepmind__formal-conjectures.json",
    "lean_files": 400
@@ -8395,10 +8398,10 @@
    "kind": "human",
    "description": "Formalization of Carleson's theorem on pointwise convergence of Fourier series.",
    "url": "https://github.com/fpvandoorn/carleson",
-   "updated": "2026-12-18",
+   "updated": "2026-12-21",
    "latest": {
-    "title": "chore: bump to mathlib 4.37.0-rc2 (#707)",
-    "url": "https://github.com/fpvandoorn/carleson/commit/1424949aa8a324f12a35c8a8540bcdd4adae1fce"
+    "title": "chore(ToMathlib/RealInterpolation/Main): remove AEStronglyMeasurable (#718)",
+    "url": "https://github.com/fpvandoorn/carleson/commit/21c44d01f5f4148bee797a01d9788ac55d998b5e"
    },
    "overview": "fpvandoorn__carleson.json",
    "lean_files": 126
