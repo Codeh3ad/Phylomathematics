@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T13:41Z",
+ "generated": "2026-12-26T12:57Z",
  "window_days": 60,
  "mathlib": {
-  "commit": "b1ee8bcf24e20512d62217107815a6c0c632dcd4",
-  "date": "2026-12-25",
-  "files": 8790,
-  "changes": 1506,
-  "additions": 679,
+  "commit": "016701f3cd3544b590fe4da81f0fae328d1381e3",
+  "date": "2026-12-26",
+  "files": 8792,
+  "changes": 1516,
+  "additions": 686,
   "ai_additions": 88
  },
  "fields": {
@@ -1229,9 +1229,37 @@
     "Mathlib/Combinatorics/Digraph"
    ],
    "files": 79,
-   "additions": 30,
+   "additions": 32,
    "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-26",
+     "title": "`#verts = 2 * #edgeSet`",
+     "scope": "Combinatorics/SimpleGraph/Matching",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/36406",
+     "ai": false,
+     "sha": "37bd1597116a33eca231f56a896414097bbc4de0",
+     "files": [
+      "Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Matching.lean"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "title": "`IsSubwalk` is a partial order and more relation properties",
+     "scope": "Combinatorics/SimpleGraph",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/43099",
+     "ai": false,
+     "sha": "b388042a3844422c2f0c29bb40a8c3c0595befce",
+     "files": [
+      "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+      "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Subgraph.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Walk/Subwalks.lean"
+     ]
+    },
     {
      "date": "2026-12-22",
      "title": "Add lemmas about isomorphisms and cliques",
@@ -1266,28 +1294,6 @@
      "files": [
       "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
       "Mathlib/LinearAlgebra/Matrix/Cartan/Classification.lean"
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "title": "`map` lemmas about support/top/bot",
-     "scope": "Combinatorics/SimpleGraph/Maps",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/38434",
-     "ai": false,
-     "sha": "efdc8f5890a4d10cc5382e387ad82a51d7802dd2",
-     "files": [
-      "Mathlib/Combinatorics/SimpleGraph/Maps.lean"
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "title": "Add `IsSubwalk.reverse`",
-     "scope": "Combinatorics/SimpleGraph/Walk/Subwalks",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47108",
-     "ai": false,
-     "sha": "2b97b66fe0ff6e3bec988fb9803855390c83ff9c",
-     "files": [
-      "Mathlib/Combinatorics/SimpleGraph/Walk/Subwalks.lean"
      ]
     }
    ],
@@ -2166,7 +2172,7 @@
     "Mathlib/Data/Matrix"
    ],
    "files": 411,
-   "additions": 92,
+   "additions": 91,
    "ai_additions": 11,
    "recent": [
     {
@@ -2413,9 +2419,20 @@
     "Mathlib/SetTheory/Ordinal"
    ],
    "files": 47,
-   "additions": 21,
+   "additions": 22,
    "ai_additions": 0,
    "recent": [
+    {
+     "date": "2026-12-25",
+     "title": "Existence of section for small families of large sets",
+     "scope": "SetTheory",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47800",
+     "ai": false,
+     "sha": "4c82ed9ec005505395da8520c4a5dc3d9ebb4602",
+     "files": [
+      "Mathlib/SetTheory/Ordinal/Basic.lean"
+     ]
+    },
     {
      "date": "2026-12-25",
      "title": "Add `IsLEChain` and `IsLTChain` abbreviations",
@@ -2475,22 +2492,6 @@
       "Mathlib/SetTheory/Cardinal/Order.lean",
       "Mathlib/SetTheory/Ordinal/Arithmetic.lean",
       "Mathlib/SetTheory/Ordinal/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "title": "Use `IsApply` for `Finsupp`",
-     "scope": null,
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45329",
-     "ai": false,
-     "sha": "7024ba790be0c17d7f505c55cc0b421ebe549bc7",
-     "files": [
-      "Mathlib/Algebra/Algebra/Subalgebra/Centralizer.lean",
-      "Mathlib/Algebra/BigOperators/Finsupp/Basic.lean",
-      "Mathlib/Algebra/Category/ModuleCat/Adjunctions.lean",
-      "Mathlib/Algebra/FreeAbelianGroup/Finsupp.lean",
-      "Mathlib/Algebra/Group/Finsupp.lean",
-      "Mathlib/Algebra/Group/FunLike.lean"
      ]
     }
    ],
@@ -2910,9 +2911,33 @@
     "Mathlib/Topology"
    ],
    "files": 712,
-   "additions": 90,
+   "additions": 91,
    "ai_additions": 10,
    "recent": [
+    {
+     "date": "2026-12-26",
+     "title": "Countable products of (pseudo)metrizable spaces",
+     "scope": "Topology/Metrizable",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47745",
+     "ai": false,
+     "sha": "016701f3cd3544b590fe4da81f0fae328d1381e3",
+     "files": [
+      "Mathlib/Topology/Metrizable/Basic.lean"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Irreducibility certificate from a large prime factor",
+     "scope": "Analysis/Polynomial",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47605",
+     "ai": false,
+     "sha": "f77b414d78341eeb7dcc8c2fefa8c17cd661a214",
+     "files": [
+      "Mathlib/Algebra/Order/AbsoluteValue/Basic.lean",
+      "Mathlib/Analysis/Polynomial/Irreducible.lean",
+      "Mathlib/Topology/Algebra/Polynomial.lean"
+     ]
+    },
     {
      "date": "2026-12-25",
      "title": "Add `IsLEChain` and `IsLTChain` abbreviations",
@@ -2955,33 +2980,6 @@
       "Mathlib/Analysis/Normed/Operator/Quotient.lean",
       "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Quotient.lean"
      ]
-    },
-    {
-     "date": "2026-12-24",
-     "title": "A uniform group is uniformly discrete iff it is topologically discrete",
-     "scope": "Topology/Algebra/IsUniformGroup",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/46000",
-     "ai": false,
-     "sha": "7676f2d695a1d678c07961ef96dcc9ed426f69b4",
-     "files": [
-      "Mathlib/Topology/Algebra/IsUniformGroup/Constructions.lean"
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "title": "Add a coercion from `AlgHom` to `RingHom`",
-     "scope": "Algebra/Algebra/Hom",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47680",
-     "ai": false,
-     "sha": "8c6b299d35cdeae5926f3ba2f96eb310bf8543f3",
-     "files": [
-      "Mathlib/Algebra/Algebra/Hom.lean",
-      "Mathlib/Algebra/Algebra/Prod.lean",
-      "Mathlib/Algebra/Algebra/Subalgebra/Basic.lean",
-      "Mathlib/Algebra/Algebra/Subalgebra/Lattice.lean",
-      "Mathlib/Algebra/Algebra/Subalgebra/Operations.lean",
-      "Mathlib/Algebra/Algebra/Tower.lean"
-     ]
     }
    ],
    "overview": "field-point_set_topology.json"
@@ -2992,10 +2990,25 @@
     "Mathlib/Algebra/Ring",
     "Mathlib/Algebra/Module"
    ],
-   "files": 914,
-   "additions": 105,
+   "files": 915,
+   "additions": 106,
    "ai_additions": 28,
    "recent": [
+    {
+     "date": "2026-12-25",
+     "title": "Power series over regular local ring",
+     "scope": "RingTheory",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/35561",
+     "ai": false,
+     "sha": "affbfc343e03e1e99a7daffb2f9ab14012d52c84",
+     "files": [
+      "Mathlib/Algebra/Module/SpanRank.lean",
+      "Mathlib/RingTheory/MvPowerSeries/Inverse.lean",
+      "Mathlib/RingTheory/PowerSeries/Basic.lean",
+      "Mathlib/RingTheory/PowerSeries/Inverse.lean",
+      "Mathlib/RingTheory/RegularLocalRing/PowerSeries.lean"
+     ]
+    },
     {
      "date": "2026-12-25",
      "title": "Add finite generation of `S`-units",
@@ -3050,21 +3063,6 @@
       "Mathlib/Algebra/Algebra/Subalgebra/Lattice.lean",
       "Mathlib/Algebra/Algebra/Subalgebra/Operations.lean",
       "Mathlib/Algebra/Algebra/Tower.lean"
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "title": "Diagonalisable bialgebras are closed under tensor product",
-     "scope": "RingTheory",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42824",
-     "ai": true,
-     "sha": "8311e607993a21cab8a8ae2a2e7b71562f5801b7",
-     "files": [
-      "Mathlib/RingTheory/Bialgebra/Equiv.lean",
-      "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
-      "Mathlib/RingTheory/Bialgebra/TensorProduct.lean",
-      "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
-      "Mathlib/RingTheory/TensorProduct/MonoidAlgebra.lean"
      ]
     }
    ],
@@ -3241,9 +3239,23 @@
     "Mathlib/CategoryTheory"
    ],
    "files": 1141,
-   "additions": 31,
+   "additions": 32,
    "ai_additions": 1,
    "recent": [
+    {
+     "date": "2026-12-26",
+     "title": "The double right dual functor is monoidal",
+     "scope": "CategoryTheory/Monoidal/Rigid",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/42145",
+     "ai": false,
+     "sha": "54fd919055636774c533e944f8bde927685fe523",
+     "files": [
+      "Mathlib/CategoryTheory/Monoidal/Opposite.lean",
+      "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+      "Mathlib/CategoryTheory/Monoidal/Rigid/Braided.lean",
+      "Mathlib/CategoryTheory/Monoidal/Rigid/Functor.lean"
+     ]
+    },
     {
      "date": "2026-12-23",
      "title": "Closed under finite limits if closed under products and equalizers",
@@ -3296,18 +3308,6 @@
       "Mathlib/CategoryTheory/Functor/Const.lean",
       "Mathlib/Tactic.lean",
       "Mathlib/Tactic/CategoryTheory/CatNF.lean"
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "title": "Free functor preserves monomorphisms",
-     "scope": "Algebra/Category/Grp",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44261",
-     "ai": false,
-     "sha": "5cd90f0484f76a45bcd337e726c44d5e903c40eb",
-     "files": [
-      "Mathlib/Algebra/Category/Grp/Adjunctions.lean",
-      "Mathlib/CategoryTheory/Types/Basic.lean"
      ]
     }
    ],
@@ -4358,7 +4358,7 @@
     "Mathlib/Geometry/Manifold/VectorBundle"
    ],
    "files": 39,
-   "additions": 9,
+   "additions": 8,
    "ai_additions": 0,
    "recent": [
     {
@@ -4465,7 +4465,7 @@
     "Mathlib/Topology/Sheaves"
    ],
    "files": 149,
-   "additions": 5,
+   "additions": 4,
    "ai_additions": 0,
    "recent": [
     {
@@ -4519,20 +4519,6 @@
       "Mathlib/Algebra/AffineMonoid/UniqueSums.lean",
       "Mathlib/Algebra/Algebra/Bilinear.lean",
       "Mathlib/Algebra/Algebra/Field.lean"
-     ]
-    },
-    {
-     "date": "2026-10-26",
-     "title": "Use `abbrev` for `Presheaf`, `IsSheaf`, and `Sheaf`",
-     "scope": "Topology/Sheaves",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/34094",
-     "ai": false,
-     "sha": "a74bf10698f3ffbe140547bcb3f36401540da755",
-     "files": [
-      "Mathlib/Topology/Sheaves/AddCommGrpCat.lean",
-      "Mathlib/Topology/Sheaves/Flasque.lean",
-      "Mathlib/Topology/Sheaves/LocallySurjective.lean",
-      "Mathlib/Topology/Sheaves/Sheaf.lean"
      ]
     }
    ],
@@ -5837,9 +5823,37 @@
     "Mathlib/Data/Nat/Choose"
    ],
    "files": 203,
-   "additions": 39,
+   "additions": 41,
    "ai_additions": 4,
    "recent": [
+    {
+     "date": "2026-12-26",
+     "title": "`#verts = 2 * #edgeSet`",
+     "scope": "Combinatorics/SimpleGraph/Matching",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/36406",
+     "ai": false,
+     "sha": "37bd1597116a33eca231f56a896414097bbc4de0",
+     "files": [
+      "Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Matching.lean"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "title": "`IsSubwalk` is a partial order and more relation properties",
+     "scope": "Combinatorics/SimpleGraph",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/43099",
+     "ai": false,
+     "sha": "b388042a3844422c2f0c29bb40a8c3c0595befce",
+     "files": [
+      "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+      "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Subgraph.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Walk/Subwalks.lean"
+     ]
+    },
     {
      "date": "2026-12-23",
      "title": "`natCast_pow_expChar`",
@@ -5875,29 +5889,6 @@
      "sha": "0babc17704ea16e5ba0e9973d89aba88e86fceea",
      "files": [
       "Mathlib/Combinatorics/SimpleGraph/Girth.lean"
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "title": "Classification of finite Cartan matrices",
-     "scope": "LinearAlgebra/Matrix/Cartan",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45800",
-     "ai": false,
-     "sha": "b77e4ef1570993e0b0c8bc181b609e31269377a4",
-     "files": [
-      "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
-      "Mathlib/LinearAlgebra/Matrix/Cartan/Classification.lean"
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "title": "`map` lemmas about support/top/bot",
-     "scope": "Combinatorics/SimpleGraph/Maps",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/38434",
-     "ai": false,
-     "sha": "efdc8f5890a4d10cc5382e387ad82a51d7802dd2",
-     "files": [
-      "Mathlib/Combinatorics/SimpleGraph/Maps.lean"
      ]
     }
    ],
@@ -6373,6 +6364,121 @@
   }
  },
  "feed": [
+  {
+   "date": "2026-12-26",
+   "title": "Countable products of (pseudo)metrizable spaces",
+   "scope": "Topology/Metrizable",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47745",
+   "ai": false,
+   "sha": "016701f3cd3544b590fe4da81f0fae328d1381e3",
+   "files": [
+    "Mathlib/Topology/Metrizable/Basic.lean"
+   ],
+   "fields": [
+    "point_set_topology"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "The double right dual functor is monoidal",
+   "scope": "CategoryTheory/Monoidal/Rigid",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/42145",
+   "ai": false,
+   "sha": "54fd919055636774c533e944f8bde927685fe523",
+   "files": [
+    "Mathlib/CategoryTheory/Monoidal/Opposite.lean",
+    "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+    "Mathlib/CategoryTheory/Monoidal/Rigid/Braided.lean",
+    "Mathlib/CategoryTheory/Monoidal/Rigid/Functor.lean"
+   ],
+   "fields": [
+    "category_theory"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "`#verts = 2 * #edgeSet`",
+   "scope": "Combinatorics/SimpleGraph/Matching",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/36406",
+   "ai": false,
+   "sha": "37bd1597116a33eca231f56a896414097bbc4de0",
+   "files": [
+    "Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
+    "Mathlib/Combinatorics/SimpleGraph/Matching.lean"
+   ],
+   "fields": [
+    "graph_theory",
+    "combinatorics"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Irreducibility certificate from a large prime factor",
+   "scope": "Analysis/Polynomial",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47605",
+   "ai": false,
+   "sha": "f77b414d78341eeb7dcc8c2fefa8c17cd661a214",
+   "files": [
+    "Mathlib/Algebra/Order/AbsoluteValue/Basic.lean",
+    "Mathlib/Analysis/Polynomial/Irreducible.lean",
+    "Mathlib/Topology/Algebra/Polynomial.lean"
+   ],
+   "fields": [
+    "point_set_topology"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Existence of section for small families of large sets",
+   "scope": "SetTheory",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47800",
+   "ai": false,
+   "sha": "4c82ed9ec005505395da8520c4a5dc3d9ebb4602",
+   "files": [
+    "Mathlib/SetTheory/Ordinal/Basic.lean"
+   ],
+   "fields": [
+    "set_theory"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "`IsSubwalk` is a partial order and more relation properties",
+   "scope": "Combinatorics/SimpleGraph",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/43099",
+   "ai": false,
+   "sha": "b388042a3844422c2f0c29bb40a8c3c0595befce",
+   "files": [
+    "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+    "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+    "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+    "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+    "Mathlib/Combinatorics/SimpleGraph/Subgraph.lean",
+    "Mathlib/Combinatorics/SimpleGraph/Walk/Subwalks.lean"
+   ],
+   "fields": [
+    "graph_theory",
+    "combinatorics"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Power series over regular local ring",
+   "scope": "RingTheory",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/35561",
+   "ai": false,
+   "sha": "affbfc343e03e1e99a7daffb2f9ab14012d52c84",
+   "files": [
+    "Mathlib/Algebra/Module/SpanRank.lean",
+    "Mathlib/RingTheory/MvPowerSeries/Inverse.lean",
+    "Mathlib/RingTheory/PowerSeries/Basic.lean",
+    "Mathlib/RingTheory/PowerSeries/Inverse.lean",
+    "Mathlib/RingTheory/RegularLocalRing/PowerSeries.lean"
+   ],
+   "fields": [
+    "abstract_algebra"
+   ]
+  },
   {
    "date": "2026-12-25",
    "title": "Add finite generation of `S`-units",
@@ -7277,20 +7383,6 @@
   },
   {
    "date": "2026-12-18",
-   "title": "Symmetric algebra is graded",
-   "scope": "LinearAlgebra/SymmetricAlgebra",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/43767",
-   "ai": false,
-   "sha": "3e40c8d6c761a62ad3428a769c5a2e35c2d05d6e",
-   "files": [
-    "Mathlib/LinearAlgebra/SymmetricAlgebra/Grading.lean"
-   ],
-   "fields": [
-    "linear_algebra"
-   ]
-  },
-  {
-   "date": "2026-12-18",
    "title": "Support `noWs` in `notation3`",
    "scope": "Util",
    "url": "https://github.com/leanprover-community/mathlib4/pull/45029",
@@ -7308,20 +7400,6 @@
   },
   {
    "date": "2026-12-18",
-   "title": "Add `pderiv_map` and `pderiv_rename`",
-   "scope": "MvPowerSeries/pderiv",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/43166",
-   "ai": false,
-   "sha": "5733dd52939dda0091dbbea8738915d3ec469836",
-   "files": [
-    "Mathlib/RingTheory/MvPowerSeries/Derivative.lean"
-   ],
-   "fields": [
-    "abstract_algebra"
-   ]
-  },
-  {
-   "date": "2026-12-18",
    "title": "Don't try matching tactic blocks",
    "scope": "Util/Notation3",
    "url": "https://github.com/leanprover-community/mathlib4/pull/45042",
@@ -7333,57 +7411,6 @@
    ],
    "fields": [
     "group_theory"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Bipolar theorem",
-   "scope": "Analysis/LocallyConvex/Polar",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/26345",
-   "ai": false,
-   "sha": "a86adedede4faec30b77b9ddf93ee91833af7050",
-   "files": [
-    "Mathlib/Analysis/LocallyConvex/Bipolar.lean",
-    "Mathlib/Analysis/LocallyConvex/Polar.lean",
-    "Mathlib/Analysis/Normed/Module/Dual.lean"
-   ],
-   "fields": [
-    "functional_analysis"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Add `TendstoLocallyUniformlyOn.tendstoUniformlyOn`",
-   "scope": "UniformSpace",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47475",
-   "ai": false,
-   "sha": "818433ce7568eccbae05a72acb28876542074f83",
-   "files": [
-    "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
-    "Mathlib/Topology/UniformSpace/Dini.lean",
-    "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean"
-   ],
-   "fields": [
-    "point_set_topology"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Add `logDeriv` lemmas",
-   "scope": "Analysis/Complex",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47474",
-   "ai": false,
-   "sha": "4989fbdc98bc338d84a797c04fd2c9b2523945fc",
-   "files": [
-    "Mathlib/Analysis/Complex/CauchyIntegral.lean",
-    "Mathlib/Analysis/Complex/LocallyUniformLimit.lean",
-    "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
-    "Mathlib/Topology/UniformSpace/UniformConvergence.lean"
-   ],
-   "fields": [
-    "complex_analysis",
-    "point_set_topology",
-    "complex_dynamics"
    ]
   },
   {
@@ -8559,8 +8586,8 @@
    "url": "https://github.com/google-deepmind/formal-conjectures",
    "updated": "2026-12-25",
    "latest": {
-    "title": "Formalize Marcus’s block permanent conjecture and prove the nonnegative case (#8560)",
-    "url": "https://github.com/google-deepmind/formal-conjectures/commit/15bd5c6c7ce128f62e04c2862108ca4358e4c0e3"
+    "title": "chore(ErdosProblems/782): link the Palomar entry for `erdos_782.parts.ii` (#11354)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/commit/685248b9d6c7d694d8f07fa39723ebd7d4c32768"
    },
    "overview": "google-deepmind__formal-conjectures.json",
    "lean_files": 400
@@ -8576,10 +8603,10 @@
    "kind": "human",
    "description": "Formalization of the Gowers–Green–Manners–Tao proof of the polynomial Freiman–Ruzsa conjecture.",
    "url": "https://github.com/teorth/pfr",
-   "updated": "2026-12-23",
+   "updated": "2026-12-26",
    "latest": {
-    "title": "blueprint: add missing lean tags for condKLDiv, rhoMinus_nonneg and rho_of_uniform (#335)",
-    "url": "https://github.com/teorth/pfr/commit/eccd919605d9dd25c99bd6c7115b1f0f4c9b5531"
+    "title": "Append README.md to website/index.md instead of overwriting",
+    "url": "https://github.com/teorth/pfr/commit/79bcbdfb44809fefe22a9f9487793d5e588838ba"
    },
    "overview": "teorth__pfr.json",
    "lean_files": 72
@@ -8614,10 +8641,10 @@
    "kind": "human",
    "description": "Formalization of Carleson's theorem on pointwise convergence of Fourier series.",
    "url": "https://github.com/fpvandoorn/carleson",
-   "updated": "2026-12-22",
+   "updated": "2026-12-25",
    "latest": {
-    "title": "chore(ToMathlib/WNorm): remove AEStronglyMeasurable hypotheses (#720)",
-    "url": "https://github.com/fpvandoorn/carleson/commit/e91a52f1c5450c5fae788716d161ccddac6f4391"
+    "title": "chore: remove hypothesis AEStronglyMeasurable (#698)",
+    "url": "https://github.com/fpvandoorn/carleson/commit/88504dcdf4e449265e78c5ba303f6ce6b2977faa"
    },
    "overview": "fpvandoorn__carleson.json",
    "lean_files": 126
