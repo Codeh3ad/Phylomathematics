@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-30T14:14Z",
+ "generated": "2026-12-31T14:27Z",
  "window_days": 60,
  "mathlib": {
-  "commit": "7a07c73274307ad6f6e5fbe77473aff39c61b330",
-  "date": "2026-12-30",
-  "files": 8808,
-  "changes": 1497,
-  "additions": 672,
-  "ai_additions": 90
+  "commit": "b5d6a12f76ab981adb878bb0dd9067d254ee5ece",
+  "date": "2026-12-31",
+  "files": 8809,
+  "changes": 1509,
+  "additions": 677,
+  "ai_additions": 91
  },
  "fields": {
   "babylonian": {
@@ -382,7 +382,7 @@
     "Mathlib/NumberTheory/FLT"
    ],
    "files": 9,
-   "additions": 2,
+   "additions": 1,
    "ai_additions": 0,
    "recent": [
     {
@@ -394,17 +394,6 @@
      "sha": "8d8af1b27599e6531e23267910168644a9fc6c8d",
      "files": [
       "Mathlib/NumberTheory/DiophantineApproximation/Basic.lean"
-     ]
-    },
-    {
-     "date": "2026-11-01",
-     "title": "Prove Hurwitz's approximation theorem",
-     "scope": "NumberTheory/DiophantineApproximation",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/43281",
-     "ai": false,
-     "sha": "89f62b7207d812a1bd8d35aad4e301ac24b54f1c",
-     "files": [
-      "Mathlib/NumberTheory/DiophantineApproximation/Hurwitz.lean"
      ]
     }
    ],
@@ -729,9 +718,23 @@
     "Mathlib/Analysis/SpecialFunctions/Log"
    ],
    "files": 13,
-   "additions": 3,
+   "additions": 4,
    "ai_additions": 0,
    "recent": [
+    {
+     "date": "2026-12-31",
+     "title": "Limits of `log x * x ^ r` along `𝓝 0`",
+     "scope": "Pow/Asymptotics",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47766",
+     "ai": false,
+     "sha": "36604be04486b321ab9e5691261df4788458d294",
+     "files": [
+      "Mathlib/Analysis/SpecialFunctions/Log/InvLog.lean",
+      "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+      "Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean",
+      "Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean"
+     ]
+    },
     {
      "date": "2026-12-29",
      "title": "Asymptotics for LCTVS and normed spaces",
@@ -1055,9 +1058,21 @@
     "Mathlib/Combinatorics/Digraph"
    ],
    "files": 79,
-   "additions": 30,
+   "additions": 31,
    "ai_additions": 2,
    "recent": [
+    {
+     "date": "2026-12-30",
+     "title": "`Fintype V → Fintype (SimpleGraph V)` without `DecidableEq V`",
+     "scope": "Combinatorics/SimpleGraph",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/42372",
+     "ai": false,
+     "sha": "8f3a99f510e118ab862ff49eaead594f31096543",
+     "files": [
+      "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Maps.lean"
+     ]
+    },
     {
      "date": "2026-12-30",
      "title": "Close a Hamiltonian path into a Hamiltonian cycle",
@@ -1108,17 +1123,6 @@
       "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
       "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
       "Mathlib/Data/Set/Function.lean"
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "title": "Add lemmas about the length of a walk being equal to the girth",
-     "scope": "Combinatorics/SimpleGraph/Girth",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/37579",
-     "ai": false,
-     "sha": "0babc17704ea16e5ba0e9973d89aba88e86fceea",
-     "files": [
-      "Mathlib/Combinatorics/SimpleGraph/Girth.lean"
      ]
     }
    ],
@@ -1691,8 +1695,8 @@
     "Mathlib/FieldTheory/AbelRuffini"
    ],
    "files": 190,
-   "additions": 40,
-   "ai_additions": 9,
+   "additions": 39,
+   "ai_additions": 8,
    "recent": [
     {
      "date": "2026-12-30",
@@ -1869,7 +1873,7 @@
     "Mathlib/Data/Matrix"
    ],
    "files": 411,
-   "additions": 77,
+   "additions": 76,
    "ai_additions": 11,
    "recent": [
     {
@@ -2090,9 +2094,20 @@
     "Mathlib/SetTheory/Ordinal"
    ],
    "files": 47,
-   "additions": 16,
+   "additions": 17,
    "ai_additions": 0,
    "recent": [
+    {
+     "date": "2026-12-30",
+     "title": "Cofinality lemmas for ordinal arithmetic",
+     "scope": null,
+     "url": "https://github.com/leanprover-community/mathlib4/pull/45385",
+     "ai": false,
+     "sha": "a1b2ce5ada6e082e6c35664bab0ec9cbbb6dacf1",
+     "files": [
+      "Mathlib/SetTheory/Cardinal/Cofinality/Ordinal.lean"
+     ]
+    },
     {
      "date": "2026-12-27",
      "title": "Add `lift_sSup` and `lift_iSup`",
@@ -2144,22 +2159,6 @@
       "Mathlib/SetTheory/Ordinal/Exponential.lean",
       "Mathlib/SetTheory/Ordinal/Notation.lean",
       "Mathlib/SetTheory/Ordinal/Principal.lean"
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "title": "Add `MulLeftMono` implies `IsDedekindFinite` instance",
-     "scope": "Algebra/Order",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/42926",
-     "ai": false,
-     "sha": "5dce54b4e8acb784532b732d1e858d1b1958dcf1",
-     "files": [
-      "Mathlib/Algebra/Order/BigOperators/Group/Finset.lean",
-      "Mathlib/Algebra/Order/Monoid/Canonical/Defs.lean",
-      "Mathlib/Algebra/Order/Monoid/Unbundled/Basic.lean",
-      "Mathlib/Algebra/Order/Monoid/Unbundled/Units.lean",
-      "Mathlib/Algebra/Order/Ring/Unbundled/Basic.lean",
-      "Mathlib/Algebra/Order/Ring/WithTop.lean"
      ]
     }
    ],
@@ -2483,9 +2482,20 @@
     "Mathlib/Analysis/InnerProductSpace"
    ],
    "files": 230,
-   "additions": 59,
+   "additions": 60,
    "ai_additions": 4,
    "recent": [
+    {
+     "date": "2026-12-30",
+     "title": "Add spectralRadius_le_gelfandRadius",
+     "scope": "Analysis/Normed/Algebra",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47634",
+     "ai": false,
+     "sha": "5337aa2c75b52ff6c93412f97a2e203366fa8044",
+     "files": [
+      "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean"
+     ]
+    },
     {
      "date": "2026-12-30",
      "title": "Expand API",
@@ -2536,17 +2546,6 @@
      "sha": "5f02db3403e32769985134a0753f23c400d7a281",
      "files": [
       "Mathlib/Analysis/Normed/Operator/ContinuousAlgEquiv.lean"
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Add ranges of `extendOfNorm` and `extendOfIsometry`",
-     "scope": "Analysis/Normed/Operator",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/47692",
-     "ai": false,
-     "sha": "f495f11eb9843671db780ab044e5371592594511",
-     "files": [
-      "Mathlib/Analysis/Normed/Operator/Extend.lean"
      ]
     }
    ],
@@ -2634,8 +2633,8 @@
     "Mathlib/Algebra/Module"
    ],
    "files": 915,
-   "additions": 96,
-   "ai_additions": 28,
+   "additions": 94,
+   "ai_additions": 27,
    "recent": [
     {
      "date": "2026-12-30",
@@ -2856,8 +2855,8 @@
    "prefixes": [
     "Mathlib/CategoryTheory"
    ],
-   "files": 1143,
-   "additions": 32,
+   "files": 1144,
+   "additions": 31,
    "ai_additions": 1,
    "recent": [
     {
@@ -3225,7 +3224,7 @@
     "Mathlib/Data/Int"
    ],
    "files": 132,
-   "additions": 35,
+   "additions": 34,
    "ai_additions": 6,
    "recent": [
     {
@@ -3391,8 +3390,8 @@
     "Mathlib/NumberTheory/Cyclotomic"
    ],
    "files": 68,
-   "additions": 32,
-   "ai_additions": 17,
+   "additions": 31,
+   "ai_additions": 16,
    "recent": [
     {
      "date": "2026-12-26",
@@ -4451,9 +4450,21 @@
     "Mathlib/Analysis/CStarAlgebra"
    ],
    "files": 104,
-   "additions": 41,
+   "additions": 42,
    "ai_additions": 5,
    "recent": [
+    {
+     "date": "2026-12-30",
+     "title": "Add basic API for `CompletelyPositiveMap`",
+     "scope": "CStarAlgebra",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/47819",
+     "ai": false,
+     "sha": "5c014abbdf21279f60bf3f774b767b8435c07e8d",
+     "files": [
+      "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+      "Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean"
+     ]
+    },
     {
      "date": "2026-12-30",
      "title": "Expand API",
@@ -4508,19 +4519,6 @@
      "files": [
       "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
       "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean"
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "title": "Translations preserve harmonicity",
-     "scope": "Analysis",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44145",
-     "ai": false,
-     "sha": "9c112bf71a1931971c2c79f4a6bd68cd5bfa2ed6",
-     "files": [
-      "Mathlib/Analysis/Calculus/ContDiff/Operations.lean",
-      "Mathlib/Analysis/InnerProductSpace/Harmonic/Basic.lean",
-      "Mathlib/Analysis/InnerProductSpace/Laplacian.lean"
      ]
     }
    ],
@@ -5015,9 +5013,21 @@
     "Mathlib/Data/Nat/Choose"
    ],
    "files": 204,
-   "additions": 40,
+   "additions": 41,
    "ai_additions": 4,
    "recent": [
+    {
+     "date": "2026-12-30",
+     "title": "`Fintype V → Fintype (SimpleGraph V)` without `DecidableEq V`",
+     "scope": "Combinatorics/SimpleGraph",
+     "url": "https://github.com/leanprover-community/mathlib4/pull/42372",
+     "ai": false,
+     "sha": "8f3a99f510e118ab862ff49eaead594f31096543",
+     "files": [
+      "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+      "Mathlib/Combinatorics/SimpleGraph/Maps.lean"
+     ]
+    },
     {
      "date": "2026-12-30",
      "title": "Close a Hamiltonian path into a Hamiltonian cycle",
@@ -5066,19 +5076,6 @@
       "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
       "Mathlib/Combinatorics/SimpleGraph/Subgraph.lean",
       "Mathlib/Combinatorics/SimpleGraph/Walk/Subwalks.lean"
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "title": "`natCast_pow_expChar`",
-     "scope": "Algebra/CharP",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/44920",
-     "ai": false,
-     "sha": "9c4b7df4509caa620e1600e51f843dc54183671b",
-     "files": [
-      "Mathlib/Algebra/CharP/Lemmas.lean",
-      "Mathlib/Data/Nat/Choose/Lucas.lean",
-      "Mathlib/FieldTheory/PurelyInseparable/Exponent.lean"
      ]
     }
    ],
@@ -5172,8 +5169,8 @@
     "Mathlib/GroupTheory/OrderOfElement"
    ],
    "files": 7,
-   "additions": 5,
-   "ai_additions": 3,
+   "additions": 4,
+   "ai_additions": 2,
    "recent": [
     {
      "date": "2026-12-04",
@@ -5224,21 +5221,6 @@
      "files": [
       "Mathlib/FieldTheory/Finite/Basic.lean",
       "Mathlib/FieldTheory/Finite/GaloisField.lean"
-     ]
-    },
-    {
-     "date": "2026-10-31",
-     "title": "(ZMod (2 ^ n))ˣ is generated by -1 and 5",
-     "scope": "RingTheory/ZMod/UnitsCyclic",
-     "url": "https://github.com/leanprover-community/mathlib4/pull/45509",
-     "ai": true,
-     "sha": "95153009917ea7c8a07d4cbfb0acce197433eff6",
-     "files": [
-      "Mathlib/Data/Nat/Totient.lean",
-      "Mathlib/GroupTheory/OrderOfElement.lean",
-      "Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean",
-      "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
-      "Mathlib/RingTheory/ZMod/UnitsCyclic.lean"
      ]
     }
    ],
@@ -5410,6 +5392,82 @@
   }
  },
  "feed": [
+  {
+   "date": "2026-12-31",
+   "title": "Limits of `log x * x ^ r` along `𝓝 0`",
+   "scope": "Pow/Asymptotics",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47766",
+   "ai": false,
+   "sha": "36604be04486b321ab9e5691261df4788458d294",
+   "files": [
+    "Mathlib/Analysis/SpecialFunctions/Log/InvLog.lean",
+    "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+    "Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean",
+    "Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean"
+   ],
+   "fields": [
+    "logarithms"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Add basic API for `CompletelyPositiveMap`",
+   "scope": "CStarAlgebra",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47819",
+   "ai": false,
+   "sha": "5c014abbdf21279f60bf3f774b767b8435c07e8d",
+   "files": [
+    "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+    "Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean"
+   ],
+   "fields": [
+    "quantum_mechanics"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "`Fintype V → Fintype (SimpleGraph V)` without `DecidableEq V`",
+   "scope": "Combinatorics/SimpleGraph",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/42372",
+   "ai": false,
+   "sha": "8f3a99f510e118ab862ff49eaead594f31096543",
+   "files": [
+    "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+    "Mathlib/Combinatorics/SimpleGraph/Maps.lean"
+   ],
+   "fields": [
+    "graph_theory",
+    "combinatorics"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Cofinality lemmas for ordinal arithmetic",
+   "scope": null,
+   "url": "https://github.com/leanprover-community/mathlib4/pull/45385",
+   "ai": false,
+   "sha": "a1b2ce5ada6e082e6c35664bab0ec9cbbb6dacf1",
+   "files": [
+    "Mathlib/SetTheory/Cardinal/Cofinality/Ordinal.lean"
+   ],
+   "fields": [
+    "set_theory"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Add spectralRadius_le_gelfandRadius",
+   "scope": "Analysis/Normed/Algebra",
+   "url": "https://github.com/leanprover-community/mathlib4/pull/47634",
+   "ai": false,
+   "sha": "5337aa2c75b52ff6c93412f97a2e203366fa8044",
+   "files": [
+    "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean"
+   ],
+   "fields": [
+    "functional_analysis"
+   ]
+  },
   {
    "date": "2026-12-30",
    "title": "Expand API",
@@ -6288,61 +6346,6 @@
   },
   {
    "date": "2026-12-27",
-   "title": "Connect eVariation and hausdorffMeasure",
-   "scope": "EMetricSpace",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/46460",
-   "ai": false,
-   "sha": "8ece543adee0e19668ddb9ed1032a43af2942249",
-   "files": [
-    "Mathlib/Order/Interval/Set/OrdConnected.lean",
-    "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
-    "Mathlib/Topology/EMetricSpace/HausdorffMeasureBoundedVariation.lean"
-   ],
-   "fields": [
-    "point_set_topology"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "title": "The subgroup generated by a compact set is σ-compact",
-   "scope": "Topology",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/47801",
-   "ai": false,
-   "sha": "7add7c3c0f9542cc0b7111ba43b5473e48a228aa",
-   "files": [
-    "Mathlib/Algebra/Group/Subgroup/Pointwise.lean",
-    "Mathlib/Algebra/Group/Submonoid/Pointwise.lean",
-    "Mathlib/Topology/Algebra/Group/ContinuousDiv.lean",
-    "Mathlib/Topology/Algebra/Group/ContinuousInv.lean",
-    "Mathlib/Topology/Algebra/Group/Subgroup.lean",
-    "Mathlib/Topology/Algebra/Monoid.lean"
-   ],
-   "fields": [
-    "point_set_topology"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Bundle `linearCombination` as an `AddMonoidHom`",
-   "scope": "LinearAlgebra/Finsupp/LinearCombination",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/44968",
-   "ai": false,
-   "sha": "a4b1486dc5a80c188e6e85e5e1d8eabd92f8fa13",
-   "files": [
-    "Mathlib/LinearAlgebra/Dimension/Basic.lean",
-    "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
-    "Mathlib/LinearAlgebra/Finsupp/LinearCombination.lean",
-    "Mathlib/RingTheory/Ideal/Basic.lean",
-    "Mathlib/RingTheory/MvPolynomial/Homogeneous.lean",
-    "Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean"
-   ],
-   "fields": [
-    "linear_algebra",
-    "abstract_algebra"
-   ]
-  },
-  {
-   "date": "2026-12-27",
    "title": "`WithTop X` is a convex space if `X` is",
    "scope": "Geometry/Convex",
    "url": "https://github.com/leanprover-community/mathlib4/pull/43209",
@@ -6357,22 +6360,6 @@
    ],
    "fields": [
     "abstract_algebra"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Add `lift_sSup` and `lift_iSup`",
-   "scope": "SetTheory/Ordinal",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/42895",
-   "ai": false,
-   "sha": "61d37ed7e67bc52beefbc5729dd6384e4a24a003",
-   "files": [
-    "Mathlib/Order/IsNormal.lean",
-    "Mathlib/SetTheory/Cardinal/Cofinality/Ordinal.lean",
-    "Mathlib/SetTheory/Ordinal/Family.lean"
-   ],
-   "fields": [
-    "set_theory"
    ]
   },
   {
@@ -7502,27 +7489,6 @@
     "pythagorean",
     "abstract_algebra"
    ]
-  },
-  {
-   "date": "2026-10-31",
-   "title": "(ZMod (2 ^ n))ˣ is generated by -1 and 5",
-   "scope": "RingTheory/ZMod/UnitsCyclic",
-   "url": "https://github.com/leanprover-community/mathlib4/pull/45509",
-   "ai": true,
-   "sha": "95153009917ea7c8a07d4cbfb0acce197433eff6",
-   "files": [
-    "Mathlib/Data/Nat/Totient.lean",
-    "Mathlib/GroupTheory/OrderOfElement.lean",
-    "Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean",
-    "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
-    "Mathlib/RingTheory/ZMod/UnitsCyclic.lean"
-   ],
-   "fields": [
-    "group_theory",
-    "abstract_algebra",
-    "algebraic_number_theory",
-    "cryptography"
-   ]
   }
  ],
  "projects": [
@@ -7537,10 +7503,10 @@
    "kind": "human",
    "description": "Kevin Buzzard's project to formalize a proof of Fermat's Last Theorem in Lean.",
    "url": "https://github.com/ImperialCollegeLondon/FLT",
-   "updated": "2026-12-21",
+   "updated": "2026-12-30",
    "latest": {
-    "title": "chore: bump mathlib to 31ce06e (v4.37.0-rc1), fix breaking changes (#1223)",
-    "url": "https://github.com/ImperialCollegeLondon/FLT/commit/86225c8a025d5407116db2fa120845c56600b885"
+    "title": "chore: bump mathlib to 0c200c9 (v4.37.0-rc2), fix breaking changes (#1225)",
+    "url": "https://github.com/ImperialCollegeLondon/FLT/commit/ee3fd1b130254f039698aa8f0c816b00e1535ff7"
    },
    "overview": "ImperialCollegeLondon__FLT.json",
    "lean_files": 269
